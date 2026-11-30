@@ -18,6 +18,12 @@
       "title": "CourtListener",
       "description": "Free Law Project's legal research platform — millions of U.S. court opinions, PACER dockets, judge profiles, oral arguments, and citation verification."
     },
+    "LibreJustice": {
+      "type": "http",
+      "url": "https://librejustice.fr/mcp",
+      "title": "LibreJustice",
+      "description": "Free case law and legal texts of France, the EU, Switzerland, Belgium, the Netherlands, Canada, Senegal, Morocco and 20+ more states, texts as of any date."
+    },
     "Descrybe": {
       "type": "http",
       "url": "https://mcp.descrybe.com/mcp",
