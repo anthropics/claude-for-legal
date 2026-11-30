@@ -11,6 +11,12 @@
       "url": "https://drivemcp.googleapis.com/mcp/v1",
       "title": "Google Drive",
       "description": "Search, read, and fetch documents from Google Drive."
+    },
+    "LibreJustice": {
+      "type": "http",
+      "url": "https://librejustice.fr/mcp",
+      "title": "LibreJustice",
+      "description": "Free case law and legal texts of France, the EU, Switzerland, Belgium, the Netherlands, Canada, Senegal, Morocco and 20+ more states, texts as of any date."
     }
   },
   "recommendedCategories": [
