@@ -30,6 +30,12 @@
       "title": "CourtListener",
       "description": "Free Law Project's legal research platform — millions of U.S. court opinions, PACER dockets, judge profiles, oral arguments, and citation verification."
     },
+    "Houlens": {
+      "type": "http",
+      "url": "https://houlens.jp/api/mcp",
+      "title": "Houlens",
+      "description": "法レンズ (Houlens) — Japanese case law and statute research: full-text search of Japanese court judgments and statutes, returning original texts with court, date, and case identifiers for citation. No legal advice."
+    },
     "Aurora": {
       "type": "http",
       "url": "https://mcp.ai.consilio.com",
