@@ -23,6 +23,12 @@
       "url": "https://mcp.descrybe.com/mcp",
       "title": "Descrybe",
       "description": "Primary law research — search cases by concept or wording, find cases from citations, extract authorities, check treatment, verify quoted language."
+    },
+    "Houlens": {
+      "type": "http",
+      "url": "https://houlens.jp/api/mcp",
+      "title": "Houlens",
+      "description": "法レンズ (Houlens) — Japanese case law and statute research: full-text search of Japanese court judgments and statutes, returning original texts with court, date, and case identifiers for citation. No legal advice."
     }
   },
   "recommendedCategories": [
