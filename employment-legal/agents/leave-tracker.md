@@ -83,9 +83,12 @@ Stop until data is provided.
 
 For each active entry, compute status against the applicable regime(s). This
 is a reasoning pattern, not a rule statement — the numbers come from research,
-not from this file. If an entry's `coverage_eligibility` is not confirmed,
-surface confirming it as an action item and tag that regime's deadlines
-`[verify — coverage/eligibility not confirmed]`.
+not from this file. Check coverage and eligibility per regime
+(`coverage_eligibility`, and `state_leave_coverage_eligibility` for a
+concurrent state leave). If `unconfirmed`, surface confirming it as an action
+item and tag that regime's deadlines
+`[verify — coverage/eligibility not confirmed]`. If `not covered` or
+`not eligible`, compute no clocks for that regime.
 
 **FMLA / state equivalents:**
 - Research the currently operative entitlement (total available time), the
@@ -271,6 +274,7 @@ Do not overwrite any `notes` fields the attorney has added manually.
   concurrent_state_leave: [regime or null]
   state_leave_time_used: [same unit]
   state_leave_entitlement: [same unit]
+  state_leave_coverage_eligibility: "[same values as coverage_eligibility, for concurrent_state_leave, or null]"
   accommodation_process_initiated: [true/false]
   last_updated: [ISO date]
   controlling_sources: "[pinpoint cites used for the above deadlines]"

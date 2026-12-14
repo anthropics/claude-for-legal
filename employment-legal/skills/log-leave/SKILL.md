@@ -58,6 +58,10 @@ from research, not from this file.
      the confirmation, and tag every deadline computed for that regime
      `[verify — coverage/eligibility not confirmed]`.
 
+   Decide this separately for each regime. `coverage_eligibility` holds the
+   result for `leave_type`; a concurrent state leave's result goes in
+   `state_leave_coverage_eligibility`.
+
 4. Determine the entitlement for each regime that applies. The jurisdiction
    table in the practice profile records escalation rules, not leave
    entitlements — do not fill the entitlement from it or from memory. Use a
@@ -91,6 +95,7 @@ from research, not from this file.
 
 6. Write a new entry to `~/.claude/plugins/config/claude-for-legal/employment-legal/leave-register.yaml` using the leave register
    format from the leave-tracker agent, including `coverage_eligibility`,
+   `state_leave_coverage_eligibility`,
    `entitlement`, and `controlling_sources`. If the file doesn't exist, create
    it.
 
