@@ -69,10 +69,32 @@ configure as "manual" or set up web-page change detection.
 | ICO (UK) | `https://ico.org.uk/global/rss-feeds/` | RSS (multiple feeds) | Enforcement, guidance, news, consultations | None | Separate feeds for news, enforcement actions, and blog. Enforcement list also at `ico.org.uk/action-weve-taken/enforcement/`. |
 | CNIL (France) | `https://www.cnil.fr/en/rss.xml` (verify — feeder.co indexes this) | RSS | French DPA decisions, guidance, sanctions | None | English-language news at `cnil.fr/en/news`. Third-party indexes suggest feed exists; verify before relying. |
 | DPC (Ireland) | `https://www.dataprotection.ie/en/news-media/latest-news` | HTML | Inquiries, decisions, guidance — lead DPA for most US tech firms | None | ⚠️ No public RSS located. Critical source for GDPR enforcement against US companies; worth a change-detection or email subscription. |
-| BfDI (Germany) | `https://www.bfdi.bund.de/EN/Home/home_node.html` | HTML | Federal German DPA | None | ⚠️ No public RSS located. |
+| BfDI (Germany) | `https://www.bfdi.bund.de/SiteGlobals/Functions/RSSFeed/Allgemein/rssnewsfeed.xml` | RSS | Federal German DPA | None | In German. English home page: `bfdi.bund.de/EN/Home/home_node.html`. |
 | ENISA | — | Email | Cybersecurity, NIS2 guidance | None | ⚠️ **RSS feeds discontinued** with new website. Email alerts only until new subscription mechanism launches (`enisa.europa.eu/rss-feeds-discontinued-new-subscription-mechanism-coming-soon`). |
 | FCA (UK) | `https://www.fca.org.uk/news/rss.xml` (verify) | RSS + email | UK financial services rules, enforcement, warnings | None | Email alerts at `fca.org.uk/newsletters-emails-sign-up` are the supported channel; RSS historically offered. |
 | EDPS | `https://www.edps.europa.eu/press-publications/press-news_en` | HTML + RSS option | EU-institutional DPA | None | |
+
+### National sources: Germany, France, Italy, Spain
+
+National laws, financial supervision, data protection and competition. CNIL and BfDI
+are in the table above. Items are in the national language unless noted. Checked on
+2026-12-15.
+
+| Source | Feed URL | Format | Covers | Auth | Notes |
+|---|---|---|---|---|---|
+| Federal Law Gazette, BGBl. I (Germany) | `https://www.recht.bund.de/rss/feeds/rss_bgbl-1.xml` | RSS | Federal acts and ordinances | None | Large feed (500 items, newest first). |
+| BaFin (Germany) | `https://www.bafin.de/EN/service/rss/_function/rssnewsfeed.xml` | RSS | Financial supervision: news, publications, consumer warnings | None | In English. Circulars have their own feed, in German: `bafin.de/DE/service/rss/_function/RSS_Rundschreiben.xml`. |
+| Bundeskartellamt (Germany) | `https://www.bundeskartellamt.de/DE/Service/RSS/_documents/rssnewsfeed.xml` | RSS | Competition and merger control | None | |
+| AMF (France) | `https://www.amf-france.org/en/flux-rss/display/21` | RSS items served as HTML | Financial markets: all news and publications | None | In English. Regulation only: `amf-france.org/en/flux-rss/display/31`. All feeds are listed at `amf-france.org/en/subscriptions-rss-feeds`. |
+| Gazzetta Ufficiale (Italy) | `https://www.gazzettaufficiale.it/30giorni/serie_generale` | HTML | Laws, decrees, ministerial orders | None | ⚠️ Lists the issues of the last 30 days. The RSS feed `gazzettaufficiale.it/rss/SG` carries the latest issue only, so a weekly check on it misses the other days. |
+| Garante Privacy (Italy) | `https://www.garanteprivacy.it/o/gpdp-rss/rss?t=news` | RSS | Italian DPA decisions, sanctions, guidance | None | Short feed (10 items). |
+| AGCM (Italy) | `https://www.agcm.it/rss/atom-feed` | RSS | Competition and consumer protection | None | ⚠️ Items are not sorted by date: read the whole feed. |
+| Banca d'Italia (Italy) | `https://www.bancaditalia.it/util/index.rss.html?lingua=en` | RSS | Banking supervision, publications, statistics | None | In English. Holds about one week of items, including daily statistics: filter client-side. |
+| BOE (Spain) | `https://www.boe.es/boe/dias/YYYY/MM/DD/` | HTML, one page per day | Laws, royal decrees, orders, circulars | None | ⚠️ The RSS feed `boe.es/rss/boe.php?s=1` carries the current day only, so a weekly check on it misses the other days. JSON API at `boe.es/datosabiertos/api/boe/sumario/YYYYMMDD`: requires an `Accept: application/json` header, otherwise HTTP 400. |
+| AEPD (Spain) | `https://www.aepd.es/noticias/feed.xml` | RSS | Spanish DPA news, guidance, sanctions | None | The English feed `aepd.es/press-releases/feed.xml` is updated far less often. |
+| CNMV (Spain) | `https://www.cnmv.es/portal/RSS/RSS.asmx/GetDatos?iID=1` | RSS | Securities regulator press releases | None | |
+| CNMC (Spain) | `https://www.cnmc.es/feed/all` | RSS | Competition and regulated markets | None | ⚠️ Holds about four days of items: a weekly check can miss some. |
+| Banco de España (Spain) | `https://www.bde.es/wbe/es/inicio/rss/rss-normativa/` | RSS | Banking circulars | None | Low volume: several months can pass between two circulars. |
 
 ---
 
@@ -125,7 +147,9 @@ Monitoring them requires either:
 | NYDFS | `https://www.dfs.ny.gov/reports_and_publications/press_releases` | HTML only |
 | BIS (Commerce) | `https://www.bis.gov/news-updates` | HTML only; use Federal Register API for rule-level events |
 | HHS OCR standalone | `https://www.hhs.gov/ocr/newsroom/` | Included in HHS-wide RSS but no OCR-specific feed |
-| BfDI (Germany) | `https://www.bfdi.bund.de/EN/` | HTML only |
+| Légifrance (France, official journal) | `https://www.legifrance.gouv.fr/` | Refuses automated requests (HTTP 403). The official open data at `echanges.dila.gouv.fr/OPENDATA/JORF/` is published as `.tar.gz` archives, which need a separate import |
+| Autorité de la concurrence (France) | `https://www.autoritedelaconcurrence.fr/fr` | The RSS feed at `/fr/rss.xml` is not chronological: its first items date from 2020 and 2021. Watch the site instead |
+| CONSOB (Italy, securities) | `https://www.consob.it/` | Sends automated requests to a bot check; use manual entry |
 | WilmerHale, Wilson Sonsini | Firm sites | Email subscription is the primary channel |
 
 ---
