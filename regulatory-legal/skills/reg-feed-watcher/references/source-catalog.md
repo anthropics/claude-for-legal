@@ -76,6 +76,18 @@ configure as "manual" or set up web-page change detection.
 
 ---
 
+## Switzerland: Primary
+
+Switzerland is outside the EU, so EUR-Lex and Commission feeds do not cover Swiss law.
+
+| Source | Feed URL | Format | Covers | Auth | Notes |
+|---|---|---|---|---|---|
+| Fedlex (federal law) | `https://fedlex.data.admin.ch/sparqlendpoint` | SPARQL (JSON results) | Official Compilation (`eli/oc/`) and Federal Gazette (`eli/fga/`) | None | GET with `?query=<SPARQL>&format=application/sparql-results+json` (URL-encode both values; XML without `format`). Select `jolux:Act` by `jolux:publicationDate`. Query titles in German, French or Italian. Use this for final-form federal acts and ordinances. |
+| Federal Administration news | `https://www.newsd.admin.ch/newsd/feeds/rss?lang=en&org-nr=1` | RSS | Press releases from the Federal Council and federal offices | None | Large feed (about 500 items, newest first). Filter on `<author>`, which names the issuing office in German. |
+| FINMA | `https://www.finma.ch/en/rss/news/` | RSS | Financial market supervision: guidance, enforcement, sanctions notices | None | Some items are in German. Feed list: `finma.ch/en/rss/`. |
+
+---
+
 ## International
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
@@ -119,6 +131,7 @@ Monitoring them requires either:
 |---|---|---|
 | OFAC Recent Actions | `https://ofac.treasury.gov/recent-actions` | RSS retired Jan 2025; email is supported channel |
 | ENISA | `https://www.enisa.europa.eu/news` | RSS discontinued; new subscription mechanism pending |
+| FDPIC (Switzerland) | `https://www.edoeb.admin.ch/en/news` | HTML only; Swiss federal data protection authority |
 | DPC Ireland | `https://www.dataprotection.ie/en/news-media/latest-news` | No RSS; critical for GDPR enforcement |
 | CPPA | `https://cppa.ca.gov/announcements/` | Email list only; no RSS located |
 | Most state AGs (NY, IL, CO, CT, VA, MA) | See state table above | Press-release HTML pages; no RSS |
