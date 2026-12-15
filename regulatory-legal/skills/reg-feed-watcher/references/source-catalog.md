@@ -32,7 +32,7 @@ discontinued — verify before configuring.
 | OFAC Recent Actions | `https://ofac.treasury.gov/recent-actions` | HTML + email | Sanctions designations, general licenses, FAQs | None | ⚠️ RSS retired January 31, 2025. Email is the supported push channel — subscribe at service.govdelivery.com/service/multi_subscribe.html?code=USTREAS. Page has a browsable list. |
 | BIS (Commerce) | `https://www.bis.gov/news-updates` | HTML | Export control updates, Entity List, final rules | None | Federal Register notices index at `bis.gov/regulations/federal-register-notices` is the cleanest list. No public RSS located. |
 | DOL News Releases | `https://www.dol.gov/rss/releases.xml` | RSS | Wage/hour, OSHA, OFCCP, EBSA press releases | None | Other feeds indexed at `dol.gov/rss`. |
-| NIST Cybersecurity | `https://www.nist.gov/news-events/cybersecurity/rss.xml` | RSS | Cybersecurity news by topic | None | AI/blog feed: `nist.gov/blogs/cybersecurity-insights/rss.xml`. |
+| NIST News | `https://www.nist.gov/news-events/news/rss.xml` | RSS | All NIST news, including cybersecurity, privacy and AI frameworks | None | ⚠️ Replaces the cybersecurity topic feed `nist.gov/news-events/cybersecurity/rss.xml`, which still returns valid XML but contains zero items (checked 2026-12-15). Filter client-side by topic. Cybersecurity blog feed: `nist.gov/blogs/cybersecurity-insights/rss.xml`. |
 | CISA Alerts/Advisories | `https://www.cisa.gov/news-events/cybersecurity-advisories` | HTML + RSS option | ICS advisories, alerts | None | Verify feed URL on page; multiple sub-feeds by content type. |
 
 ---
@@ -46,9 +46,9 @@ configure as "manual" or set up web-page change detection.
 | Source | Feed URL | Format | Covers | Auth | Notes |
 |---|---|---|---|---|---|
 | California AG | `https://oag.ca.gov/news/feed/729/oag.ca.gov` | RSS | Press releases, CCPA enforcement, multistate actions | None | Main press page: `oag.ca.gov/media/news`. |
-| California Privacy Protection Agency (CPPA) | `https://cppa.ca.gov/announcements/` | HTML | CCPA regulations, enforcement, advisories | None | ⚠️ No direct RSS URL located — primary channel is email list (sign-up on page). Monitor page for changes or use manual entry. |
+| California Privacy Protection Agency (CPPA) | `https://privacy.ca.gov/feed/` | RSS | CCPA regulations, enforcement, advisories | None | ⚠️ Announcements moved to `privacy.ca.gov/about-us/newsroom/` on 2026-01-26. The old feed `cppa.ca.gov/feed` still responds, but its newest item is from November 2025: replace it if it is configured. |
 | New York AG | `https://ag.ny.gov/press-releases` | HTML | Press releases, multistate AG actions | None | ⚠️ No public RSS located. Monthly archive at `ag.ny.gov/press-releases-for-month` is structured enough to scrape. |
-| Texas AG — News Releases | `https://www2.texasattorneygeneral.gov/feeds/feeds.php?feed=pr` | RSS | Press releases | None | Additional feeds on `www2.texasattorneygeneral.gov/agency/feeds`. |
+| Texas AG — News Releases | `https://www2.texasattorneygeneral.gov/feeds/feeds.php?feed=pr` | RSS | Press releases | None | ⚠️ TLS certificate expired on this host (checked 2026-12-15), so fetches fail. Until it is renewed, watch `www.texasattorneygeneral.gov/news/releases`. |
 | Illinois AG | `https://illinoisattorneygeneral.gov/news-room/` | HTML | Press releases | None | ⚠️ No public RSS located. |
 | Washington AG | `https://www.atg.wa.gov/news` | RSS option on page | Latest news, AGO opinions, consumer alerts | None | Separate feeds for news, opinions, consumer alerts — subscribe from the page. |
 | Colorado AG | `https://coag.gov/press-releases/` | HTML | Press releases, CPA rulemaking | None | ⚠️ No public RSS located. Colorado Privacy Act rulemaking also published via SOS. |
@@ -63,15 +63,15 @@ configure as "manual" or set up web-page change detection.
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
 |---|---|---|---|---|---|
-| EDPB News | `https://www.edpb.europa.eu/news/news_en` | RSS (2 feeds offered) | Guidelines, opinions, enforcement summaries, binding decisions | None | Feeds advertised at `edpb.europa.eu/sme-data-protection-guide/faq-frequently-asked-questions/answer/how-can-i-keep-edpbs-work_en`. |
+| EDPB News | `https://www.edpb.europa.eu/feed/news_en` | RSS | Guidelines, opinions, enforcement summaries, binding decisions | None | News page: `edpb.europa.eu/news/news_en`. |
 | European Commission Press Corner | `https://ec.europa.eu/commission/presscorner/` | RSS + email | Press releases, speeches, Q&As — DSA, DMA, AI Act implementing acts | None | Subscribe at `ec.europa.eu/commission/presscorner/login/en`. Narrower sub-feeds by topic. |
 | EUR-Lex (OJ) | `https://eur-lex.europa.eu/` | Webservice + RSS by search | Official Journal publications | Key (free, webservice) | Use for tracking final-form regulations and directives. |
 | ICO (UK) | `https://ico.org.uk/global/rss-feeds/` | RSS (multiple feeds) | Enforcement, guidance, news, consultations | None | Separate feeds for news, enforcement actions, and blog. Enforcement list also at `ico.org.uk/action-weve-taken/enforcement/`. |
-| CNIL (France) | `https://www.cnil.fr/en/rss.xml` (verify — feeder.co indexes this) | RSS | French DPA decisions, guidance, sanctions | None | English-language news at `cnil.fr/en/news`. Third-party indexes suggest feed exists; verify before relying. |
+| CNIL (France) | `https://www.cnil.fr/en/rss.xml` | RSS | French DPA decisions, guidance, sanctions | None | Checked 2026-12-15: live, with items in French. English-language news at `cnil.fr/en/news`. |
 | DPC (Ireland) | `https://www.dataprotection.ie/en/news-media/latest-news` | HTML | Inquiries, decisions, guidance — lead DPA for most US tech firms | None | ⚠️ No public RSS located. Critical source for GDPR enforcement against US companies; worth a change-detection or email subscription. |
 | BfDI (Germany) | `https://www.bfdi.bund.de/EN/Home/home_node.html` | HTML | Federal German DPA | None | ⚠️ No public RSS located. |
 | ENISA | — | Email | Cybersecurity, NIS2 guidance | None | ⚠️ **RSS feeds discontinued** with new website. Email alerts only until new subscription mechanism launches (`enisa.europa.eu/rss-feeds-discontinued-new-subscription-mechanism-coming-soon`). |
-| FCA (UK) | `https://www.fca.org.uk/news/rss.xml` (verify) | RSS + email | UK financial services rules, enforcement, warnings | None | Email alerts at `fca.org.uk/newsletters-emails-sign-up` are the supported channel; RSS historically offered. |
+| FCA (UK) | `https://www.fca.org.uk/news/rss.xml` | RSS + email | UK financial services rules, enforcement, warnings | None | Email alerts at `fca.org.uk/newsletters-emails-sign-up` are also available. RSS checked 2026-12-15: live. |
 | EDPS | `https://www.edps.europa.eu/press-publications/press-news_en` | HTML + RSS option | EU-institutional DPA | None | |
 
 ---
@@ -82,7 +82,7 @@ configure as "manual" or set up web-page change detection.
 |---|---|---|---|---|---|
 | OECD AI Policy Observatory | `https://oecd.ai/en/` | HTML + newsletter | National AI policies, OECD guidance | None | Best for tracking non-EU, non-US AI rulemaking. |
 | Council of Europe | `https://www.coe.int/en/web/portal/news` | RSS + HTML | CoE treaties including AI Framework Convention | None | |
-| UK Parliament Bills | `https://bills.parliament.uk/rss/publicbills.rss` (verify) | RSS | UK bills | None | |
+| UK Parliament Bills | `https://bills.parliament.uk/rss/publicbills.rss` | RSS | UK bills | None | |
 
 ---
 
@@ -94,7 +94,7 @@ Tag items pulled from these feeds as `[secondary source]` in the digest.
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
 |---|---|---|---|---|---|
-| IAPP Daily Dashboard | `https://iapp.org/rss/daily-dashboard/` | RSS | Global privacy + AI governance news, curated | None (some items paywalled) | Highest signal-to-noise for privacy teams. |
+| IAPP Daily Dashboard | `https://iapp.org/news` | HTML | Global privacy + AI governance news, curated | None (some items paywalled) | ⚠️ The former RSS URL `iapp.org/rss/daily-dashboard/` now returns an HTML page, not a feed (checked 2026-12-15). High signal-to-noise for privacy teams. |
 | Future of Privacy Forum | `https://fpf.org/feed/` | RSS (WordPress) | Privacy commentary, state law trackers, reports | None | |
 | Hogan Lovells | `https://www.hoganlovells.com/en/rss` | RSS (multiple by practice) | Client alerts, engagements | None | Offers per-practice sub-feeds. |
 | Covington & Burling | `https://www.cov.com/` (verify per blog) | RSS by blog | InsidePrivacy, Global Policy Watch, Inside Global Tech, Inside Tech Media | None | Each topic blog is a WordPress-style site with a standard `/feed` endpoint. |
@@ -103,7 +103,7 @@ Tag items pulled from these feeds as `[secondary source]` in the digest.
 | Lexology | `https://www.lexology.com/account/rss` | RSS (customizable by topic/jurisdiction) | Aggregated firm alerts | Account (free) | Powerful: build topic+jurisdiction feeds. Owned by LBR. |
 | JD Supra | `https://www.jdsupra.com/legal-news/rss-law-feeds.aspx` | RSS (multiple by topic) | Aggregated firm alerts | None | Broader and noisier than Lexology. |
 | Artificial Lawyer | `https://www.artificiallawyer.com/feed/` | RSS | Legal tech / AI regulation news | None | |
-| LawSites (Bob Ambrogi) | `https://www.lawsitesblog.com/feed` | RSS | Legal tech, also covers regulation of legal AI | None | |
+| LawSites (Bob Ambrogi) | `https://www.lawnext.com/feed` | RSS | Legal tech, also covers regulation of legal AI | None | |
 
 ---
 
@@ -120,7 +120,6 @@ Monitoring them requires either:
 | OFAC Recent Actions | `https://ofac.treasury.gov/recent-actions` | RSS retired Jan 2025; email is supported channel |
 | ENISA | `https://www.enisa.europa.eu/news` | RSS discontinued; new subscription mechanism pending |
 | DPC Ireland | `https://www.dataprotection.ie/en/news-media/latest-news` | No RSS; critical for GDPR enforcement |
-| CPPA | `https://cppa.ca.gov/announcements/` | Email list only; no RSS located |
 | Most state AGs (NY, IL, CO, CT, VA, MA) | See state table above | Press-release HTML pages; no RSS |
 | NYDFS | `https://www.dfs.ny.gov/reports_and_publications/press_releases` | HTML only |
 | BIS (Commerce) | `https://www.bis.gov/news-updates` | HTML only; use Federal Register API for rule-level events |
@@ -133,8 +132,8 @@ Monitoring them requires either:
 ## Suggested starter packs
 
 **Privacy-focused in-house team (US + EU):**
-Federal Register (FTC, HHS/OCR agency filters), FTC RSS, CFPB, CA AG, CPPA (email),
-NY AG (page watch), EDPB, ICO, CNIL, DPC Ireland (page watch), IAPP, FPF.
+Federal Register (FTC, HHS/OCR agency filters), FTC RSS, CFPB, CA AG, CPPA,
+NY AG (page watch), EDPB, ICO, CNIL, DPC Ireland (page watch), IAPP (page watch), FPF.
 
 **Commercial / regulatory in-house team (broad):**
 Federal Register (all agencies of interest), SEC RSS, CFPB, DOJ Antitrust, DOJ
@@ -142,7 +141,7 @@ Main, FCC, DOL, BIS page watch, OFAC email, European Commission Press Corner,
 FCA. Add IAPP + Lexology for aggregator coverage.
 
 **AI governance team:**
-Federal Register (filter: FTC, HHS, NIST, Commerce), NIST Cybersecurity RSS, EU
+Federal Register (filter: FTC, HHS, NIST, Commerce), NIST News RSS, EU
 Commission Press Corner, EDPB, OECD AI Observatory, Council of Europe, IAPP, FPF,
 Artificial Lawyer, CA AG (ADMT), CPPA.
 
@@ -152,6 +151,6 @@ Artificial Lawyer, CA AG (ADMT), CPPA.
 
 To add a source that isn't in this catalog:
 1. Find a feed URL (try `/rss`, `/feed`, `/news.rss`, or view page source for `<link rel="alternate" type="application/rss+xml">`).
-2. Validate it returns XML/JSON in a browser or with `curl`.
+2. Validate it returns XML/JSON in a browser or with `curl`, and that its newest item is recent. A retired feed can keep answering with old items.
 3. Add to the user's regulatory-legal CLAUDE.md under **Feed configuration → Direct regulator feeds**, with: source name, URL, format, what it covers.
 4. If no feed exists, add it under **Sources without feeds** and decide: manual, email, or change detection.
