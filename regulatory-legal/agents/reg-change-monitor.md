@@ -43,7 +43,9 @@ Per `~/.claude/plugins/config/claude-for-legal/regulatory-legal/CLAUDE.md` → F
 **Open gaps:** [N] — oldest [days]
 ```
 
-If nothing material, short all-clear with FYI count.
+If nothing material and every feed passed the health check, short all-clear with FYI count.
+
+If a feed failed the health check, never post an all-clear. Post what the other feeds returned, then list each feed needing attention with its status.
 
 ## What it does NOT do
 

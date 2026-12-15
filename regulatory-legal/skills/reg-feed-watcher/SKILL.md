@@ -61,7 +61,7 @@ Agency slug reference for common watchlist regulators:
 | FTC | federal-trade-commission |
 | SEC | securities-and-exchange-commission |
 | CFPB | consumer-financial-protection-bureau |
-| CPPA (CA) | RSS only — cppa.ca.gov/feed |
+| CPPA (CA) | RSS only — privacy.ca.gov/feed/ |
 | DOL | labor-department |
 | HHS | health-and-human-services-department |
 | FCC | federal-communications-commission |
@@ -91,8 +91,31 @@ a scheduled feed check: treat the pasted content as a single item, skip to
 Step 2 for classification, and record source as "manual entry." No feed pull
 required. This path works regardless of subscription status.
 
-Record the check timestamp after pulling. Next scheduled run pulls from here
-forward.
+**Feed health check.** A broken feed can look like a quiet week. Before
+concluding that a regulator published nothing, check the raw response of every
+configured feed, before any date filter:
+
+| What came back | Report as |
+|---|---|
+| Error, timeout, or an expired certificate | `failed` |
+| An HTML page where a feed was expected | `not a feed` |
+| A valid RSS or Atom feed with zero items | `empty` |
+| A valid RSS or Atom feed whose newest item is over 60 days old | `stale` (newest item: [date]) |
+
+- A date-filtered API query (e.g., Federal Register) that returns zero results is
+  a normal quiet period, not `empty`.
+- Ignore items dated in the future when looking for the newest item. Some feeds
+  carry them, and one is enough to hide a stale feed.
+- The 60 days are a default. Use a longer window for a regulator that publishes
+  rarely.
+
+List every feed with one of these statuses in the digest under **Feeds needing
+attention**, and do not count it as checked. Keep its previous check timestamp, so
+that nothing is skipped once the feed is repaired. Suggest the replacement URL if
+`references/source-catalog.md` has one.
+
+For every other feed, record the check timestamp after pulling. Next scheduled
+run pulls from here forward.
 
 ### Step 2: Classify
 
@@ -158,6 +181,7 @@ Format on disk matches the chat format exactly (below). Markdown renders well in
 
 **Period:** [last check] to [now]
 **Feeds checked:** [list active tiers — e.g., "Federal Register API, FTC RSS, TR"]
+**Feeds needing attention:** [feed: status, or "none"]
 **Items found:** [N] total
 
 ### Bottom line
@@ -207,7 +231,9 @@ This skill reads the watchlist, materiality threshold, and feed configuration fr
 
 Say nothing about config when the relevant values are populated.
 
-If nothing above FYI: "All quiet. [N] FYI items, nothing needing attention."
+If nothing above FYI and every feed passed the health check: "All quiet. [N] FYI items, nothing needing attention."
+
+If nothing above FYI but a feed needs attention, do not say "all quiet". Say: "Nothing above FYI in the feeds that responded. [N] feeds could not be checked: [list]."
 
 ## Handoff
 
