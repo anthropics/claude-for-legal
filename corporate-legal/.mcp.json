@@ -1,5 +1,11 @@
 {
   "mcpServers": {
+    "IPRwise": {
+      "type": "http",
+      "url": "https://www.iprwise.com/mcp",
+      "title": "IPRwise",
+      "description": "Global IP intelligence — USPTO trademark status (TSDR), TTAB proceedings & patent dossiers, EPO/INPADOC patent families, WIPO Madrid marks & provisional refusals, Nice 2027 compliance, official filing fees, and statutory deadline calculation across 180+ jurisdictions."
+    },
     "Slack": {
       "type": "http",
       "url": "https://mcp.slack.com/mcp",
