@@ -30,6 +30,12 @@
       "title": "Definely",
       "description": "Live, deterministic access to contract structure — resolve definitions, validate cross-references, map dependencies, run structural diffs."
     },
+    "imzala.net": {
+      "type": "http",
+      "url": "https://mcp.imzala.net/mcp",
+      "title": "imzala.net",
+      "description": "Turkish law research & deterministic citation audit — 11.7M court and regulatory decisions (Court of Cassation, Council of State, Constitutional Court, KVKK Data Protection Board, Competition Authority), consolidated statutes, Official Gazette, deadline/fee calculators, and verbatim/dissenting-opinion citation verification."
+    },
     "Slack": {
       "type": "http",
       "url": "https://mcp.slack.com/mcp",
