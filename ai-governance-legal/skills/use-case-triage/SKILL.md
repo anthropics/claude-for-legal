@@ -242,9 +242,8 @@ customer data, behavioral data — flag it:
 
 **Product counsel handoff:** If this is a new product feature involving AI:
 
-> "If this use case is part of a product launch, loop in product counsel.
-> Use `/product-legal:launch-review`, if the plugin is installed — it will detect
-> the AI component and route to this plugin."
+> "If this use case is part of a product launch, loop in product counsel so the
+> AI component is reviewed alongside the rest of the launch."
 
 Only flag handoffs that are actually relevant. Don't append both as boilerplate
 to every triage.

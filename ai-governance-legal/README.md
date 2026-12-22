@@ -139,8 +139,7 @@ Your practice profile at `~/.claude/plugins/config/claude-for-legal/ai-governanc
   during setup, it uses a baseline structure — re-run setup with a reference to improve it.
 - Builder and deployer obligations are treated separately. If you're both, the skills
   ask which hat you're wearing for each task.
-- Gap analysis is manual (you point it at a regulation or guidance doc). For automated
-  monitoring, pair with the `regulatory-legal` plugin, if the plugin is installed.
+- Gap analysis is manual (you point it at a regulation or guidance doc).
 - The `## Company profile` section is the first block of `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` by convention. If
   you run other `-counsel` plugins, you can copy it across rather than re-entering
   the same context.

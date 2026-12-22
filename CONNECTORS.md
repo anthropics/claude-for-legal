@@ -23,25 +23,9 @@ Connectors shipped in the default `.mcp.json` of each plugin:
 
 | Connector | Plugins |
 |---|---|
-| **Slack** | all 12 |
-| **Google Drive** (`gdrive`) | all 12 |
-| **CourtListener** | legal-clinic, ip-legal, litigation-legal, law-student |
-| **Descrybe** | legal-clinic, ip-legal, law-student |
-| **Definely** | commercial-legal, corporate-legal |
-| **iManage** | commercial-legal, corporate-legal |
-| **Solve Intelligence** | corporate-legal, ip-legal |
-| **TopCounsel** | commercial-legal, corporate-legal, litigation-legal |
-| **Box** | corporate-legal |
-| **Ironclad** | commercial-legal |
-| **DocuSign / DocuSign CLM** | commercial-legal |
-| **Everlaw** | litigation-legal |
-| **Trellis** | litigation-legal |
-| **Aurora** | litigation-legal |
-| **Courtroom5** | legal-clinic |
+| **Slack** | ai-governance-legal, privacy-legal, legal-builder-hub |
+| **Google Drive** | ai-governance-legal, privacy-legal, legal-builder-hub |
 | **Lawve AI** | legal-builder-hub |
-| **Linear** | product-legal |
-| **Atlassian (Jira)** | product-legal |
-| **Asana** | product-legal |
 
 See the `.mcp.json` in each plugin directory for the authoritative list.
 
@@ -49,17 +33,11 @@ See the `.mcp.json` in each plugin directory for the authoritative list.
 
 These would make specific plugins significantly more useful. If you build or operate one, see "How to submit" above.
 
-- **IP management systems** (Anaqua, Clarivate IPfolio, AppColl, Patrix, Alt Legal, FoundationIP) — full docket sync for `ip-legal` portfolio tracking
-- **USPTO by customer number** — full portfolio status and deadlines, not just per-application lookup
-- **USPTO TSDR / Trademark Status** — trademark status and deadlines for `ip-legal` brand management
-- **Jira / Linear / Asana for OSS requests** — `ip-legal` OSS clearance can monitor and respond to incoming tickets
-- **Thomson Reuters** (CoCounsel, Practical Law, Westlaw) — research and drafting for every plugin
-- **SS&C Intralinks / Datasite** — VDR access for `corporate-legal` diligence
-- **Relativity / Everlaw beyond read** — eDiscovery workflow for `litigation-legal`
-- **State bar CLE trackers** — `law-student` bar prep
-- **Court e-filing systems** (PACER write, state e-filing) — with a hard irreversibility gate, obviously
-- **Global AI Regulation Tracker** (techieray.com/GlobalAIRegulationTracker) — jurisdiction-tagged AI regulation tracking with structured API. Curated, verified, multi-jurisdiction. Would be a primary-source-adjacent feed for `ai-governance-legal` and `regulatory-legal`.
-- **Regulatory primary sources** — a connector to official registers (eCFR, Federal Register, EUR-Lex, legislation.gov.uk, Federal Register of Legislation AU, Singapore Statutes Online) that bypasses the agent-blockers many legislative sites use. A curated regulatory knowledge base would be a high-value addition.
+- **Legal research platforms** (Thomson Reuters CoCounsel / Practical Law / Westlaw, CourtListener, and similar): verified citations for both plugins
+- **Global AI Regulation Tracker** (techieray.com/GlobalAIRegulationTracker): jurisdiction-tagged AI regulation tracking with a structured API. Would be a primary-source-adjacent feed for `ai-governance-legal`.
+- **Regulatory primary sources**: a connector to official registers (eCFR, Federal Register, EUR-Lex, legislation.gov.uk, Federal Register of Legislation AU, Singapore Statutes Online) that bypasses the agent-blockers many legislative sites use. Useful for `reg-gap-analysis` in both plugins.
+- **Privacy program management** (OneTrust, TrustArc, Transcend, DataGrail): data maps, DSAR queues and records of processing for `privacy-legal`
+- **Ticketing systems** (Jira, Linear, Asana): intake of AI use-case and privacy review requests
 
 ## Questions
 

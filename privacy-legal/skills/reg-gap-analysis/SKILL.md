@@ -161,8 +161,6 @@ For each category relevant to the new regulation, **research the currently opera
 
 **From PIA generation:** PIAs flag privacy policy inconsistencies → those feed here as known gaps.
 
-**To the regulatory-legal plugin (if installed):** This skill is the manual version. The monitor plugin watches feeds and triggers this analysis automatically when something changes.
-
 ## Output
 
 Save as a dated markdown doc. The remediation plan table becomes a tracker — update status as items close.
@@ -180,5 +178,5 @@ End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the 
 ## What this skill does not do
 
 - It doesn't interpret ambiguous regulatory language authoritatively. When the reg is unclear, say so: "Section X could be read as [A] or [B]. [A] is the conservative read. Suggest outside counsel if this is material."
-- It doesn't track regulatory changes proactively. It runs when you point it at a change. For proactive monitoring, see the regulatory-legal plugin.
+- It doesn't track regulatory changes proactively. It runs when you point it at a change.
 - It doesn't implement fixes. It plans them.

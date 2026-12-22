@@ -243,9 +243,8 @@ influencing decisions about individuals:
 
 **Product counsel handoff:** If this is a new product feature or launch:
 
-> "If this is part of a product launch, loop in product counsel.
-> Use `/product-legal:launch-review` — it will detect the privacy component
-> and route to this plugin."
+> "If this is part of a product launch, loop in product counsel so the privacy
+> component is reviewed alongside the rest of the launch."
 
 Only flag handoffs that are actually relevant. Don't append both as boilerplate.
 
