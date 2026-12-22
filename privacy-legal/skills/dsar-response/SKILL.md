@@ -21,7 +21,7 @@ argument-hint: "[paste the request, or describe it]"
 
 **Before pasting the request:** the request will contain the data subject's PII. Confirm your session and output storage meet your data-handling requirements. Redact anything you don't need (ID attachments, unrelated email threads). Do not store the subject's name in filenames.
 
-```
+```text
 /privacy-legal:dsar-response
 [paste the request email]
 ```
@@ -47,6 +47,7 @@ This analysis assumes the jurisdictional scope specified in your configuration. 
 ## Load the process
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` → `## DSAR process`. That section has:
+
 - The systems list (every place user data lives)
 - Identity verification method
 - Response SLA
@@ -156,7 +157,7 @@ Most regimes expect (or require) a prompt acknowledgment separate from the subst
 Do not proceed past this gate without an explicit yes.
 
 > **Note:** Both DSAR letters are externally-facing deliverables sent to the data subject. Do **not** include the work-product header from `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` `## Outputs` on either letter. Internal notes, logs, and exemption analyses that accompany the letters are attorney work product — keep those separate and prepend the work-product header per `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` `## Outputs` (which differs by user role — see `## Who's using this`).
-
+>
 > **Before sending either letter:** This is a draft for attorney review, not a response to send. Sending commits the controller to a position, may waive exemptions, and may start a regulator's clock. A licensed attorney reviews, edits, and approves before either letter goes to the data subject. Do not send unreviewed.
 
 #### Step 5a — Acknowledgment letter template
@@ -252,6 +253,7 @@ Your account is now closed. If you have questions, contact [privacy contact].
 ### Step 6: Log it
 
 DSARs get audited. Record:
+
 - Date received
 - Date identity verified
 - Date responded

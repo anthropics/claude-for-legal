@@ -3,22 +3,24 @@
 **60 seconds.** This gets you to using your plugins.
 
 ## Install in Claude Cowork
+
 1. [Install Claude Desktop](https://claude.com/download)
 2. Get access to Claude Cowork
 3. Follow the instructions in the video below:
 
-https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
+<https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5>
 
 ## Install in Claude Code
 
 1. **Open Claude Code** (in your terminal) or **Claude Cowork** (the desktop app). Not sure which you have? If you have a terminal window open with Claude in it, that's Claude Code.
 
-2. **Add the marketplace.** In Claude Code, type `/plugin marketplace add ` (with a space at the end), then **drag the unzipped `claude-for-legal` folder onto the terminal window** — it'll fill in the path. Then press Enter.
+2. **Add the marketplace.** In Claude Code, type `/plugin marketplace add` with a trailing space, then **drag the unzipped `claude-for-legal` folder onto the terminal window** — it'll fill in the path. Then press Enter.
 
    (Or type the full path: `/plugin marketplace add /Users/you/Desktop/claude-for-legal`)
 
 3. **Install your plugin.** Pick the one that matches your work from the table below (or several), then:
-   ```
+
+   ```text
    /plugin install privacy-legal@claude-for-ai-governance-and-privacy-legal
    /plugin install ai-governance-legal@claude-for-ai-governance-and-privacy-legal
    ```
@@ -26,7 +28,8 @@ https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
 4. **⚠️ Restart Claude Code.** Close and reopen. This step is not optional — the plugin isn't live until you restart.
 
 5. **Run setup.** Takes 2 minutes (quick start) or 10-15 minutes (full).
-   ```
+
+   ```text
    /privacy-legal:cold-start-interview
    ```
 

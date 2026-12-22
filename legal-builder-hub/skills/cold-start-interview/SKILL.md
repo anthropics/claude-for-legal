@@ -27,6 +27,7 @@ When probing: only report ✓ if an MCP tool call actually succeeded. Configured
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/legal-builder-hub/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -248,7 +249,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Browse the registry and pick one skill that matches a current project — install it and see how the allowlist gate feels. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 - "Here's what I installed. Want to see what else is in the registries?"
 - "The related-skills-surfacer will nudge you when you're doing something the community has a skill for. Want that on or off?"

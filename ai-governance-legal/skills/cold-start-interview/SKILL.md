@@ -26,7 +26,7 @@ argument-hint: "[--redo | --check-integrations]"
 
 When probing: only report ✓ if an MCP tool call actually succeeded. Configured-but-untested connectors should be marked ⚪ with a one-line how-to for confirming. Never report ✓ based on `.mcp.json` declarations alone — that misleads users into thinking something is wired up when it isn't.
 
-```
+```text
 /ai-governance-legal:cold-start-interview
 /ai-governance-legal:cold-start-interview --check-integrations
 ```
@@ -48,6 +48,7 @@ because builder obligations and deployer obligations are nearly opposite exercis
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -219,6 +220,7 @@ Write a `## Who's using this` section and an `## Available integrations` section
 > the inventory for now if you're not in the EU or not ready.
 
 Walk through the role options if the user isn't sure:
+
 - **Provider:** You develop an AI system (or have it developed) and place it
   on the EU market or put it into service under your own name or trademark.
 - **Deployer:** You use an AI system under your own authority, not for
@@ -244,6 +246,7 @@ in the config and move on. The inventory can be populated later.
 
 **High-level context questions** (ask lightly regardless of inventory
 choice, to size the practice):
+
 - What kind of AI touches your company today — generative, classification,
   recommendation, automation, something else?
 - Who experiences the AI — customers, employees, candidates, no humans?
@@ -255,6 +258,7 @@ choice, to size the practice):
 - Are you using AI in any decisions that affect employees or customers?
 
 **Shadow AI discovery.** After the formal tool inventory, ask: "Beyond your approved tools, what AI is actually in use?
+
 - **Embedded AI in tools you've already approved:** Slack AI summaries, Microsoft Copilot, Salesforce Einstein, Gmail smart compose, Zoom AI Companion, CRM lead scoring, email drafting assistants. Many organizations adopted these as 'productivity tools' and never triaged them as AI.
 - **Informally adopted tools:** Employees using ChatGPT, Gemini, Claude, Perplexity, or other consumer AI without central approval. Check with IT for SaaS spend, browser extension usage, and DLP alerts.
 - **Vendor AI you may not know about:** A 'CRM tool' with an AI scoring feature, a 'document system' with AI classification, a 'HR platform' with AI screening. Ask vendors directly: 'Does your product use AI or machine learning for any feature we've enabled?'
@@ -282,12 +286,14 @@ Prompts to walk through:
 - **Contractual requirements** — do enterprise customers require AI disclosures, impact assessments, or AI-specific DPA terms?
 
 **Open regulatory matters:**
+
 - Any regulator who knows you by name? Investigations, voluntary commitments,
   consent orders relating to AI?
 - Any pending procurement requirements (government contracts requiring AI
   certifications)?
 
 **Practical calibration:**
+
 > "Some teams are in full compliance mode for one or more AI-specific regimes; others are focused primarily on contract commitments from enterprise customers. Where are you on that spectrum?"
 
 ---
@@ -312,6 +318,7 @@ walk through each one.
 **Scenario prompts (tailor to builder/deployer profile):**
 
 *For deployers / internal use:*
+
 - "An HR team wants to use AI to screen resumes before a recruiter looks at them.
   What happens — is that approved, conditional, or a no?"
 - "A manager wants to use AI to summarize performance review notes before writing
@@ -322,6 +329,7 @@ walk through each one.
 - "Legal wants to use an AI assistant to first-draft NDAs."
 
 *For builders / product AI:*
+
 - "A PM wants to add an AI feature that surfaces personalized content recommendations
   based on user behavior."
 - "A product team wants to use AI to score leads and prioritize sales outreach."
@@ -329,12 +337,14 @@ walk through each one.
   What triggers a review requirement?"
 
 **For each use case, capture:**
+
 - Approved / conditional / never
 - If conditional: what does it take? (Privacy review, impact assessment, legal sign-off,
   specific vendor only, human-in-the-loop requirement, disclosure to affected parties?)
 - If never: why is it a hard no? (Specific regulation? Company policy? Past incident?)
 
 **The red lines question:**
+
 > "What's the use case that's an automatic no — the thing someone could propose
 > and you'd stop them immediately without needing to think about it?" (This feeds /use-case-triage — the skill checks proposed AI use cases against these red lines before doing anything else, and flags anything on the list as automatic stop.)
 
@@ -353,6 +363,7 @@ or credit, uses involving children.
 ### Part 4: Governance and escalation (2 min)
 
 **The team:**
+
 - How many people work on AI governance? Is there a dedicated AI ethics or
   responsible AI function, or does it sit in legal/privacy/security?
 - Who owns the relationship with AI vendors — legal, procurement, IT?
@@ -363,9 +374,11 @@ or credit, uses involving children.
 > "When a review finds something that needs someone more senior to sign off — a vendor AI agreement with training-on-data or liability issues, an AI use case that doesn't fit your registry, a regulatory gap that needs a decision, or a call above your authority — who does that go to? Give me a name or a role (the GC, the Chief Privacy Officer, your boss), or say 'I decide myself.' This is how the plugin knows when to say 'you can handle this' versus 'loop in [X].' (This feeds every skill's routing logic — /use-case-triage, /vendor-ai-review, and /reg-gap-analysis all check the escalation matrix before telling you to hand something up.)"
 
 Also ask:
+
 - Has anything been escalated to the board or C-suite over AI in the last year?
 
 **External commitments:**
+
 - Have you signed any voluntary AI commitments, adopted industry standards, or published a customer-facing AI principles page?
 - Do you publish an AI transparency report or have public AI principles?
 
@@ -611,7 +624,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Triage one real use case from your backlog — it's the fastest way to feel what the registry gives you. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 1. **Show the summary.** "Here's what I heard. The use case registry is the part to
    check hardest — did I capture your red lines correctly? Those drive the triage

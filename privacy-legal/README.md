@@ -19,7 +19,7 @@ The plugin interviews you to learn: are you a controller or processor, which reg
 
 Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` and survives plugin updates.
 
-```
+```text
 /privacy-legal:cold-start-interview
 ```
 
@@ -53,7 +53,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/priva
 
 ### 1. Setup
 
-```
+```text
 /privacy-legal:cold-start-interview
 ```
 
@@ -61,7 +61,7 @@ Have ready: your public privacy policy URL, your standard DPA, one reference PIA
 
 ### 2. Triage a new feature or processing activity
 
-```
+```text
 /privacy-legal:use-case-triage "Marketing wants to use behavioral data for ad personalization"
 ```
 
@@ -70,7 +70,7 @@ question, and offer to kick off the PIA in the same conversation.
 
 ### 3. Review a customer DPA
 
-```
+```text
 /privacy-legal:dpa-review customer-dpa.pdf
 ```
 
@@ -78,7 +78,7 @@ Output: direction auto-detected, term-by-term vs. playbook, proposed redlines, p
 
 ### 4. Handle a DSAR
 
-```
+```text
 /privacy-legal:dsar-response
 ```
 
@@ -86,7 +86,7 @@ Walks you through: classify → verify → locate → exemptions → draft. Uses
 
 ### 5. PIA a new feature
 
-```
+```text
 /privacy-legal:pia-generation "Location sharing feature"
 ```
 
@@ -98,7 +98,7 @@ Your practice profile at `~/.claude/plugins/config/claude-for-legal/privacy-lega
 
 ## File structure
 
-```
+```text
 privacy-legal/
 ├── .claude-plugin/plugin.json
 ├── .mcp.json

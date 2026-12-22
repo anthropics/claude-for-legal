@@ -18,11 +18,11 @@ argument-hint: "[feature name or description]"
 5. Write PIA in house format. Include privacy policy consistency check.
 6. Output with conditions list and named owners. Route for sign-off.
 
-```
+```text
 /privacy-legal:pia-generation "Location sharing feature"
 ```
 
-```
+```text
 /privacy-legal:pia-generation
 PRD: [Drive link]
 ```
@@ -71,6 +71,7 @@ If no prior output is found, say so explicitly — "No prior triage or PIA on th
 ## Load house style
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` → `## PIA house style`. That has:
+
 - What triggers a PIA here (may not match regulatory DPIA triggers — some teams PIA everything, some only high-risk)
 - The structure template extracted from the seed PIA
 - Typical depth

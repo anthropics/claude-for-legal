@@ -12,7 +12,7 @@ Everyone using the other legal plugins. This is the app store.
 
 Asks your practice type, industry, team size, tooling comfort. Recommends a starter pack of community skills that match. Installs the ones you pick.
 
-```
+```text
 /legal-builder-hub:cold-start-interview
 ```
 

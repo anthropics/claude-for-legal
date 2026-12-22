@@ -49,7 +49,7 @@ Multi-client practitioners (private practice — solo, small firm, large firm) w
 
 All matter data lives under:
 
-```
+```text
 ~/.claude/plugins/config/claude-for-legal/ai-governance-legal/
 ├── CLAUDE.md                       # practice-level practice profile
 └── matters/
