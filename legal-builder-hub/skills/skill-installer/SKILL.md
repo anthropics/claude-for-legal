@@ -372,7 +372,7 @@ data-to-structured-display transform, not a free-text interpolation.
 
 Template (values in `{{ }}` are replaced with validated tokens or `unknown`):
 
-```
+```text
 <!-- FRESHNESS GATE — injected by legal-builder-hub at install.
   Before executing this skill, check:
   1. Read the freshness tokens below — the installer pre-validated them at
