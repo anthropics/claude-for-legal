@@ -12,6 +12,7 @@ argument-hint: "[describe a proposed new AI practice — or omit / use --sweep f
 # /policy-monitor
 
 **Sweep mode** (no argument or `--sweep`):
+
 1. Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → outputs folder path, AI policy document, last sweep date.
 2. Use the framework below. Scan outputs folder for files since last sweep.
 3. For each output: extract approved practices → diff against current policy commitments and use case registry.
@@ -21,14 +22,16 @@ argument-hint: "[describe a proposed new AI practice — or omit / use --sweep f
 7. Present results to the human. Only after acknowledgment, update `Last policy sweep` and `gaps_found` in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`.
 
 **Direct query mode** (with description argument):
+
 1. Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → current policy commitments, use case registry, actual policy document.
 2. Parse proposed practice. Diff against policy: use case coverage, automation level, affected parties, disclosure, vendor data use, oversight.
 3. Output: covered / missing / conflicting + suggested language for each gap + registry entry if needed + timing recommendation.
 
 **Recurring runs:**
+
 Set up a recurring reminder in your own scheduler to run `/ai-governance-legal:policy-monitor` weekly. Scheduled execution requires a scheduled-tasks integration, which is not bundled with this plugin.
 
-```
+```text
 /ai-governance-legal:policy-monitor
 /ai-governance-legal:policy-monitor "We want to use AI to automatically flag expense reports for review"
 ```
@@ -56,11 +59,13 @@ The output is always the same: here's the gap, here's the suggested language.
 ## Load current state
 
 Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`:
+
 - `## AI policy commitments` — commitments extracted from the published policy
 - `## Use case registry` — approved, conditional, and never use cases
 - `## Outputs` — outputs folder path, AI policy document location, last sweep date
 
 If `## Outputs` contains `[PLACEHOLDER]`:
+>
 > "Outputs aren't configured yet. I can still run a direct-query check — describe
 > what you're planning to do and I'll diff it against your current AI policy. To
 > enable the crawl sweep, run `/ai-governance-legal:cold-start-interview` and provide the outputs
@@ -104,6 +109,7 @@ Updating the stamp before acknowledgment would let an unreviewed sweep silently 
 ### What to read in each output type
 
 **AIAs (AI Impact Assessments):**
+
 - Extract: use case approved, AI system description, deployment mode (assistive /
   augmentative / automated), conditions imposed, affected parties, vendor used,
   any disclosure requirements to affected individuals
@@ -112,12 +118,14 @@ Updating the stamp before acknowledgment would let an unreviewed sweep silently 
   deployed where policy implies human oversight
 
 **Triage results (CONDITIONAL / APPROVED outcomes):**
+
 - Extract: use case classified, tier assigned, conditions imposed
 - Flag: new use case categories not in registry, conditions that imply policy
   commitments (e.g., "must disclose to affected parties" — does the policy say you
   do this?), newly approved practices that expand policy scope
 
 **Vendor AI reviews (signed / approved):**
+
 - Extract: vendor added, data use terms agreed to, any AI-specific provisions
   accepted that differ from standard positions in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`
 - Flag: vendors added whose data use terms the policy should reference (e.g., "we
@@ -125,6 +133,7 @@ Updating the stamp before acknowledgment would let an unreviewed sweep silently 
   deviations from standard positions that the policy implies you hold
 
 **Use case registry updates:**
+
 - If new entries were added to the registry since the last sweep (directly, not
   through an AIA), check whether the policy reflects those approved categories.
 
@@ -226,6 +235,7 @@ registry — suggest registry entries to add]
 ### Parse the proposed practice
 
 Extract from the user's description:
+
 - What AI system or capability is being introduced?
 - What does it do — assistive, automated decisions, content generation?
 - Who does it affect — employees, customers, third parties?
@@ -242,7 +252,7 @@ If the description is vague, ask one clarifying question. Don't run a long intak
 Check the proposed practice against the current policy and use case registry:
 
 | Check | Current policy / registry | Proposed practice | Verdict |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Use case category | [registry — approved / conditional / never / not present] | [new use case] | 🟢 Covered / 🟡 Gap / 🔴 Conflict |
 | Scope of AI use | [what policy says AI is used for] | [new use] | |
 | Automated decisions | [policy position on automation] | [is this automated?] | |
@@ -291,7 +301,7 @@ or policy is updated to a defensible new position; never silently accept both]
 ## Use case registry
 
 [If this use case isn't in the registry: "Add to `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → Use case registry:"]
-```
+```text
 | [use case] | [Approved/Conditional] | [conditions] | — |
 ```
 
@@ -302,7 +312,8 @@ or policy is updated to a defensible new position; never silently accept both]
 [REQUIRED: "Policy update should happen before this practice goes live — or
 immediately if it's already running."
 ADVISABLE: "Can proceed; update at next policy refresh."]
-```
+
+```text
 
 ---
 

@@ -20,7 +20,7 @@ argument-hint: "[optional — scope hint, e.g. 'firm-wide', 'legal team only', '
 6. Output with the draft header ("DRAFT FOR INTERNAL LEGAL REVIEW — NOT FOR DISTRIBUTION"), the sources block, the reviewer note, and the adoption checklist.
 7. Close with the next-steps decision tree.
 
-```
+```text
 /ai-governance-legal:policy-starter
 /ai-governance-legal:policy-starter "we need an AI policy for our 30-lawyer firm"
 /ai-governance-legal:policy-starter "update our existing policy for the 2026 state AI laws"
@@ -87,6 +87,7 @@ Ask the user which sections the policy should cover. Present as a checklist —
 the user picks, you build. Do not pre-decide.
 
 > **What should the AI policy cover? Pick the sections you want in the draft:**
+>
 > 1. **Scope** — who the policy applies to (all staff, certain roles, contractors), what tools it covers (GenAI only, all AI, specific vendors), what data is in/out of scope.
 > 2. **Permitted and prohibited uses** — the approved categories, the red lines, the "ask first" cases.
 > 3. **Approval and review** — who approves a new tool, who approves a new use case, how the review request is filed, what the SLA is.
@@ -103,6 +104,7 @@ the user picks, you build. Do not pre-decide.
 After the user picks, ask the second question:
 
 > **Two more inputs before I draft:**
+>
 > - **Audience** — who's reading this? (All staff / legal team only / attorneys plus staff / client-facing version also needed) This drives tone and the glossary.
 > - **Deployment context** — (a) law firm, (b) in-house legal at a company (policy covers legal or company-wide?), (c) legal aid / clinic, (d) government. This drives which model policies I search.
 
@@ -114,7 +116,7 @@ policies and guidance.
 **Derive the model policy sources from the practice profile's `## Regulatory footprint`.** Don't hardcode US sources for a global user.
 
 | Jurisdiction | Model policy sources |
-|---|---|
+| --- | --- |
 | US | ABA Formal Opinion 512, state bar guidance (CA, FL, NY, TX all have published AI guidance), ILTA model policy, CLOC templates, peer firm published AI policies |
 | UK | Solicitors Regulation Authority risk outlook, Law Society AI principles, ICO AI guidance, Bar Council guidance |
 | EU | EU AI Act compliance framework (Article 4 AI literacy, Article 17 quality management), national DPA AI guidance (CNIL, DSB, Garante, AEPD), EDPB guidelines, EU institutions' AI policies |
@@ -139,7 +141,7 @@ flag.** The user has to decide; the skill presents options.
 
 ### Header
 
-```
+```text
 DRAFT FOR INTERNAL LEGAL REVIEW — NOT FOR DISTRIBUTION
 Prepared for: [firm / company name from practice profile]
 Date: [today's date]
@@ -158,7 +160,7 @@ a starting draft for their review, not a policy you can adopt."
 A table of the model policies / guidance / regulations the draft drew from:
 
 | Source | URL | Accessed | What the draft took from it |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | ABA Formal Op. 512 | [url] | [date] | Disclosure and competence framing |
 | ILTA Model AI Policy v.[X] | [url] | [date] | Approval workflow, data handling |
 | [State] Bar Op. [X] | [url] | [date] | Disclosure to clients |
@@ -213,6 +215,7 @@ The standard reviewer note above the header, per the `## Outputs` section of
 the practice profile. Use the block format:
 
 > **⚠️ Reviewer note**
+>
 > - **Sources:** web search ✓ / not connected — cites from training knowledge
 > - **Read:** practice profile · [N] published model policies
 > - **Flagged for your judgment:** [N] `[review]` items inline · [N] open questions per section

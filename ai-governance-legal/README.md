@@ -10,7 +10,7 @@ agreements.
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Privacy counsel / AI governance counsel** | Impact assessments, vendor AI review, reg gap analysis |
 | **Product counsel** | Use case triage, launch review with AI component |
 | **GC / Legal ops** | AI policy governance, escalation, board-level issues |
@@ -23,14 +23,14 @@ regulations actually apply — what your use case red lines are — and what goo
 assessment looks like here. Then it reads your seed documents and learns your real
 positions and house style.
 
-```
+```text
 /ai-governance-legal:cold-start-interview
 ```
 
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/ai-governance-legal:cold-start-interview` | Cold-start interview — writes your practice profile |
 | `/ai-governance-legal:ai-inventory [list \| add \| edit \| classify \| show]` | Manage the EU AI Act per-system inventory — track each system's role and risk tier |
 | `/ai-governance-legal:use-case-triage [use case]` | Classify a use case against your registry (approved / conditional / never) |
@@ -44,7 +44,7 @@ positions and house style.
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | Writes `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` from interview + seed docs |
 | **ai-inventory** | EU AI Act per-system inventory — role (provider, deployer, importer, distributor, authorized rep, product manufacturer) and risk tier per system |
 | **use-case-triage** | Classifies use cases against the registry; flags missing assessments |
@@ -59,7 +59,7 @@ positions and house style.
 
 ### 1. Setup
 
-```
+```text
 /ai-governance-legal:cold-start-interview
 ```
 
@@ -70,7 +70,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/ai-go
 
 ### 2. Triage a new use case
 
-```
+```text
 /ai-governance-legal:use-case-triage "Sales team wants to use AI to score leads automatically"
 ```
 
@@ -79,7 +79,7 @@ or not.
 
 ### 3. Run an impact assessment
 
-```
+```text
 /ai-governance-legal:aia-generation "AI-powered resume screening for HR"
 ```
 
@@ -88,7 +88,7 @@ mitigation conditions.
 
 ### 4. Review a vendor AI agreement
 
-```
+```text
 /ai-governance-legal:vendor-ai-review openai-terms.pdf
 ```
 
@@ -110,7 +110,7 @@ question to answer there.
 
 ## File structure
 
-```
+```text
 ai-governance-legal/
 ├── CLAUDE.md
 ├── README.md
@@ -139,8 +139,7 @@ Your practice profile at `~/.claude/plugins/config/claude-for-legal/ai-governanc
   during setup, it uses a baseline structure — re-run setup with a reference to improve it.
 - Builder and deployer obligations are treated separately. If you're both, the skills
   ask which hat you're wearing for each task.
-- Gap analysis is manual (you point it at a regulation or guidance doc). For automated
-  monitoring, pair with the `regulatory-legal` plugin, if the plugin is installed.
+- Gap analysis is manual (you point it at a regulation or guidance doc).
 - The `## Company profile` section is the first block of `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` by convention. If
   you run other `-counsel` plugins, you can copy it across rather than re-entering
   the same context.

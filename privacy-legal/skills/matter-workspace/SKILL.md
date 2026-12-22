@@ -50,7 +50,7 @@ Multi-client practitioners (private practice — solo, small firm, large firm) w
 
 All matter data lives under:
 
-```
+```text
 ~/.claude/plugins/config/claude-for-legal/privacy-legal/
 ├── CLAUDE.md                       # practice-level practice profile
 └── matters/
@@ -92,7 +92,7 @@ The `Active matter:` line under `## Matter workspaces` in the practice-level CLA
 Enumerate `matters/*/matter.md`. Read each file's front-matter or first few lines to extract status. Print a table:
 
 | Slug | Client | Matter type | Status | Opened | Active |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 
 Mark the currently-active matter with `*`. Include `_archived/*` under a separate "Archived" heading if any exist.
 

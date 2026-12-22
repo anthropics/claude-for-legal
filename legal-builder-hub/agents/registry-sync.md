@@ -28,7 +28,7 @@ Weekly by default.
 
 ## Output
 
-```
+```text
 🧰 **Registry sync — [date]**
 
 **Updates available for installed skills:**

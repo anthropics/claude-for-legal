@@ -7,7 +7,7 @@ In-house privacy counsel workflows: DPA review, DSAR response drafting, PIA gene
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Privacy counsel** | DPA review, PIA sign-off, reg gap analysis |
 | **Privacy program manager** | DSAR handling, PIA intake, vendor privacy review |
 | **Product counsel** | PIA generation for launches |
@@ -19,14 +19,14 @@ The plugin interviews you to learn: are you a controller or processor, which reg
 
 Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` and survives plugin updates.
 
-```
+```text
 /privacy-legal:cold-start-interview
 ```
 
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/privacy-legal:cold-start-interview` | Cold-start interview |
 | `/privacy-legal:use-case-triage [activity]` | Does this need a PIA? Quick classification + conditions |
 | `/privacy-legal:dpa-review [file]` | Review a DPA against your playbook (auto-detects direction) |
@@ -39,7 +39,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/priva
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | Writes CLAUDE.md from interview + seed docs |
 | **use-case-triage** | Does this need a PIA / DPIA / can it proceed? Policy conflict check + handoffs |
 | **dpa-review** | Bi-directional (processor/controller) DPA term-by-term review |
@@ -53,7 +53,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/priva
 
 ### 1. Setup
 
-```
+```text
 /privacy-legal:cold-start-interview
 ```
 
@@ -61,7 +61,7 @@ Have ready: your public privacy policy URL, your standard DPA, one reference PIA
 
 ### 2. Triage a new feature or processing activity
 
-```
+```text
 /privacy-legal:use-case-triage "Marketing wants to use behavioral data for ad personalization"
 ```
 
@@ -70,7 +70,7 @@ question, and offer to kick off the PIA in the same conversation.
 
 ### 3. Review a customer DPA
 
-```
+```text
 /privacy-legal:dpa-review customer-dpa.pdf
 ```
 
@@ -78,7 +78,7 @@ Output: direction auto-detected, term-by-term vs. playbook, proposed redlines, p
 
 ### 4. Handle a DSAR
 
-```
+```text
 /privacy-legal:dsar-response
 ```
 
@@ -86,7 +86,7 @@ Walks you through: classify → verify → locate → exemptions → draft. Uses
 
 ### 5. PIA a new feature
 
-```
+```text
 /privacy-legal:pia-generation "Location sharing feature"
 ```
 
@@ -98,7 +98,7 @@ Your practice profile at `~/.claude/plugins/config/claude-for-legal/privacy-lega
 
 ## File structure
 
-```
+```text
 privacy-legal/
 ├── .claude-plugin/plugin.json
 ├── .mcp.json

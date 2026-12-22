@@ -13,6 +13,7 @@ argument-hint: "[describe a proposed new practice — or omit / use --sweep for 
 # /policy-monitor
 
 **Sweep mode** (no argument or `--sweep`):
+
 1. Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` → outputs folder path, policy document, last sweep date.
 2. Run the workflow below. Scan outputs folder for files since last sweep.
 3. For each output: extract approved practices → diff against current policy commitments.
@@ -21,13 +22,14 @@ argument-hint: "[describe a proposed new practice — or omit / use --sweep for 
 6. Update Last policy sweep date in `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md`.
 
 **Direct query mode** (with description argument):
+
 1. Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` → current policy commitments + actual policy document.
 2. Parse proposed practice. Diff against policy: data categories, purposes, third parties, retention, user rights, disclosure.
 3. Output: covered / missing / conflicting + suggested language for each gap + timing recommendation.
 
 **Schedule:** Set up a recurring reminder in your own scheduler (calendar, task manager, or CI) to run `/privacy-legal:policy-monitor` weekly. Scheduled execution requires a scheduled-tasks integration, which is not bundled with this plugin.
 
-```
+```text
 /privacy-legal:policy-monitor
 /privacy-legal:policy-monitor "We want to start using behavioral data to personalize onboarding emails"
 ```
@@ -55,11 +57,13 @@ The output is always the same: here's the gap, here's the suggested language.
 ## Load current state
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md`:
+
 - `## Who we are` → `## Regulatory footprint` — the regimes in scope (GDPR, CCPA / CPRA / other state consumer privacy, GLBA, HIPAA, FERPA, COPPA, VPPA, CPNI, etc.)
 - `## Privacy policy commitments` — the commitments extracted from the published policy
 - `## Outputs` — outputs folder path, policy document location, last sweep date
 
 If `## Outputs` contains `[PLACEHOLDER]`:
+>
 > "Outputs aren't configured yet. I can still run a direct-query check — describe
 > what you're planning to do and I'll diff it against your current policy. To enable
 > the crawl sweep, run `/privacy-legal:cold-start-interview` and provide the outputs
@@ -87,7 +91,7 @@ A company with a clean privacy policy and a stale App Store label is a company w
 The website privacy policy is one notice. Federally-regulated practices require a separate, sector-specific notice that the website policy does not substitute for. If `## Regulatory footprint` includes any of the following, the sweep diffs practice against that notice in addition to the website policy — or flags its absence if no such notice has been configured:
 
 | Footprint entry | Sectoral notice to diff against | What to flag |
-|---|---|---|
+| --- | --- | --- |
 | **GLBA / Reg P** (financial institution handling NPI) | GLBA initial + annual privacy notice (12 C.F.R. Part 1016, or the functional regulator's equivalent) | Outputs implying new NPI categories, sharing with non-affiliated third parties, or changes to opt-out mechanics that the Reg P notice doesn't reflect. A DPA signed with an analytics vendor receiving NPI with no matching Reg P notice update is a gap. |
 | **HIPAA** (covered entity or BA) | Notice of Privacy Practices (45 C.F.R. § 164.520) | Outputs implying new uses or disclosures, new routine categories, or changes to patient-rights mechanics. A BAA signed with a new subcontractor flowing PHI with no matching NPP refresh is a gap. |
 | **FERPA** (school or school service provider) | Annual directory-information / rights notice (34 C.F.R. § 99.37) | Outputs implying new disclosure categories to service providers under the school-official exception, new directory-information elements, or changes that implicate parental-consent flow-through. |
@@ -97,6 +101,7 @@ The website privacy policy is one notice. Federally-regulated practices require 
 **If no sectoral notice is configured for a regime in the footprint**, surface this as a standing gap on every sweep, not a one-time finding. The sweep output should include:
 
 > **Sectoral notice coverage:**
+>
 > - [regime]: [configured notice path + last updated, or "NOT CONFIGURED — flag each sweep until resolved"]
 
 **If the sweep cannot locate the sectoral notice**, say so explicitly — do not silently default to diffing only against the website policy. A fintech DPO relying on a policy-monitor sweep that ignored GLBA would ship with an outdated regulator-facing notice and no warning. Surface the gap loudly.
@@ -132,22 +137,26 @@ Update **Last policy sweep** in `~/.claude/plugins/config/claude-for-legal/priva
 ### What to read in each output type
 
 **PIAs (Privacy Impact Assessments):**
+
 - Extract: data categories processed, purposes, third parties / subprocessors involved,
   retention periods, user rights implications, any conditions placed on the processing
 - Flag: anything in that list not present in the current privacy policy commitments
 
 **DPA reviews (signed or approved):**
+
 - Extract: subprocessors added, data locations agreed to, processing purposes covered,
   any obligations to data subjects created by the DPA terms
 - Flag: subprocessors not listed in the policy (if policy names them), new processing
   categories, new data locations, obligations inconsistent with policy
 
 **Triage results (PIA REQUIRED / PROCEED outcomes):**
+
 - Extract: what was approved, any conditions imposed that imply a public commitment
   (e.g., "disclosure to affected parties required before launch")
 - Flag: approved practices not covered by policy, conditions that require policy language
 
 **DSAR responses:**
+
 - Extract: any new data categories surfaced that weren't in previous DSAR responses,
   any systems added to the systems list
 - Flag: data categories collected but not stated in policy
@@ -238,6 +247,7 @@ defensible without updating, but cleaner with it.
 ### Parse the proposed practice
 
 Extract from the user's description:
+
 - What data is being collected or processed?
 - What's the purpose?
 - Who else is involved (vendors, partners, third parties)?
@@ -253,7 +263,7 @@ run a long intake — this mode should be fast.
 Check the proposed practice against every relevant section of the current policy:
 
 | Check | Current policy says | Proposed practice | Verdict |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Data categories | [what policy lists] | [new category if any] | 🟢 Covered / 🟡 Gap / 🔴 Conflict |
 | Purposes | [stated purposes] | [new purpose] | |
 | Third parties / subprocessors | [stated parties] | [new party if any] | |
@@ -313,6 +323,7 @@ If ADVISABLE: "Can proceed; update at next policy refresh."]
 ## Suggested language quality standards
 
 Policy language should:
+
 - Match the voice and style of the existing policy (read the actual document, not
   just the config CLAUDE.md summary, before drafting)
 - Be specific enough to be meaningful but not so specific that routine changes

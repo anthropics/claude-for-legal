@@ -3,33 +3,37 @@
 **60 seconds.** This gets you to using your plugins.
 
 ## Install in Claude Cowork
+
 1. [Install Claude Desktop](https://claude.com/download)
 2. Get access to Claude Cowork
 3. Follow the instructions in the video below:
 
-https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
+<https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5>
 
 ## Install in Claude Code
 
 1. **Open Claude Code** (in your terminal) or **Claude Cowork** (the desktop app). Not sure which you have? If you have a terminal window open with Claude in it, that's Claude Code.
 
-2. **Add the marketplace.** In Claude Code, type `/plugin marketplace add ` (with a space at the end), then **drag the unzipped `claude-for-legal` folder onto the terminal window** — it'll fill in the path. Then press Enter.
+2. **Add the marketplace.** In Claude Code, type `/plugin marketplace add` with a trailing space, then **drag the unzipped `claude-for-legal` folder onto the terminal window** — it'll fill in the path. Then press Enter.
 
    (Or type the full path: `/plugin marketplace add /Users/you/Desktop/claude-for-legal`)
 
-3. **Install your plugin.** Pick the one that matches your work from the table below, then:
-   ```
-   /plugin install privacy-legal@claude-for-legal
+3. **Install your plugin.** Pick the one that matches your work from the table below (or several), then:
+
+   ```text
+   /plugin install privacy-legal@claude-for-ai-governance-and-privacy-legal
+   /plugin install ai-governance-legal@claude-for-ai-governance-and-privacy-legal
    ```
 
 4. **⚠️ Restart Claude Code.** Close and reopen. This step is not optional — the plugin isn't live until you restart.
 
 5. **Run setup.** Takes 2 minutes (quick start) or 10-15 minutes (full).
-   ```
+
+   ```text
    /privacy-legal:cold-start-interview
    ```
 
-6. **Connect a research tool.** Citations are flagged unverified without one. In Cowork: Settings → Connectors → add CourtListener. In Claude Code: the plugin already lists the research MCP in its config; you'll be prompted to authorize it the first time a skill needs it.
+6. **Connect a research tool (optional).** Citations are flagged unverified without one. Neither plugin ships one by default. In Cowork: Settings → Connectors. In Claude Code: add it to the plugin's `.mcp.json` or use `claude mcp`.
 
 ## Install user-scoped, not project-scoped
 
@@ -37,23 +41,14 @@ When you run `/plugin install`, you may be asked whether to install for this pro
 
 It's counterintuitive: project scope feels safer. But project scope blocks the plugin from reading files outside the project folder — your outlines in Downloads, your contract in Documents, your client file in Dropbox. Most skills need to read your files. User scope doesn't give the plugin any extra access to your files — the plugin can only read files you explicitly point it at or that are in the current directory. It just means the plugin works from any folder instead of one.
 
-If you already installed project-scoped and want to switch: `/plugin uninstall <plugin>`, then `/plugin install <plugin>@claude-for-legal` from your home directory.
+If you already installed project-scoped and want to switch: `/plugin uninstall <plugin>`, then `/plugin install <plugin>@claude-for-ai-governance-and-privacy-legal` from your home directory.
 
 ## Which plugin is for me?
 
 | You are a… | Install… | First command |
-|---|---|---|
+| --- | --- | --- |
 | Privacy lawyer / DPO | `privacy-legal` | `/privacy-legal:use-case-triage` |
-| Commercial / contracts lawyer | `commercial-legal` | `/commercial-legal:review` |
-| Corporate / M&A lawyer | `corporate-legal` | `/corporate-legal:diligence-issue-extraction` |
-| Employment lawyer / HR counsel | `employment-legal` | `/employment-legal:wage-hour-qa` |
-| Product counsel | `product-legal` | `/product-legal:is-this-a-problem` |
-| IP lawyer / patent agent | `ip-legal` | `/ip-legal:clearance` |
-| Litigator (in-house or firm) | `litigation-legal` | `/litigation-legal:matter-intake` |
-| Regulatory / compliance counsel | `regulatory-legal` | `/regulatory-legal:reg-feed-watcher` |
 | AI governance lead | `ai-governance-legal` | `/ai-governance-legal:use-case-triage` |
-| Clinic supervisor (law school) | `legal-clinic` | `/legal-clinic:cold-start-interview` |
-| Law student | `law-student` | `/law-student:cold-start-interview` |
 | Legal ops / looking for skills | `legal-builder-hub` | `/legal-builder-hub:registry-browser` |
 
 ## What you're installing
@@ -64,7 +59,7 @@ Each plugin learns your playbook through a setup interview, writes it to a pract
 
 ## What's in the box
 
-12 practice-area plugins, 5 managed-agent cookbooks, 16+ connectors. The full reference is in [README.md](README.md).
+2 practice-area plugins (`privacy-legal`, `ai-governance-legal`), the `legal-builder-hub` community-skill plugin, and Slack, Google Drive, and Lawve AI connectors. The full reference is in [README.md](README.md).
 
 ## Stuck?
 

@@ -21,7 +21,7 @@ argument-hint: "[describe the use case or system, or pass a triage result]"
 6. Policy diff against `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` AI policy commitments.
 7. Output: assessment doc + conditions list + handoff flags (privacy PIA, vendor review if needed).
 
-```
+```text
 /ai-governance-legal:aia-generation "AI résumé screening for HR"
 ```
 
@@ -48,6 +48,7 @@ responsibly. They often need to happen in parallel; they're not substitutes.
 ## Load house style
 
 Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → `## Impact assessment house style`. That has:
+
 - What triggers an impact assessment at this company
 - The structure template extracted from the seed assessment
 - Typical depth
@@ -65,6 +66,7 @@ looks like the other assessments this team produces.
 Check the trigger criteria in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`.
 
 **Also check these regardless:**
+
 - Does this AI make or materially influence a decision affecting a person (employment,
   credit, access, pricing, content moderation)?
 - Does this AI process personal data about individuals?
@@ -157,6 +159,7 @@ is not a form to send them.
 ### Deployment stage and scale
 
 Ask:
+
 - **Stage:** "Is this system (a) proposed and not yet built, (b) in pilot, (c) live in production, or (d) live and scaled?"
 - **Scale:** "Roughly how many individuals are affected per [month/year]? How long has it been running?"
 - **History:** "Has it been assessed before? Has it produced decisions that were challenged, appealed, or reversed?"
@@ -180,6 +183,7 @@ A second failure mode: the footprint was set before a regime that now matters ex
 For each regime in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → `## Regulatory footprint` that applies to this system — **plus any regime surfaced by the re-derivation above** — research the currently operative risk classification framework and determine where the system lands.
 
 Research tasks:
+
 - What is the regime's own tier taxonomy (e.g., prohibited / high-risk / limited / minimal, or the regime's equivalent)?
 - What are the criteria for each tier? Cite primary sources with pinpoint references.
 - Which tier does this system fall into given its function, affected parties, and decision consequentiality?
@@ -193,7 +197,7 @@ Don't assume internal-only systems are out of scope — most regimes treat emplo
 **Provider-vs-deployer split (when `AI role: Both`).** If `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → `## Company profile` → `AI role` is `Both` (the company is both a provider/builder and a deployer), Section 6 MUST include a provider-vs-deployer mapping table per regime. Most regimes impose materially different obligations on providers (or builders) versus deployers (or users) — collapsing them into one undifferentiated list misses obligations and conflates risks. Do not combine provider and deployer obligations into a single section. Produce, per regime:
 
 | Obligation | As provider | As deployer |
-|---|---|---|
+| --- | --- | --- |
 | [specific obligation, pinpoint cite] | [what applies / does not apply / with what carve-outs] | [what applies / does not apply / with what carve-outs] |
 
 **If a high-risk or equivalent classification applies:**
@@ -290,7 +294,7 @@ three conditions required before production deployment."]
 **Provider-vs-deployer obligation split (required if `AI role: Both`):**
 
 | Obligation | As provider | As deployer |
-|---|---|---|
+| --- | --- | --- |
 | [specific obligation + pinpoint cite] | [what applies / does not apply] | [what applies / does not apply] |
 
 ---
@@ -298,7 +302,7 @@ three conditions required before production deployment."]
 ## 7. AI policy consistency
 
 | Policy commitment | Consistent? | Notes |
-|---|---|---|
+| --- | --- | --- |
 | [commitment from `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` AI policy section] | 🟢 / 🟡 / 🟠 / 🔴 | |
 
 [If any item is 🟡 or worse: policy update needed before deployment, or design needs to change.
@@ -309,7 +313,7 @@ One of them has to change — not both flagged and left open.]
 ## 8. Risks and mitigations
 
 | # | Risk | Likelihood | Impact | Mitigation | Status | Owner |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | [specific risk tied to this design — not "AI hallucination" generically] | L/M/H | L/M/H | [specific control] | Done / Planned / Gap | [name] |
 
 **Residual risk after mitigations:** [assessment]
@@ -352,7 +356,7 @@ Do not proceed past this gate without an explicit yes. DRAFT assessments for att
 Same standard as the PIA skill — risks must be **specific and tied to the design**.
 
 | Bad risk | Why bad | Better |
-|---|---|---|
+| --- | --- | --- |
 | "AI hallucination" | Applies to every LLM; says nothing | "Model may generate plausible but incorrect legal citations — support agents have no current verification step before sending to customers" |
 | "Bias" | Too vague | "Résumé scoring model trained on historical hires; if historical cohort was demographically homogeneous, underrepresented candidates may be systematically scored lower" |
 | "Vendor risk" | Circular | "OpenAI's terms permit training on API inputs by default; unless the opt-out is confirmed in the agreement, customer support messages may be used to train the model" |

@@ -11,8 +11,7 @@ comment with a link to the [CLA](CLA.md) and ask you to confirm. Reply with
 `I have read the CLA Document and I hereby sign the CLA` and the check will pass.
 You only need to do this once.
 
-## Design principle: SKILL.md encodes the right behavior; CLAUDE.md guardrails
-are the net
+## Design principle: SKILL.md encodes the right behavior; CLAUDE.md guardrails are the net
 
 Every plugin in this repo ships with two layers of instruction:
 
@@ -76,7 +75,8 @@ Examples of this rule in practice:
   decision-posture statement all shape what the skill should say and omit.
 - **Bump the plugin version on a material change.** Patch bumps for behavior
   additions; minor bumps for new skills or new required inputs.
-- **Run the validators.** `scripts/validate.py` and `scripts/lint-tool-scope.py`
-  check the structural invariants the plugin loader depends on.
+- **Run the validators.** `claude plugin validate .claude-plugin/marketplace.json`
+  and `claude plugin validate <plugin>` check the structural invariants the
+  plugin loader depends on.
 - **Do not remove the shared guardrails from CLAUDE.md.** The net stays. The
   goal is a skill that doesn't need the net, not a plugin without one.

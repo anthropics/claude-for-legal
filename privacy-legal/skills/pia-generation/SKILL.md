@@ -18,11 +18,11 @@ argument-hint: "[feature name or description]"
 5. Write PIA in house format. Include privacy policy consistency check.
 6. Output with conditions list and named owners. Route for sign-off.
 
-```
+```text
 /privacy-legal:pia-generation "Location sharing feature"
 ```
 
-```
+```text
 /privacy-legal:pia-generation
 PRD: [Drive link]
 ```
@@ -71,6 +71,7 @@ If no prior output is found, say so explicitly — "No prior triage or PIA on th
 ## Load house style
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` → `## PIA house style`. That has:
+
 - What triggers a PIA here (may not match regulatory DPIA triggers — some teams PIA everything, some only high-risk)
 - The structure template extracted from the seed PIA
 - Typical depth
@@ -172,7 +173,7 @@ recommended below; no blockers identified."]
 ## 2. Lawful basis
 
 | Purpose | Basis | Notes |
-|---|---|---|
+| --- | --- | --- |
 | [purpose 1] | [Contract / LI / Consent / etc.] | [if LI: balancing test summary; if consent: how obtained] |
 
 ---
@@ -190,7 +191,7 @@ recommended below; no blockers identified."]
 ## 4. Privacy policy consistency
 
 | Policy commitment | Consistent? | Notes |
-|---|---|---|
+| --- | --- | --- |
 | [commitment from config CLAUDE.md privacy policy section] | 🟢 / 🟡 | |
 
 [If any 🟡: policy update needed before launch, or processing needs to change]
@@ -200,7 +201,7 @@ recommended below; no blockers identified."]
 ## 5. Risks and mitigations
 
 | # | Risk | Likelihood | Impact | Mitigation | Status | Owner |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | [specific risk, tied to the design — not "data breach" generically] | L/M/H | L/M/H | [specific control] | Done / Planned / Gap | [name] |
 
 **Residual risk after mitigations:** [assessment]
@@ -210,7 +211,7 @@ recommended below; no blockers identified."]
 ## 6. Data subject rights
 
 | Right | Can be exercised? | How |
-|---|---|---|
+| --- | --- | --- |
 | Access | | |
 | Deletion | | |
 | Correction | | |
@@ -234,7 +235,7 @@ recommended below; no blockers identified."]
 Risks in a PIA should be **specific and tied to the design**, not generic. Bad risks pad the document and train readers to skim.
 
 | Bad risk | Why bad | Better |
-|---|---|---|
+| --- | --- | --- |
 | "Data breach" | Applies to everything; says nothing | "Location history accessible by support staff via the admin panel without audit logging — a malicious insider could track a user undetected" |
 | "Non-compliance with GDPR" | Circular — the PIA is supposed to *assess* compliance | Name the specific article and the gap |
 | "Users might not like it" | Vague | "Users who opted out of marketing may still receive this because the opt-out flag isn't checked in this flow" |

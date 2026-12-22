@@ -48,7 +48,7 @@ Anything else is ignored (the hub substitutes `unknown`) and surfaced as a
 finding at install.
 
 | Field | Accepted shape |
-|---|---|
+| --- | --- |
 | `last_verified` | ISO 8601 date: `YYYY-MM-DD` (e.g., `2026-04-15`). A future date is treated as `unknown`. |
 | `freshness_window` | `N days`, `N months`, or `N years`, where `N` is a positive integer ≤ 120. |
 | `freshness_category` | One of: `regulatory`, `procedural`, `stylistic`, `stable`. |

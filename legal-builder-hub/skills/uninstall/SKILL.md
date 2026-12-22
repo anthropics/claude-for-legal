@@ -20,7 +20,7 @@ Safety rules:
    and the CLAUDE.md installed starter pack table. If the skill is not recorded
    there, refuse and tell the user.
 2. **Never uninstall a first-party plugin's skill.** The 12 core plugins that
-   ship with claude-for-legal are off-limits from this command. If the named
+   ship with claude-for-ai-governance-and-privacy-legal are off-limits from this command. If the named
    skill resolves to a path inside one of those plugins, refuse.
 3. **Confirm before removing files.** Show the user every path that will be
    deleted. Proceed only on explicit `yes`.

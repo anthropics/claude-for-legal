@@ -19,7 +19,7 @@ argument-hint: "[regulation name, or paste regulatory text, or attach a document
 5. Prioritize gaps. Output: remediation plan with must-do / should-do / already compliant / accepted gaps.
 6. Save as dated markdown doc for the file.
 
-```
+```text
 /ai-governance-legal:reg-gap-analysis "EU AI Act high-risk provisions"
 ```
 
@@ -43,6 +43,7 @@ judgment call.
 ## Load current state
 
 Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`:
+
 - `## Regulatory footprint` — what already applies
 - `## Use case registry` — what AI you're actually running, and under what conditions
 - `## AI policy commitments` — what you've publicly or contractually committed to
@@ -89,10 +90,11 @@ Before diffing, answer:
 Read the regulation, guidance, or summary. List every substantive requirement:
 
 | # | Requirement | Citation | Category |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [requirement] | [section] | [see categories below] |
 
 **Categories:**
+
 - **Transparency** — disclosures to users, employees, or affected parties about AI use
 - **Impact assessment** — required documentation before deployment
 - **Human oversight** — mandatory human review, override, or appeals mechanisms
@@ -151,7 +153,7 @@ Not every gap is equal. Sort by:
 ### Must-do before enforcement
 
 | Gap | Fix | Owner | Due | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [gap] | [specific fix] | [name] | [date] | [ ] |
 
 ### Should-do (important but not blocking enforcement)
@@ -206,10 +208,6 @@ systems → those feed here when a regulation is new or coverage is uncertain.
 **From use case triage:** Newly triaged use cases that hit regulatory triggers →
 gap analysis runs on the specific requirement for that use case type.
 
-**To regulatory-legal plugin, if the plugin is installed:** This skill is the manual
-version. The monitor plugin watches feeds and triggers this analysis automatically
-when something relevant changes.
-
 ---
 
 ## Output
@@ -235,7 +233,7 @@ End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the 
   When the reg is genuinely ambiguous: say so, state the conservative read, and
   flag for outside counsel if the issue is material.
 - It doesn't track regulatory changes proactively. It runs when you point it at a
-  change. For proactive monitoring, see the `regulatory-legal` plugin, if the plugin is installed.
+  change.
 - It doesn't implement fixes. It plans them.
 - It doesn't substitute for sector-specific legal counsel where specialized knowledge
   is required (healthcare AI, financial services model risk management, etc.).
