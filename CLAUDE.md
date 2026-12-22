@@ -8,7 +8,7 @@ hooks) or plugin metadata, not application code.
 
 ## Layout
 
-```
+```text
 .claude-plugin/marketplace.json   # the marketplace manifest — one entry per plugin
 <plugin>/                         # ai-governance-legal, privacy-legal, legal-builder-hub
   .claude-plugin/plugin.json      # plugin manifest (name, version, description, author)
