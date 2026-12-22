@@ -7,11 +7,12 @@ Reference agents, skills, and data connectors for in-house privacy and AI govern
 Everything here installs as a [Claude Cowork](https://claude.com/product/cowork) or [Claude Code](https://claude.com/product/claude-code) plugin.
 
 ## Getting started in Cowork
+
 - [Install Claude Desktop](https://claude.com/download)
 - Get access to Claude Cowork
 - Follow the instructions in the video below:
 
-https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
+<https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5>
 
 > [!IMPORTANT]
 > **Every output from these plugins is a draft for attorney review — not legal advice, not a legal conclusion, not a substitute for a lawyer.** They are built with guardrails that reflect that: source attribution on every citation, conservative defaults on privilege and subjective legal calls, jurisdiction assumptions surfaced, and explicit gates before anything is filed, sent, or relied on. A lawyer reviews, verifies, and takes professional responsibility for anything that leaves the building. These plugins make that review faster; they do not replace it.
@@ -53,7 +54,7 @@ Each agent is named for the workflow it runs. Start with the ones that match you
 
 ## Repository Layout
 
-```
+```text
 ai-governance-legal/      # AI use-case triage, AIAs, vendor AI review, AI reg gap-check, AI inventory
 privacy-legal/            # DPA, DSAR, PIA, privacy triage, policy monitor
 legal-builder-hub/        # community skill discovery and install with a trust gate
@@ -64,7 +65,7 @@ references/               # shared templates (company profile, dashboard) used b
 
 Each plugin directory has the same shape:
 
-```
+```text
 <plugin>/
   .claude-plugin/plugin.json
   .mcp.json               # MCP connectors
@@ -159,7 +160,7 @@ All three plugins ship with Slack and Google Drive in their default `.mcp.json`.
 | **Lawve AI** | Curated library of community legal AI skills | `legal-builder-hub` | Customer subscription |
 
 > **Citations.** None of the plugins ships a legal research connector. Citations from model knowledge alone are flagged `[verify]`, and the reviewer note above the deliverable records that sources weren't verified. Add a research connector to a plugin's `.mcp.json` (or via `claude mcp`) if you want citations checked against current databases.
-
+>
 > **Building a connector?** See [CONNECTORS.md](./CONNECTORS.md) for what a good legal MCP server looks like and how to submit yours for inclusion.
 
 ## Claude for Microsoft 365
@@ -201,6 +202,7 @@ The cold-start interview is the first thing to run in any plugin.
 | `/ai-governance-legal:policy-starter` | policy-starter | Draft a firm AI usage policy from published model policies, adapted to your practice profile |
 | `/ai-governance-legal:customize` | customize | Change one part of your practice profile without re-running setup |
 | `/ai-governance-legal:matter-workspace` | matter-workspace | Manage matter workspaces (practice-level) |
+
 ### privacy-legal
 
 | Command | Skill | What it does |
@@ -214,6 +216,7 @@ The cold-start interview is the first thing to run in any plugin.
 | `/privacy-legal:policy-monitor` | policy-monitor | Keep the privacy policy current with practice |
 | `/privacy-legal:customize` | customize | Change one part of your practice profile without re-running setup |
 | `/privacy-legal:matter-workspace` | matter-workspace | Manage matter workspaces (practice-level) |
+
 ### legal-builder-hub
 
 | Command | Skill | What it does |
