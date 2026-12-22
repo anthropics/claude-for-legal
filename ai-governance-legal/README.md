@@ -10,7 +10,7 @@ agreements.
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Privacy counsel / AI governance counsel** | Impact assessments, vendor AI review, reg gap analysis |
 | **Product counsel** | Use case triage, launch review with AI component |
 | **GC / Legal ops** | AI policy governance, escalation, board-level issues |
@@ -30,7 +30,7 @@ positions and house style.
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/ai-governance-legal:cold-start-interview` | Cold-start interview — writes your practice profile |
 | `/ai-governance-legal:ai-inventory [list \| add \| edit \| classify \| show]` | Manage the EU AI Act per-system inventory — track each system's role and risk tier |
 | `/ai-governance-legal:use-case-triage [use case]` | Classify a use case against your registry (approved / conditional / never) |
@@ -44,7 +44,7 @@ positions and house style.
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | Writes `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` from interview + seed docs |
 | **ai-inventory** | EU AI Act per-system inventory — role (provider, deployer, importer, distributor, authorized rep, product manufacturer) and risk tier per system |
 | **use-case-triage** | Classifies use cases against the registry; flags missing assessments |

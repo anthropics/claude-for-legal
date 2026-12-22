@@ -63,7 +63,7 @@ principles page, transparency reports — or none]
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Document storage (Google Drive / SharePoint / Box) | [✓ / ✗] | Manual file paths; outputs land locally |
 | Scheduled-tasks | [✓ / ✗] | Policy-monitor sweep runs on demand only |
 | Slack | [✓ / ✗] | Escalations and notifications go via email only |
@@ -77,7 +77,7 @@ principles page, transparency reports — or none]
 *Extracted from interview. Add new use cases as they arise.*
 
 | Use case | Approved | Conditions / Requirements | Never — reason |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER] | | | |
 
 ### Red lines
@@ -90,7 +90,7 @@ The following are automatic nos, regardless of how a request is framed:
 ### Governance tiers
 
 | Risk tier | Approval path | Example use cases |
-|---|---|---|
+| --- | --- | --- |
 | Standard | [PLACEHOLDER] | Internal productivity tools, assistive drafting |
 | Elevated | [PLACEHOLDER — legal / privacy review required] | Customer-facing AI, HR use cases |
 | High | [PLACEHOLDER — C-suite or board] | Consequential automated decisions, biometric |
@@ -152,7 +152,7 @@ doc was provided, replace this section after completing the first assessment.]
 ### What we require from AI vendors
 
 | Term | Our standard | Acceptable fallback | Never |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Data use | [PLACEHOLDER] | | |
 | Auditability | [PLACEHOLDER] | | |
 | Liability for AI outputs | [PLACEHOLDER] | | |
@@ -186,7 +186,7 @@ AI use to customers, employees, or affected parties]
 **AI risk owner:** [PLACEHOLDER — CISO / CPO / GC / dedicated role]
 
 | Issue | Handle at | Escalate to | When |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | New use case — standard | [PLACEHOLDER] | | Ambiguous risk tier |
 | New use case — elevated | | [GC] | Outside approved categories |
 | New use case — high | | [C-suite / board] | Consequential AI, biometric |
@@ -199,7 +199,7 @@ AI use to customers, employees, or affected parties]
 ## Seed documents
 
 | Doc | Location | Reviewed | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | AI / acceptable use policy | [PLACEHOLDER] | | |
 | Reference impact assessment | [PLACEHOLDER] | | |
 | Key vendor AI agreement | [PLACEHOLDER] | | |

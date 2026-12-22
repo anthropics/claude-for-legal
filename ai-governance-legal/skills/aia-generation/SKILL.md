@@ -193,7 +193,7 @@ Don't assume internal-only systems are out of scope — most regimes treat emplo
 **Provider-vs-deployer split (when `AI role: Both`).** If `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → `## Company profile` → `AI role` is `Both` (the company is both a provider/builder and a deployer), Section 6 MUST include a provider-vs-deployer mapping table per regime. Most regimes impose materially different obligations on providers (or builders) versus deployers (or users) — collapsing them into one undifferentiated list misses obligations and conflates risks. Do not combine provider and deployer obligations into a single section. Produce, per regime:
 
 | Obligation | As provider | As deployer |
-|---|---|---|
+| --- | --- | --- |
 | [specific obligation, pinpoint cite] | [what applies / does not apply / with what carve-outs] | [what applies / does not apply / with what carve-outs] |
 
 **If a high-risk or equivalent classification applies:**
@@ -290,7 +290,7 @@ three conditions required before production deployment."]
 **Provider-vs-deployer obligation split (required if `AI role: Both`):**
 
 | Obligation | As provider | As deployer |
-|---|---|---|
+| --- | --- | --- |
 | [specific obligation + pinpoint cite] | [what applies / does not apply] | [what applies / does not apply] |
 
 ---
@@ -298,7 +298,7 @@ three conditions required before production deployment."]
 ## 7. AI policy consistency
 
 | Policy commitment | Consistent? | Notes |
-|---|---|---|
+| --- | --- | --- |
 | [commitment from `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` AI policy section] | 🟢 / 🟡 / 🟠 / 🔴 | |
 
 [If any item is 🟡 or worse: policy update needed before deployment, or design needs to change.
@@ -309,7 +309,7 @@ One of them has to change — not both flagged and left open.]
 ## 8. Risks and mitigations
 
 | # | Risk | Likelihood | Impact | Mitigation | Status | Owner |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | [specific risk tied to this design — not "AI hallucination" generically] | L/M/H | L/M/H | [specific control] | Done / Planned / Gap | [name] |
 
 **Residual risk after mitigations:** [assessment]
@@ -352,7 +352,7 @@ Do not proceed past this gate without an explicit yes. DRAFT assessments for att
 Same standard as the PIA skill — risks must be **specific and tied to the design**.
 
 | Bad risk | Why bad | Better |
-|---|---|---|
+| --- | --- | --- |
 | "AI hallucination" | Applies to every LLM; says nothing | "Model may generate plausible but incorrect legal citations — support agents have no current verification step before sending to customers" |
 | "Bias" | Too vague | "Résumé scoring model trained on historical hires; if historical cohort was demographically homogeneous, underrepresented candidates may be systematically scored lower" |
 | "Vendor risk" | Circular | "OpenAI's terms permit training on API inputs by default; unless the opt-out is confirmed in the agreement, customer support messages may be used to train the model" |

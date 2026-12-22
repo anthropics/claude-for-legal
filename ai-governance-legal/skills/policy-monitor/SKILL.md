@@ -242,7 +242,7 @@ If the description is vague, ask one clarifying question. Don't run a long intak
 Check the proposed practice against the current policy and use case registry:
 
 | Check | Current policy / registry | Proposed practice | Verdict |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Use case category | [registry — approved / conditional / never / not present] | [new use case] | 🟢 Covered / 🟡 Gap / 🔴 Conflict |
 | Scope of AI use | [what policy says AI is used for] | [new use] | |
 | Automated decisions | [policy position on automation] | [is this automated?] | |

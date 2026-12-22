@@ -184,7 +184,7 @@ Write the answer to a `## Freshness reminders` section in the profile (insert af
 ## Freshness reminders
 
 | Content category | Max age before reminder | Rationale |
-|---|---|---|
+| --- | --- | --- |
 | regulatory | 6 months | Regulators update frequently; enforcement priorities shift |
 | procedural | 12 months | Court rules and procedures change slower |
 | stylistic | 24 months | House style, formatting templates |
@@ -216,7 +216,7 @@ If the user gave tighter numbers, write those in place of the defaults. If the u
 Map the profile to registry skills:
 
 | Profile | Starter pack |
-|---|---|
+| --- | --- |
 | In-house commercial, tech | commercial-legal plugin + lpm-skills (matter intake, scope control) |
 | Privacy counsel | privacy-legal plugin + any community DPA/PIA skills |
 | Firm litigation | litigation-legal plugin + lpm-skills (matter planning, budget) |

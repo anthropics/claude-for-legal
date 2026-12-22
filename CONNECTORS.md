@@ -22,7 +22,7 @@ The plugins are at their best when connected to authoritative sources. If you bu
 Connectors shipped in the default `.mcp.json` of each plugin:
 
 | Connector | Plugins |
-|---|---|
+| --- | --- |
 | **Slack** | ai-governance-legal, privacy-legal, legal-builder-hub |
 | **Google Drive** | ai-governance-legal, privacy-legal, legal-builder-hub |
 | **Lawve AI** | legal-builder-hub |

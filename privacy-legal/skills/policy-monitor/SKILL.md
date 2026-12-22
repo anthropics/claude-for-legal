@@ -87,7 +87,7 @@ A company with a clean privacy policy and a stale App Store label is a company w
 The website privacy policy is one notice. Federally-regulated practices require a separate, sector-specific notice that the website policy does not substitute for. If `## Regulatory footprint` includes any of the following, the sweep diffs practice against that notice in addition to the website policy — or flags its absence if no such notice has been configured:
 
 | Footprint entry | Sectoral notice to diff against | What to flag |
-|---|---|---|
+| --- | --- | --- |
 | **GLBA / Reg P** (financial institution handling NPI) | GLBA initial + annual privacy notice (12 C.F.R. Part 1016, or the functional regulator's equivalent) | Outputs implying new NPI categories, sharing with non-affiliated third parties, or changes to opt-out mechanics that the Reg P notice doesn't reflect. A DPA signed with an analytics vendor receiving NPI with no matching Reg P notice update is a gap. |
 | **HIPAA** (covered entity or BA) | Notice of Privacy Practices (45 C.F.R. § 164.520) | Outputs implying new uses or disclosures, new routine categories, or changes to patient-rights mechanics. A BAA signed with a new subcontractor flowing PHI with no matching NPP refresh is a gap. |
 | **FERPA** (school or school service provider) | Annual directory-information / rights notice (34 C.F.R. § 99.37) | Outputs implying new disclosure categories to service providers under the school-official exception, new directory-information elements, or changes that implicate parental-consent flow-through. |
@@ -253,7 +253,7 @@ run a long intake — this mode should be fast.
 Check the proposed practice against every relevant section of the current policy:
 
 | Check | Current policy says | Proposed practice | Verdict |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Data categories | [what policy lists] | [new category if any] | 🟢 Covered / 🟡 Gap / 🔴 Conflict |
 | Purposes | [stated purposes] | [new purpose] | |
 | Third parties / subprocessors | [stated parties] | [new party if any] | |

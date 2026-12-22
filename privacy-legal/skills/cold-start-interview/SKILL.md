@@ -322,7 +322,7 @@ goes to [GC / CPO / name].
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Document storage (Drive / SharePoint) | [✓ / ✗] | Outputs saved locally; policy-monitor sweep runs in direct-query mode only |
 | Slack | [✓ / ✗] | Breach / triage notifications delivered inline instead of posted |
 | Scheduled tasks | [✓ / ✗] | Policy-monitor sweep runs on demand only |
@@ -336,7 +336,7 @@ goes to [GC / CPO / name].
 ### When we are the processor (customer DPAs)
 
 | Term | Our standard | Fallback | Never |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Audit rights | [e.g., SOC 2 Type II annual] | [e.g., virtual audit on 60 days' notice] | [on-site without notice] |
 | Breach notification | [e.g., team's standard window from discovery] | [e.g., team's acceptable fallback] | [windows tighter than the team can meet] |
 | Subprocessor changes | [e.g., advance notice, customer may object] | [notice only] | [approval required per subprocessor] |
@@ -349,7 +349,7 @@ goes to [GC / CPO / name].
 ### When we are the controller (vendor DPAs)
 
 | Term | We require | Acceptable | Never accept |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [Term] | [what we require] | [what we'll accept] | [what we won't accept] |
 
 ### The one thing
@@ -396,7 +396,7 @@ or edit this section.*
 ## Escalation
 
 | Issue type | Handle at | Escalate to | When |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Routine DSAR | [handler] | [you] | Unusual scope, litigation hold, potential dispute |
 | Customer DPA negotiation | [you] | [GC] | Outside fallbacks above |
 | PIA for high-risk processing | [you + review committee?] | [GC / DPO] | Biometric, children, automated decisions |
@@ -408,7 +408,7 @@ or edit this section.*
 ## Seed documents
 
 | Doc | Location | Date reviewed | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Privacy policy | [URL] | [date] | [version] |
 | DPA template | [path/link] | [date] | |
 | Reference PIA | [path/link] | [date] | "[name of product/feature it was for]" |

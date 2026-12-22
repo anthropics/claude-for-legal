@@ -60,7 +60,7 @@ Before diffing, answer:
 Read the regulation (or summary/guidance). List every substantive requirement as a discrete item:
 
 | # | Requirement | Citation | Category |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [requirement as stated] | [section] | [Notice / Rights / Security / Vendor / Other] |
 
 **Categories:**
@@ -118,7 +118,7 @@ Prepend the work-product header from `~/.claude/plugins/config/claude-for-legal/
 ### Must-do before enforcement
 
 | Gap | Fix | Owner | Due | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [gap] | [specific fix] | [name] | [date] | [ ] |
 
 ### Should-do (lower risk, not blocking)

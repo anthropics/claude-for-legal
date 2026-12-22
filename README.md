@@ -30,7 +30,7 @@ What's in the repo:
 Each agent is named for the workflow it runs. Start with the ones that match your work, then tune the underlying skill, the practice profile, and the connectors to how your team does it.
 
 | Agent | What it does | Plugin | Command |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **DSAR Responder** | Drafts DSAR acknowledgments and substantive responses within statutory timelines | `privacy-legal` | `/privacy-legal:dsar-response` |
 | **DPA Reviewer** | Reviews a DPA against your playbook as controller or processor | `privacy-legal` | `/privacy-legal:dpa-review` |
 | **PIA Generator** | Generates a Privacy Impact Assessment in house format for a new feature or activity | `privacy-legal` | `/privacy-legal:pia-generation` |
@@ -112,7 +112,7 @@ Updates: `/plugin update`.
 ## How It Fits Together
 
 | | What it is | Where it lives |
-|---|---|---|
+| --- | --- | --- |
 | **Plugins** | Self-contained bundles: skills, agents, hooks, and a template practice profile. Install the ones you need. | `<plugin>/` |
 | **Skills** | Domain expertise, conventions, and step-by-step methods Claude draws on automatically when relevant, plus slash actions you trigger explicitly: `/privacy-legal:dsar-response`, `/ai-governance-legal:aia-generation`. | `<plugin>/skills/<skill>/SKILL.md` |
 | **Agents** | Scheduled workflows (e.g. the hub's registry sync). Run in the background. | `<plugin>/agents/` |
@@ -126,7 +126,7 @@ Everything is markdown and JSON. No build step.
 Each plugin's cold-start interview is what tailors it to your team. Start there.
 
 | Plugin | What it adds |
-|---|---|
+| --- | --- |
 | **[privacy-legal](./privacy-legal)** | Privacy triage (PIA vs DPIA vs proceed), PIA generation, DPA review as controller or processor, DSAR response. Policy monitor watches drift between policy and practice. |
 | **[ai-governance-legal](./ai-governance-legal)** | AI use-case triage against your registry. Impact assessments across regimes in scope. Vendor AI review. Reg-to-policy gap analysis. EU AI Act per-system inventory. AI usage policy starter. |
 | **[legal-builder-hub](./legal-builder-hub)** | Community skill discovery and install with a real trust layer — watched registries, a QA framework (`/legal-builder-hub:skills-qa`), SHA-pinned updates, and a mandatory trust check before anything lands in your environment. |
@@ -153,7 +153,7 @@ Community skills go through the same design review (`/legal-builder-hub:skills-q
 All three plugins ship with Slack and Google Drive in their default `.mcp.json`. A connector gives Claude the ability to read from and (where scoped) write to your data; the skills use them.
 
 | Connector | What it gives Claude | Plugins | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Slack** | Read channels, search, send messages and canvases | all | Your workspace |
 | **Google Drive** | Read docs, sheets, slides; fetch by link | all | Your account |
 | **Lawve AI** | Curated library of community legal AI skills | `legal-builder-hub` | Customer subscription |
@@ -190,7 +190,7 @@ The cold-start interview is the first thing to run in any plugin.
 ### ai-governance-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/ai-governance-legal:cold-start-interview` | cold-start-interview | Cold-start — learns your AI governance practice |
 | `/ai-governance-legal:ai-inventory` | ai-inventory | EU AI Act per-system inventory — track each system's role and risk tier |
 | `/ai-governance-legal:use-case-triage` | use-case-triage | Classify AI use case — approved, conditional, or no |
@@ -204,7 +204,7 @@ The cold-start interview is the first thing to run in any plugin.
 ### privacy-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/privacy-legal:cold-start-interview` | cold-start-interview | Cold-start — learns your privacy practice |
 | `/privacy-legal:use-case-triage` | use-case-triage | Determine PIA vs GDPR DPIA vs proceed |
 | `/privacy-legal:pia-generation` | pia-generation | Generate a Privacy Impact Assessment in house format |
@@ -217,7 +217,7 @@ The cold-start interview is the first thing to run in any plugin.
 ### legal-builder-hub
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/legal-builder-hub:cold-start-interview` | cold-start-interview | Practice profile interview and starter-pack recommendation |
 | `/legal-builder-hub:registry-browser` | registry-browser | Search watched registries for community legal skills |
 | `/legal-builder-hub:skill-installer` | skill-installer | Install a community skill with trust checks |

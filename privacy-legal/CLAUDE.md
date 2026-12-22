@@ -50,7 +50,7 @@ with respect to [whose data]. Data lives in [regions]. Privacy team is [N] peopl
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Document storage (Drive / SharePoint) | [PLACEHOLDER ✓/✗] | Outputs saved locally; policy-monitor sweep runs in direct-query mode only |
 | Slack | [PLACEHOLDER ✓/✗] | Breach / triage notifications delivered inline instead of posted |
 | Scheduled tasks | [PLACEHOLDER ✓/✗] | Policy-monitor sweep runs on demand only |
@@ -64,7 +64,7 @@ with respect to [whose data]. Data lives in [regions]. Privacy team is [N] peopl
 ### When we are the processor
 
 | Term | Our standard | Fallback | Never |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Audit rights | [PLACEHOLDER] | | |
 | Breach notification | [PLACEHOLDER] | | |
 | Subprocessor changes | [PLACEHOLDER] | | |
@@ -75,7 +75,7 @@ with respect to [whose data]. Data lives in [regions]. Privacy team is [N] peopl
 ### When we are the controller
 
 | Term | We require | Acceptable | Never accept |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER] | | | |
 
 ### The one thing
@@ -118,7 +118,7 @@ with respect to [whose data]. Data lives in [regions]. Privacy team is [N] peopl
 ## Escalation
 
 | Issue | Handle at | Escalate to | When |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Routine DSAR | [PLACEHOLDER] | | |
 | DPA negotiation | | | |
 | High-risk PIA | | | |
@@ -130,7 +130,7 @@ with respect to [whose data]. Data lives in [regions]. Privacy team is [N] peopl
 ## Seed documents
 
 | Doc | Location | Reviewed | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Privacy policy | [PLACEHOLDER] | | |
 | DPA template | [PLACEHOLDER] | | |
 | Reference PIA | [PLACEHOLDER] | | |

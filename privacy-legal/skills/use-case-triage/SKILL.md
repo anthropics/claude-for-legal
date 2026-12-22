@@ -191,7 +191,7 @@ is in conflict.]
 *If PIA REQUIRED or DPIA MANDATORY — conditions before proceeding:*
 
 | Requirement | Owner | Done? |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., Privacy Impact Assessment — full DPIA format] | [Privacy counsel] | ☐ |
 | [e.g., Legitimate interest assessment (if LI basis)] | [Privacy counsel] | ☐ |
 | [e.g., DPO consultation (DPIA mandatory track)] | [DPO] | ☐ |
@@ -256,7 +256,7 @@ If the user presents a feature list, roadmap, or backlog — summary table first
 then expand each non-PROCEED entry:
 
 | # | Activity | Classification | Key condition / blocker |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [activity] | 🟢 Proceed | — |
 | 2 | [activity] | 🟡 PIA required | Lawful-basis assessment needed; vendor DPA not in place |
 | 3 | [activity] | 🟠 DPIA mandatory | Large-scale special category data |
