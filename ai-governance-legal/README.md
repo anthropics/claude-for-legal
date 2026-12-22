@@ -23,7 +23,7 @@ regulations actually apply — what your use case red lines are — and what goo
 assessment looks like here. Then it reads your seed documents and learns your real
 positions and house style.
 
-```
+```text
 /ai-governance-legal:cold-start-interview
 ```
 
@@ -59,7 +59,7 @@ positions and house style.
 
 ### 1. Setup
 
-```
+```text
 /ai-governance-legal:cold-start-interview
 ```
 
@@ -70,7 +70,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/ai-go
 
 ### 2. Triage a new use case
 
-```
+```text
 /ai-governance-legal:use-case-triage "Sales team wants to use AI to score leads automatically"
 ```
 
@@ -79,7 +79,7 @@ or not.
 
 ### 3. Run an impact assessment
 
-```
+```text
 /ai-governance-legal:aia-generation "AI-powered resume screening for HR"
 ```
 
@@ -88,7 +88,7 @@ mitigation conditions.
 
 ### 4. Review a vendor AI agreement
 
-```
+```text
 /ai-governance-legal:vendor-ai-review openai-terms.pdf
 ```
 
@@ -110,7 +110,7 @@ question to answer there.
 
 ## File structure
 
-```
+```text
 ai-governance-legal/
 ├── CLAUDE.md
 ├── README.md
