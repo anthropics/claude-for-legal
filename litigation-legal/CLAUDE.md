@@ -382,7 +382,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 *Default 3×3. Customize the cell language and thresholds to what you actually use.*
 
 |                         | Low likelihood   | Medium likelihood | High likelihood |
-|-------------------------|------------------|-------------------|-----------------|
+| ----------------------- | ---------------- | ----------------- | --------------- |
 | **High severity**       | Monitor          | Priority          | **Critical**    |
 | **Medium severity**     | Routine          | Priority          | Priority        |
 | **Low severity**        | Routine          | Routine           | Monitor         |

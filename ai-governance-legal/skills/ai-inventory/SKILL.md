@@ -61,7 +61,7 @@ obligations themselves are derived in conversation, not from a table.
 Render as a compact table:
 
 | ID | Name | Owner | Status | EU nexus | Role | Tier | Next review |
-|----|------|-------|--------|----------|------|------|-------------|
+| ---- | ------ | ------- | -------- | ---------- | ------ | ------ | ------------- |
 | sys-001 | Resume screening | HR / Jamie | in_production | yes | deployer | high_risk | 2026-08-01 |
 | sys-002 | Email drafting assistant | IT / Priya | in_production | no | deployer | limited | 2026-12-01 |
 
