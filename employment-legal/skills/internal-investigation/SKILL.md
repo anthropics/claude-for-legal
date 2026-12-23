@@ -77,6 +77,7 @@ Ask the following in a single block:
 > To open the investigation log I need a few things:
 >
 > **The matter**
+>
 > - What is the allegation or concern in plain terms?
 > - Who is the complainant (or what triggered this — complaint, tip, audit,
 >   manager observation)?
@@ -86,6 +87,7 @@ Ask the following in a single block:
 >   If no: flag privilege risk before proceeding.)
 >
 > **Investigation type** (helps me suggest the right sources checklist)
+>
 > - HR: harassment / discrimination / retaliation
 > - Financial misconduct: expense fraud / procurement irregularities / embezzlement
 > - Executive misconduct: COI / undisclosed relationships / governance failures
@@ -94,6 +96,7 @@ Ask the following in a single block:
 >
 > **Representation and employer status** (surfaces parallel legal frameworks
 > that change interview procedure)
+>
 > - Is the respondent, the complainant, or any anticipated witness represented
 >   by a union or covered by a collective bargaining agreement? (If yes, flag
 >   for Weingarten research — representational rights at investigatory
@@ -162,6 +165,7 @@ are not applicable (I'll mark them N/A) or if there are additional sources
 specific to this situation."
 
 **HR investigation sources (harassment/discrimination/retaliation):**
+
 ```yaml
 sources:
   - id: 1
@@ -215,6 +219,7 @@ sources:
 ```
 
 **Financial misconduct sources:**
+
 ```yaml
 sources:
   - id: 1
@@ -264,6 +269,7 @@ sources:
 ```
 
 **Executive misconduct sources:**
+
 ```yaml
 sources:
   - id: 1
@@ -314,6 +320,7 @@ sources:
 ```
 
 **Whistleblower sources:**
+
 ```yaml
 sources:
   - id: 1
@@ -380,6 +387,7 @@ data belongs to. If only one, proceed.
 ### Step 2 — Identify the data type
 
 Ask (if not clear from context):
+
 - Interview notes (whose interview?)
 - Document batch (emails, records, files)
 - Attorney notes or observations
@@ -393,6 +401,7 @@ set to pull slightly aggressively — it is better to surface a false positive
 than to miss a significant item.
 
 **Pull criteria:**
+
 1. Contains the name of any party to the investigation (complainant,
    respondent, witnesses named in prior log entries)
 2. Was authored or received by a party during the key conduct timeframe
@@ -412,6 +421,7 @@ than to miss a significant item.
    evidentiary gap, not a surfaced document
 
 **Disposition for every document reviewed:**
+
 - `surfaced`: meets one or more pull criteria — added to log as a log entry
 - `reviewed-nothing-significant`: reviewed, does not meet pull criteria —
   logged in documents-reviewed.yaml with one-line description only
@@ -498,6 +508,7 @@ evidence bears on the conflict.
 
 **Coverage query** ("what do we still need" / "what are our gaps"):
 Read sources-checklist.yaml and evidentiary_gaps in log.yaml. Report:
+
 - Checklist items still open
 - Evidentiary gaps logged
 - Any accounts that reference sources not yet gathered
@@ -522,6 +533,7 @@ or "update the memo".
 
 Read the full log. Do not draft until the following are complete (warn if
 not):
+
 - At least one entry for each open issue
 - Complainant and respondent entries present
 - Sources checklist reviewed (flag any high-priority open items)
@@ -703,6 +715,7 @@ Ask: who is the audience and what decision or action does this summary
 support?
 
 **HR summary** (for HR decision on disciplinary action):
+
 - What happened (factual summary, no legal analysis)
 - Finding on each allegation (Sustained/Not Sustained/Inconclusive)
 - Recommended action
@@ -712,6 +725,7 @@ support?
 - Do not include entry IDs or document citations — those stay in the memo
 
 **Leadership/Board summary** (for governance decision):
+
 - The allegation and scope in one paragraph
 - Key findings
 - Business impact / exposure (high level — no specific legal analysis)
@@ -719,6 +733,7 @@ support?
 - Header: "[WORK-PRODUCT HEADER — per plugin config ## Outputs — differs by role; see `## Who's using this`]"
 
 **Outside counsel briefing** (handing off for litigation or deeper review):
+
 - Full context including legal exposure analysis
 - Open evidentiary threads
 - Credibility issues that remain contested
@@ -762,4 +777,3 @@ Do not produce an external-response draft past this gate without an explicit yes
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

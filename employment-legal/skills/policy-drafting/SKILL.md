@@ -62,6 +62,7 @@ If the topic has no jurisdictional variance (dress code, say), skip this step.
 One policy. Applies everywhere. Clear and readable — employees should understand it without a lawyer.
 
 Structure:
+
 - Purpose (one sentence — why this policy exists)
 - Scope (who it applies to)
 - The rule (what's required/permitted/prohibited)

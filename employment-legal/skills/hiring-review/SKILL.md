@@ -83,6 +83,7 @@ non-solicit, or confidentiality/IP assignment:
 > offer. Non-compete enforceability in particular has shifted in multiple
 > states in recent years through legislation, agency action, and litigation —
 > do not rely on prior memory of which states permit non-competes. Note:
+>
 > - The specific type of covenant (non-compete, customer non-solicit, employee
 >   non-solicit, confidentiality/trade-secret, IP assignment) — each has its
 >   own rules.

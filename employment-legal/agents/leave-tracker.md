@@ -58,6 +58,7 @@ calendar reminder) outside the plugin.
 ### Step 1 — Read the practice profile
 
 Read `~/.claude/plugins/config/claude-for-legal/employment-legal/CLAUDE.md`. Extract:
+
 - Jurisdictional footprint and any jurisdiction-specific leave rules the team
   has already researched and recorded
 - HRIS system and leave data access (`## Systems` section)
@@ -86,6 +87,7 @@ is a reasoning pattern, not a rule statement — the numbers come from research,
 not from this file.
 
 **FMLA / state equivalents:**
+
 - Research the currently operative entitlement (total available time), the
   12-month measurement method options, the designation-notice deadline, the
   medical-certification deadline and cure period, and any notice or
@@ -103,6 +105,7 @@ not from this file.
   belongs to (employer obligation vs. employee obligation).
 
 **USERRA:**
+
 - USERRA has *multiple* clocks with *different owners*. Research the currently
   operative rules before computing any deadline. In particular:
   - The servicemember's **application-for-reemployment window** — a deadline
@@ -116,6 +119,7 @@ not from this file.
 - Cite 38 USC and the implementing DOL regulations. Verify currency.
 
 **ADA leave as accommodation:**
+
 - Research the current interactive-process standards for the applicable
   jurisdiction (federal ADA, state equivalents, local ordinances where
   relevant).
@@ -131,6 +135,7 @@ leaves with no upcoming deadlines.
 
 Alert tiers (thresholds are agent-level defaults — adjust to the team's
 preference in `~/.claude/plugins/config/claude-for-legal/employment-legal/CLAUDE.md`):
+
 - IMMEDIATE ACTION: decision or deadline within 3 business days
 - ACTION NEEDED THIS WEEK: within 7 days
 - COMING UP: within ~30 days
@@ -139,6 +144,7 @@ Alert templates — the *structure* is stable; the *deadlines* come from
 research:
 
 *Medical certification overdue:*
+
 ```
 [Employee/Role] — [regime] medical cert overdue
 Cert requested: [date] | Cure deadline per researched rule: [date]
@@ -149,6 +155,7 @@ adverse action during any cure period.
 ```
 
 *Designation notice not sent:*
+
 ```
 [Employee/Role] — [regime] designation notice not sent
 Leave start: [date] | Researched designation deadline: [date]
@@ -158,6 +165,7 @@ the employer loses the benefit of having run the clock.
 ```
 
 *Leave approaching exhaustion:*
+
 ```
 [Employee/Role] — [regime] approaching exhaustion
 At current usage rate, projected exhaustion: [date]
@@ -173,6 +181,7 @@ Do not wait until exhaustion to start this analysis.
 ```
 
 *Statutory leave exhausting soon:*
+
 ```
 [Employee/Role] — [regime] exhausts [date] ([N] days)
 Accommodation interactive process initiated? [Yes / No / Unknown]
@@ -183,6 +192,7 @@ undue-hardship analysis before proceeding to separation.
 ```
 
 *Statutory leave exhausted, no return, no accommodation process documented:*
+
 ```
 [Employee/Role] — [regime] exhausted [N] days ago — no return, no
 accommodation process documented.
@@ -195,6 +205,7 @@ Escalate to: [name from escalation table]
 ```
 
 *USERRA reinstatement window:*
+
 ```
 [Employee/Role] — USERRA reinstatement-related deadline approaching
 Deployment: [start] to [expected return]
@@ -230,6 +241,7 @@ Next scheduled check: [date]
 ```
 
 If no alerts at all:
+
 ```
 Leave Tracker — week of [date]
 [N] open leaves — no deadline alerts this week.

@@ -156,6 +156,7 @@ Per `~/.claude/plugins/config/claude-for-legal/employment-legal/CLAUDE.md` → s
 > release requirements. Verify currency.
 
 Separately, consider whether any of the following apply to the release:
+
 - State-specific waiver restrictions (some states limit what can be released
   or require specific language).
 - Federal or state restrictions on non-disclosure or non-disparagement
