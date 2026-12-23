@@ -45,6 +45,7 @@ Flag: `--add | --report | --update | --complete | --close` (default: report)
 ### `--add` — log a new deadline
 
 **Inputs:**
+
 - Case ID + name (which case)
 - Practice area
 - Type (filing / hearing / statute-of-limitations / discovery / cure-period / response / notice / other)

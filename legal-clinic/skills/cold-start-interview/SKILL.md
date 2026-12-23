@@ -45,6 +45,7 @@ This interview sets up the clinic context once, so every student who onboards vi
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -175,6 +176,7 @@ Write Part 0 answers to the plugin config under `## Who's using this` and `## Av
 ### Part 1: The clinic (2-3 min)
 
 **What kind of clinic?** (Practice area feeds /client-intake and /draft — each area has its own intake template and document templates, so this is the key that switches between an immigration-clinic workflow and a housing-clinic workflow.)
+
 - Clinic name and school
 - Practice area(s): immigration, housing, family law, consumer protection, criminal defense, civil rights, other? (Can be multiple — many clinics handle overlapping issues)
 
@@ -183,6 +185,7 @@ Write Part 0 answers to the plugin config under `## Who's using this` and `## Av
 - How many supervising professors/attorneys?
 
 **Who are the clients?**
+
 - Typical client situations — who walks in, what are they facing?
 - Languages spoken beyond English?
 - Common referral sources (legal aid, court self-help center, community orgs)?
@@ -317,7 +320,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Run `/ramp` yourself first so you see what your students will see at the start of the semester. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 1. **Show the supervision style choice.** "You picked [formal queue / flags / lighter-touch]. That means [what it means in practice]. Right call?"
 

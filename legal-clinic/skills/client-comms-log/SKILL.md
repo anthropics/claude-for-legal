@@ -47,6 +47,7 @@ Flag: `--add | --read | --summary | --patterns` (default: add)
 ### `--add` (default) — log a new entry
 
 **Inputs:**
+
 - Case ID (required — which case)
 - Date + time (default: now)
 - Direction: `in` (client → clinic) | `out` (clinic → client)
