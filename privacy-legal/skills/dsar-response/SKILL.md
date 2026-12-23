@@ -47,6 +47,7 @@ This analysis assumes the jurisdictional scope specified in your configuration. 
 ## Load the process
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` → `## DSAR process`. That section has:
+
 - The systems list (every place user data lives)
 - Identity verification method
 - Response SLA
@@ -252,6 +253,7 @@ Your account is now closed. If you have questions, contact [privacy contact].
 ### Step 6: Log it
 
 DSARs get audited. Record:
+
 - Date received
 - Date identity verified
 - Date responded

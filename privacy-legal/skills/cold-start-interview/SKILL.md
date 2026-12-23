@@ -45,6 +45,7 @@ Privacy practices vary wildly by company. A B2B SaaS processor has almost nothin
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -208,11 +209,13 @@ Write `## Who's using this` and `## Available integrations` sections immediately
 - B2B, B2C, or both? Enterprise or SMB customers?
 
 **Regulatory footprint:**
+
 - Which regulations actually apply? GDPR? CCPA/CPRA? HIPAA? FERPA? Sector-specific? (This feeds `/reg-gap-analysis` — every new reg gets diffed against this list to see if it reaches you, and `/use-case-triage` uses it to spot which regimes apply to a new processing activity.)
 - Any regulators who know you by name yet? Open inquiries, consent decrees, anything?
 - Where does the data physically live? US only? EU? Multi-region?
 
 **The team:**
+
 - How many privacy people? Is there a DPO? In-house or outside?
 - "When a review finds something that needs someone more senior to sign off — a DPA position above your approval threshold, a DSAR with legal exemptions in play, a novel processing activity that doesn't fit the PIA template, a regulator inquiry, or a decision that's above your authority — who does that go to? Give me a name or a role (the GC, the CPO, your boss), or say 'I decide myself.' This is how the plugin knows when to say 'you can handle this' versus 'loop in [X].'"
 
@@ -226,10 +229,10 @@ If the user uploads: read it, extract the positions, confirm what you found, and
 
 **If the user didn't upload a DPA playbook:** at the end of this section, offer: "Want me to write this up as a standalone DPA playbook you can share and maintain? Same content I just captured for your practice profile, formatted as a team-facing doc you can circulate or hand to a new privacy hire."
 
-
 This is where the skill earns its keep — most privacy teams have DPA positions but rarely write them down.
 
 **When you're the processor (customers send you a DPA):**
+
 - Do you have a standard DPA you push, or do you take customer paper?
 - Audit rights: SOC 2 report is the offer, right? Or do you accept on-site?
 - Breach notification: what's the shortest window you've agreed to?
@@ -238,19 +241,23 @@ This is where the skill earns its keep — most privacy teams have DPA positions
 - Deletion on termination: how many days, and do you certify?
 
 **When you're the controller (you send a DPA to vendors):**
+
 - Same questions, opposite polarity. What do you *require* from vendors?
 
 **The one thing in a DPA that makes you say no:**
+
 - What's the term that's an automatic reject?
 
 ### Part 3: House style (1-2 min)
 
 **PIAs:** *(This feeds `/pia-generation` — the skill uses your trigger, format, depth, and sign-off as the default template for every PIA it drafts.)*
+
 - What triggers a PIA at your company? Every new feature? Only certain categories?
 - How long is a good PIA — two pages or twenty?
 - Who signs off — just you, or is there a review committee?
 
 **DSARs:** *(This feeds `/dsar-response` — the systems list drives the locate step, the handler drives who gets the runbook, the SLA drives deadline calculations.)*
+
 - Volume — one a month or a hundred?
 - Who handles them — you, or a support team with a runbook?
 - What systems does a DSAR touch — how many places does user data live?
@@ -455,7 +462,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Run `/use-case-triage` on one real processing activity — it's the fastest way to see whether your playbook is capturing the right cuts. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 1. **Show the summary.** "Here's what I heard. The DPA playbook is the part to check hardest — did I get your positions right?"
 

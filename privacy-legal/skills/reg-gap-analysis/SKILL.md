@@ -39,6 +39,7 @@ This skill diffs the new requirement against what you currently do (per `~/.clau
 ## Load current state
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md`:
+
 - `## Privacy policy commitments` — what you've publicly promised
 - `## Regulatory footprint` — what already applies
 - `## DSAR process` → systems list — what you actually do operationally
@@ -64,6 +65,7 @@ Read the regulation (or summary/guidance). List every substantive requirement as
 | 1 | [requirement as stated] | [section] | [Notice / Rights / Security / Vendor / Other] |
 
 **Categories:**
+
 - **Notice** — what you have to tell users (privacy policy content)
 - **Rights** — what users can ask for (DSAR-adjacent)
 - **Security** — technical/organizational measures
