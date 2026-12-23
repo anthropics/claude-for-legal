@@ -152,6 +152,7 @@ Append to `~/.claude/plugins/config/claude-for-legal/law-student/irac-sessions/[
 ```
 
 After 3+ sessions, surface patterns:
+
 - "You keep missing counterarguments — three sessions in a row."
 - "You're strong on Issue + Rule but consistently weak on Application."
 - "Your organization is strong; the gap is at rule-accuracy. Drill black-letter rules with /law-student:flashcards."

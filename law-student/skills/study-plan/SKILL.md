@@ -40,6 +40,7 @@ A plan is opinion, not doctrine. The skill states clearly what's an estimate:
 ## Load context
 
 `~/.claude/plugins/config/claude-for-legal/law-student/CLAUDE.md`:
+
 - Bar jurisdiction, exam format, bar date
 - Current classes (for non-bar use)
 - Weak subjects (MBE, essay)
@@ -111,6 +112,7 @@ If the student's prep course is `self` or `N/A`, skip this step — there's noth
 Calculate weeks-to-exam from today's date. Then:
 
 **Normal mode (4+ weeks out):**
+
 - Split weeks into phases:
   - **Learning phase** (first ~60% of time): one subject per ~3-5 days, mixing outlining/reading with flashcards and a few MBE/essay questions on fresh material.
   - **Drilling phase** (next ~30%): more MBE volume, more essay practice, simulated conditions, all subjects in rotation.
@@ -119,6 +121,7 @@ Calculate weeks-to-exam from today's date. Then:
 - Schedule day-by-day: which subject, which method, how long. Leave slack for the student's actual life.
 
 **Cram mode (< 4 weeks out):**
+
 - Flag it: "You're less than four weeks out. This is cram mode — the plan prioritizes high-yield topics over full coverage. You will leave gaps. That's the tradeoff at this point."
 - 80/20 prioritization: the MBE subjects that historically appear most (Civ Pro, Evidence, Con Law, Contracts) get the lion's share. Narrower subjects get minimum viable coverage.
 - Daily schedule: MBE blocks every day (volume matters now), essay practice every other day, one simulated exam per week.
@@ -221,6 +224,7 @@ session_history:
 ```
 
 On the next `/law-student:study-plan --update` run (or when any skill detects the plan is stale):
+
 - Subjects with consistently low scores get promoted in `priority` and `weekly_hours`.
 - Weak subtopics within a subject get flagged for the next scheduled session on that subject.
 - If the student is falling behind (scheduled sessions not appearing in history), adjust: either compress coverage or note the gap and ask.

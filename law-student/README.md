@@ -92,7 +92,6 @@ law-student/
 
 ## Testing & QA
 
-
 ## How it learns
 
 Your study profile at `~/.claude/plugins/config/claude-for-legal/law-student/CLAUDE.md` isn't static — it improves as you use the plugin. Skills tell you when an output used a default you should tune. You can re-run setup, edit the file directly, or tell a skill to record a new position.

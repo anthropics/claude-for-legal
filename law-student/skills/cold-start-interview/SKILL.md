@@ -31,6 +31,7 @@ The other cold-starts learn an organization. This one learns you. How you study,
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/law-student/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the student and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -209,16 +210,19 @@ Say this first, once, as a single ask:
 Then walk the categories below, capturing what the student has. More is always better for the downstream skills.
 
 **Outlines:**
+
 - Past outlines across subjects (any subject — format transfers)
 - Flashcard decks if you keep them
 - How you outline (format, depth, rules-only vs rules+cases)
 
 **Graded work:**
+
 - Graded essays with professor feedback — this is gold for the writing and IRAC-practice skills
 - Old papers you've written (any length, any subject)
 - Mid-term or practice exams you've taken with a grade on them
 
 **Exam prep materials:**
+
 - Old exams from the same professors (especially same-professor; those are highest signal)
 - Syllabi for current classes
 - Reading assignments / casebooks for current classes
@@ -226,6 +230,7 @@ Then walk the categories below, capturing what the student has. More is always b
 - Bar prep course outlines if you're at that stage
 
 **Class specifics:**
+
 - Anything a professor has said about what they emphasize
 - Class-specific study group outputs you trust
 
@@ -268,7 +273,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
 
-
 **If the student is in bar prep mode** (Role is "Law student studying for bar," or they told you they're prepping for a bar exam): jump straight into questions — that's what bar prep users want.
 
 - "What's the MBE subject you're most worried about? Let's drill that."
@@ -279,6 +283,7 @@ This solves the cold-start problem (the supervisor doesn't know what to do first
 - **Start here:** `/law-student:study-plan` — builds a study schedule from your classes, exam dates, and weak areas. It'll suggest when to drill, when to outline, and when to do practice exams.
 
 **In either case:**
+
 - If LIMITED DATA flagged: "Practice Profile is thin — the downstream skills will be generic until more materials are added. Biggest gaps: [list]. Want to flag the top thing to gather?"
 - **Before your first citation-heavy session, connect a research tool if you have one.** Say: "Before your first IRAC practice or case brief that leans on citations: if you have a research connector (CourtListener), wire it up. Without one, I'll flag every citation as unverified — cross-check against your casebook or bar-prep service. In Cowork: Settings → Connectors."
 
