@@ -135,6 +135,7 @@ Check in order:
 text — Article 5]`
 
 Summaries, not definitive text:
+
 - Subliminal or deceptive techniques materially distorting behavior
 - Exploiting vulnerabilities (age, disability, socio-economic status) to
   materially distort behavior
@@ -156,6 +157,7 @@ the governance team's prohibited-practice workflow.
 Annex III]`
 
 Summaries:
+
 1. Biometric identification and categorization
 2. Critical infrastructure (digital infrastructure, road traffic, supply of
    water / gas / heating / electricity)
@@ -195,6 +197,7 @@ Annex entry that matched, tagged `[verify against current AI Act text]`.
 ### Step 3: Recommendations
 
 Offer three next steps:
+
 1. "Want me to walk through obligations for this system? I'll do it in
    conversation — I don't derive them from a table."
 2. "Want to run `/ai-governance-legal:aia-generation` to produce a full
@@ -234,6 +237,7 @@ does the analysis **in conversation**, tagged `[verify]`, and routes to
 if needed.
 
 This is deliberate:
+
 - Article mapping is complex and the AI Act is phasing in through 2027.
 - Confident-and-wrong on a compliance obligation ends up in a board memo.
 - The inventory is a registry for the lawyer. The lawyer owns the

@@ -42,6 +42,7 @@ vendor's terms. This is the opposite posture from the DPA review controller/proc
 question — there's no flip.
 
 What varies is the *input*:
+
 - A standalone AI agreement or AI addendum (most structured)
 - A vendor's universal terms of service with AI provisions embedded (often buried)
 - An acceptable use policy (tells you what you can't do; says nothing about what
@@ -66,6 +67,7 @@ If `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` con
 > I notice you haven't configured your practice profile yet — that's how I tailor vendor governance positions to your practice.
 >
 > **Two choices:**
+>
 > - Run `/ai-governance-legal:cold-start-interview` (2 minutes) to configure your profile, then I'll review tailored to YOUR positions.
 > - Say **"provisional"** and I'll review against generic defaults — US jurisdiction, middle risk appetite, lawyer role, no playbook — and tag every output `[PROVISIONAL — configure your profile for tailored output]` so you can see what I do before committing.
 
@@ -169,6 +171,7 @@ Use the severity ratings consistently (calibrated against `~/.claude/plugins/con
 Cross-check the vendor's terms against our AI policy commitments in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`.
 
 Common conflicts:
+
 - Our policy prohibits vendor training on our data — the vendor's terms permit it by
   default. (Contract needs explicit prohibition or opt-out confirmation.)
 - Our policy requires human review for certain use cases — vendor's terms say AI outputs
@@ -186,6 +189,7 @@ Flag every mismatch. One of them has to change.
 **Edit at the smallest possible granularity.** A redline is a negotiation artifact, not a rewrite. Wholesale clause replacement signals "we threw out your drafting" — it's aggressive, it forces the counterparty to re-read the whole clause, and it discards the parts of their drafting that were fine. Surgical redlines — strike a word, insert a phrase, restructure a subclause — signal "we have specific asks" and are faster to read, understand, and accept.
 
 Default to the smallest edit that achieves the playbook position:
+
 - Replace a **word** before a phrase. ("twelve (12)" → "twenty-four (24)")
 - Replace a **phrase** before a sentence. ("paid by the Buyer" → "paid and payable by the Buyer")
 - Restructure a **subclause** before replacing the sentence. (Add "(a)" and "(b)" to split a compound condition.)
@@ -272,6 +276,7 @@ always the most important term for any company with confidential or sensitive da
 and it must be confirmed in writing, not assumed from reputation or prior experience.
 
 **Map the AI stack.** Modern AI deployments are layered. Before reviewing terms, map the layers:
+
 1. **End-user SaaS application** (e.g., a legal tech tool, a CRM with AI scoring, a document assistant) — the tool your org signs up for
 2. **API gateway / orchestration layer** (e.g., Azure OpenAI Service, AWS Bedrock, Google Vertex, LangChain-hosted) — often invisible, always has its own terms
 3. **Model provider** (e.g., Anthropic, OpenAI, Google, Meta) — the LLM

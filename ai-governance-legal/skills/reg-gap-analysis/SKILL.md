@@ -43,6 +43,7 @@ judgment call.
 ## Load current state
 
 Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`:
+
 - `## Regulatory footprint` — what already applies
 - `## Use case registry` — what AI you're actually running, and under what conditions
 - `## AI policy commitments` — what you've publicly or contractually committed to
@@ -93,6 +94,7 @@ Read the regulation, guidance, or summary. List every substantive requirement:
 | 1 | [requirement] | [section] | [see categories below] |
 
 **Categories:**
+
 - **Transparency** — disclosures to users, employees, or affected parties about AI use
 - **Impact assessment** — required documentation before deployment
 - **Human oversight** — mandatory human review, override, or appeals mechanisms

@@ -48,6 +48,7 @@ responsibly. They often need to happen in parallel; they're not substitutes.
 ## Load house style
 
 Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → `## Impact assessment house style`. That has:
+
 - What triggers an impact assessment at this company
 - The structure template extracted from the seed assessment
 - Typical depth
@@ -65,6 +66,7 @@ looks like the other assessments this team produces.
 Check the trigger criteria in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`.
 
 **Also check these regardless:**
+
 - Does this AI make or materially influence a decision affecting a person (employment,
   credit, access, pricing, content moderation)?
 - Does this AI process personal data about individuals?
@@ -157,6 +159,7 @@ is not a form to send them.
 ### Deployment stage and scale
 
 Ask:
+
 - **Stage:** "Is this system (a) proposed and not yet built, (b) in pilot, (c) live in production, or (d) live and scaled?"
 - **Scale:** "Roughly how many individuals are affected per [month/year]? How long has it been running?"
 - **History:** "Has it been assessed before? Has it produced decisions that were challenged, appealed, or reversed?"
@@ -180,6 +183,7 @@ A second failure mode: the footprint was set before a regime that now matters ex
 For each regime in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md` → `## Regulatory footprint` that applies to this system — **plus any regime surfaced by the re-derivation above** — research the currently operative risk classification framework and determine where the system lands.
 
 Research tasks:
+
 - What is the regime's own tier taxonomy (e.g., prohibited / high-risk / limited / minimal, or the regime's equivalent)?
 - What are the criteria for each tier? Cite primary sources with pinpoint references.
 - Which tier does this system fall into given its function, affected parties, and decision consequentiality?
