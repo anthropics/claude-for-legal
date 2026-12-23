@@ -60,7 +60,7 @@ This is the most important step. Check every flag from `~/.claude/plugins/config
 set:
 
 | Flag | Why it's high-risk | Check |
-|---|---|---|
+| --- | --- | --- |
 | **Recent complaint** | Retaliation claim | Has this employee filed any complaint (HR, ethics hotline, regulatory) recently? |
 | **Protected leave** | Leave-law interference/retaliation | Currently on or recently returned from protected leave (FMLA/state equivalents, disability, parental, military)? |
 | **Protected class + timing** | Discrimination claim | Protected class AND recently disclosed/visible (pregnancy announcement, religious accommodation request, disability disclosure)? |

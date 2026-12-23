@@ -284,7 +284,7 @@ If the user uploads: read it, extract the framework, confirm what you found, and
 **The calibration table (this is the key output):**
 
 | Issue seen | How often | Typical call | Example |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | New data collection | 8/10 | PIA required, rarely blocks | "Analytics event added — PIA done, shipped" |
 | Third-party integration | 6/10 | DPA check, rarely blocks | "Stripe webhook — existing DPA covers it" |
 | Comparative marketing claim | 3/10 | Substantiation required | "'Fastest' claim blocked until benchmarks" |
@@ -332,7 +332,7 @@ children-touching features"]
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Launch tracker (Jira / Linear / Asana) | [✓ / ✗] | User pastes or links PRDs directly per review |
 | Document storage (Drive / SharePoint) | [✓ / ✗] | Review memos saved locally; seed-doc pulls done manually |
 | Slack | [✓ / ✗] | Triage replies delivered inline instead of posted |
@@ -379,19 +379,19 @@ from launch-review skill if they don't]
 ### Usually blocks
 
 | Pattern | Why it blocks here | Resolution path |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., Children's data] | [e.g., COPPA + we're not set up for it] | [Full review, parental consent flow] |
 
 ### Usually requires work but ships
 
 | Pattern | Work required | Typical timeline |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., New data collection] | [PIA] | [1-2 days] |
 
 ### Usually FYI
 
 | Pattern | Why it's fine here | Caveat |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., New vendor already on approved list] | [DPA exists] | [Unless they're touching new data category] |
 
 ---
@@ -408,7 +408,7 @@ from launch-review skill if they don't]
 ## Escalation
 
 | Trigger | Escalates to | Via |
-|---|---|---|
+| --- | --- | --- |
 | [Pattern from "usually blocks"] | [GC] | [method] |
 | Novel issue not in calibration table | [You, then GC if unclear] | |
 | Regulatory inquiry tied to a launch | [GC immediately] | |
@@ -426,7 +426,7 @@ from launch-review skill if they don't]
 ## Seed reviews
 
 | Launch | Date | Call | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [name] | [date] | [blocked / shipped / shipped with conditions] | [key learning] |
 
 ---

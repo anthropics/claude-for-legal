@@ -59,7 +59,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | VDR (Intralinks, Datasite, Box) | [✓ / ✗] | Diligence pulls from local folder; user drops docs in `~/.claude/plugins/config/claude-for-legal/corporate-legal/deals/[code]/vdr-mirror/` |
 | Board portal (Diligent, BoardEffect) | [✓ / ✗] | Minutes/consents work from local templates; no portal posting |
 | Document storage (Google Drive, SharePoint, Box) | [✓ / ✗] | Read local paths; no cross-system search |
@@ -367,7 +367,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 ### Seed documents (M&A)
 
 | Doc | Source | Date | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Diligence request list | [PLACEHOLDER] | | |
 | Prior issues memo | [PLACEHOLDER] | | |
 
@@ -468,7 +468,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 *Extracted from org chart upload, or built from interview answers.*
 
 | Entity name | Type | Jurisdiction | Owner | Ownership % | Status |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | [PLACEHOLDER] | [Corp/LLC/Ltd] | [PLACEHOLDER] | [PLACEHOLDER] | [PLACEHOLDER] | [Active/Dormant] |
 
 ---

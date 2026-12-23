@@ -40,7 +40,7 @@ This file is the house-level frame every matter is triaged against. Risk calibra
 ### Key internal contacts
 
 | Role | Name | Contact | When to loop in |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | GC / CLO | [PLACEHOLDER] | | Everything above GC-escalation threshold |
 | CFO | [PLACEHOLDER] | | Reserves, disclosure, settlements above threshold |
 | Head of HR | [PLACEHOLDER] | | All employment matters |
@@ -85,7 +85,7 @@ This file is the house-level frame every matter is triaged against. Risk calibra
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | DMS (iManage / NetDocuments) | [✓ / ✗] | Matter docs read from local/cloud paths; no DMS-native profiling |
 | Document storage (Google Drive / SharePoint / Box) | [✓ / ✗] | Manual file paths; matter folders local only |
 | Gmail | [✓ / ✗] | Correspondence pulled manually; no automated history |
@@ -357,7 +357,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 Matter skills use two scales. The severity × likelihood matrix below produces `{Monitor, Routine, Priority, Critical}`; `_log.yaml` and `/portfolio-status` use `{low, medium, high, critical}`. The two scales map one-to-one — nothing in this plugin reads one scale and writes the other without going through this table:
 
 | Matrix | `_log.yaml` `risk:` | Canonical (cross-plugin) | Meaning |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Monitor | low | 🟢 Low | No action, track |
 | Routine | medium | 🟡 Medium | Handle in normal course |
 | Priority | high | 🟠 High | Needs attention this week |
@@ -402,7 +402,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 *Drives the `materiality:` field in `_log.yaml` — `reserved | disclosed | monitored | none`. This whole sub-section is **in-house-only**. If your `## Practice role` is `firm-associate` or `solo`, ASC 450 / 10-Q disclosure / board-audit committee framing does not apply — leave this section omitted or replace with the solo equivalents ("case-value read" for plaintiff, "exposure read" for defense) captured in the solo path. The cold-start interview writes the right shape for your role; you should not be filling in ASC 450 as a solo practitioner.*
 
 | Trigger | Threshold | Action |
-|---|---|---|
+| --- | --- | --- |
 | Reserve required (ASC 450 — in-house only) | [PLACEHOLDER — e.g., "probable AND estimable"] | Loss booked; finance notified |
 | Disclosure required (10-Q / 10-K — public-company in-house only) | [PLACEHOLDER — e.g., "reasonably possible AND material"] | Footnote drafted with outside counsel |
 | Board / audit committee report (in-house only) | [PLACEHOLDER — e.g., "any matter with exposure >$10M OR reputational risk"] | Quarterly memo; urgent escalation if status shifts |
@@ -411,7 +411,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 ### Settlement authority ladder
 
 | Amount | Approver |
-|---|---|
+| --- | --- |
 | $0–[PLACEHOLDER] | Litigation counsel |
 | [PLACEHOLDER]–[PLACEHOLDER] | GC |
 | [PLACEHOLDER]–[PLACEHOLDER] | CFO + GC |
@@ -420,7 +420,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 ### Insurance profile
 
 | Coverage | Carrier | Limits | Retention | Notes |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | D&O | [PLACEHOLDER] | | | |
 | EPL | [PLACEHOLDER] | | | |
 | Cyber | [PLACEHOLDER] | | | |
@@ -443,7 +443,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 *The matter types we actually see. Add rows as patterns emerge.*
 
 | Type | Frequency | Typical posture | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Employment | [PLACEHOLDER] | | |
 | Contract / commercial | [PLACEHOLDER] | | |
 | IP | [PLACEHOLDER] | | |
@@ -454,13 +454,13 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 ### Frequent adversaries
 
 | Counterparty / firm | Matter type | History |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER] | | |
 
 ### Outside counsel bench
 
 | Firm | Lead partner | Matter type | Rate posture | Engagement letter |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [PLACEHOLDER] | | | | |
 
 ### Frequent fora
@@ -474,7 +474,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 *Where matter documents live. Skills like `chronology` read from these sources. In-house counsel often don't have a single eDiscovery platform; they have a patchwork. Name the patchwork.*
 
 | Source | Type | Path / access | MCP available? |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER e.g. "Google Drive — Legal"] | cloud drive | [path / root folder] | [yes/no] |
 | [PLACEHOLDER e.g. "Gmail archive"] | email | [mailbox pattern] | [yes/no] |
 | [PLACEHOLDER e.g. "SharePoint — Matters"] | cloud drive | [path] | [yes/no] |
@@ -545,7 +545,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 **Seed-doc templates** *(optional paths to exemplar letters you've sent; per-matter posture still governs, but exemplars sharpen tone/structure when the same type comes up):*
 
 | Type | Seed doc |
-|---|---|
+| --- | --- |
 | Payment demand | [PLACEHOLDER] |
 | Breach / cure notice | [PLACEHOLDER] |
 | Cease & desist (IP / defamation / trademark) | [PLACEHOLDER] |
@@ -559,7 +559,7 @@ The canonical column maps to the cross-plugin severity floor described in `## Sh
 *Files that ground this practice profile. Sharing is optional but makes every skill sharper.*
 
 | Doc | Location / pointer | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Risk framework memo | [PLACEHOLDER] | |
 | Board reporting template | [PLACEHOLDER] | |
 | Sample reserve memo | [PLACEHOLDER] | |

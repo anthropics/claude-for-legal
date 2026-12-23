@@ -97,17 +97,17 @@ Read `~/.claude/plugins/config/claude-for-legal/legal-clinic/deadlines.yaml`. Pr
 ## ⚠️ Overdue (flagged for immediate attention)
 
 | ID | Case | Type | Due | Owner | Days overdue |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 
 ## 🔴 Due today / next 3 days
 
 | ID | Case | Type | Due | Owner |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 
 ## 🟡 Due in 4-7 days
 
 | ID | Case | Type | Due | Owner |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 
 ## 🟢 Due in 8-14 days
 
@@ -122,7 +122,7 @@ Read `~/.claude/plugins/config/claude-for-legal/legal-clinic/deadlines.yaml`. Pr
 ## By owner student (workload distribution)
 
 | Student | Overdue | Next 7d | Next 14d | Total active |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 
 ## By practice area
 

@@ -53,7 +53,7 @@ is the final escalation point. We process roughly [N] agreements per month, most
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | CLM (Ironclad, Agiloft, etc.) | [PLACEHOLDER ✓/✗] | Manual record-keeping; renewal-tracker runs against a local register |
 | E-signature (DocuSign, etc.) | [PLACEHOLDER ✓/✗] | User routes for signature outside the plugin |
 | Document storage (Drive / SharePoint / Box) | [PLACEHOLDER ✓/✗] | User uploads agreements directly for each review |
@@ -208,7 +208,7 @@ is the final escalation point. We process roughly [N] agreements per month, most
 ## Escalation
 
 | Can approve | Without escalation | Escalates to | Via |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [Paralegal/junior] | [PLACEHOLDER threshold] | [Counsel] | [Slack/email] |
 | [Counsel] | [PLACEHOLDER threshold] | [GC] | [method] |
 | [GC] | [PLACEHOLDER threshold] | [Business/CFO] | [method] |
@@ -501,7 +501,7 @@ closing_action: "[PLACEHOLDER — set by the cold-start interview. What to appen
 was learned from.*
 
 | Agreement | Counterparty | Date signed | Notable terms |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER] | | | |
 
 ---

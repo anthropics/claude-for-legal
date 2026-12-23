@@ -42,7 +42,7 @@ If you already installed project-scoped and want to switch: `/plugin uninstall <
 ## Which plugin is for me?
 
 | You are a… | Install… | First command |
-|---|---|---|
+| --- | --- | --- |
 | Privacy lawyer / DPO | `privacy-legal` | `/privacy-legal:use-case-triage` |
 | Commercial / contracts lawyer | `commercial-legal` | `/commercial-legal:review` |
 | Corporate / M&A lawyer | `corporate-legal` | `/corporate-legal:diligence-issue-extraction` |

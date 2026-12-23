@@ -7,7 +7,7 @@ Intellectual property practice: trademark, copyright, patent, trade secret, and 
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **In-house IP counsel** | Enforcement decisions, clause review, portfolio oversight, FTO triage |
 | **IP paralegal / specialist** | Portfolio and renewal tracking, clearance first passes, matter intake |
 | **Brand protection manager** | Cease-and-desists, DMCA takedowns, watch-service follow-up |
@@ -34,7 +34,7 @@ It writes what it learns to `~/.claude/plugins/config/claude-for-legal/ip-legal/
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/ip-legal:cold-start-interview` | Run (or re-run) the cold-start interview |
 | `/ip-legal:cease-desist [context]` | Cease-and-desist — send, or triage an inbound one, with the approval routing your CLAUDE.md requires |
 | `/ip-legal:takedown [context]` | DMCA takedown — send, respond to a received notice, or draft a counter-notice |
@@ -50,7 +50,7 @@ It writes what it learns to `~/.claude/plugins/config/claude-for-legal/ip-legal/
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | First-run interview that writes `~/.claude/plugins/config/claude-for-legal/ip-legal/CLAUDE.md` |
 | **cease-desist** | Draft or triage a C&D; routes through the approval matrix before sending |
 | **takedown** | DMCA notice, response to a received takedown, or counter-notice |
@@ -68,7 +68,7 @@ It writes what it learns to `~/.claude/plugins/config/claude-for-legal/ip-legal/
 The commands above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | What it watches | Default cadence |
-|---|---|---|
+| --- | --- | --- |
 | **ip-renewal-watcher** | Portfolio register — computes what's due (renewals, affidavits, maintenance) in the next 90 days and posts a ranked deadline report | Weekly |
 
 ## Connectors and citation verification

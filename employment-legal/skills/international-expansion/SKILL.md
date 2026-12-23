@@ -86,7 +86,7 @@ structured framing document:
 **The core trade-off:**
 
 | Factor | Points toward EOR | Points toward Entity |
-|---|---|---|
+| --- | --- | --- |
 | Headcount in 12 months | Fewer hires | More hires |
 | Timeline to first hire | Short runway | Longer runway available |
 | Strategic commitment | Testing the market | Long-term presence |
@@ -339,7 +339,7 @@ attributable to a single owner.
 ### Open items ([N] total)
 
 | # | Item | Owner | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [item] | [owner] | Open |
 [etc.]
 

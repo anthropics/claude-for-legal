@@ -7,7 +7,7 @@ Watches regulatory feeds, diffs new regulations against your policy library, sur
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Compliance / regulatory counsel** | Watchlist maintenance, gap triage, policy update coordination |
 | **Privacy / product counsel** | Receives filtered alerts relevant to their area |
 | **GC** | Escalation recipient for material gaps with deadlines |
@@ -23,7 +23,7 @@ Asks which regulators you watch, connects your policy document folder, learns wh
 ## Skills
 
 | Skill | Does |
-|---|---|
+| --- | --- |
 | `/regulatory-legal:cold-start-interview` | Cold-start: watchlist + policy index + materiality threshold |
 | `/regulatory-legal:reg-feed-watcher` | Check feeds now, report what's new |
 | `/regulatory-legal:policy-diff [reg]` | Diff a specific reg change against policy library |
@@ -38,7 +38,7 @@ Asks which regulators you watch, connects your policy document folder, learns wh
 The skills above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | What it watches | Default cadence |
-|---|---|---|
+| --- | --- | --- |
 | **reg-change-monitor** | Regulatory feeds — filters by the materiality threshold learned at cold-start and posts a digest that's signal, not noise | Weekly (daily if the regulatory environment is active) |
 
 ## Connectors and citation verification

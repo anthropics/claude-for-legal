@@ -571,7 +571,7 @@ appears first.]
 
 **Interviews conducted:**
 | Witness | Role | Date | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 [Populated from log entries with source_type = interview]
 
 **Documents reviewed:**
@@ -633,7 +633,7 @@ Cite the version. Do not cite policies that were adopted after the conduct.]
 ## Conclusions
 
 | Issue | Finding | Basis |
-|---|---|---|
+| --- | --- | --- |
 | [Issue 1] | Sustained / Not Sustained / Inconclusive | [One sentence] |
 | [Issue 2] | ... | ... |
 

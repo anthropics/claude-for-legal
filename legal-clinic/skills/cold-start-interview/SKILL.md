@@ -250,7 +250,7 @@ Note the answer in the setup state — if the supervisor wants to build a guide,
 For each practice area the clinic handles: what are the 3-5 documents students draft most often? (This feeds /draft — each listed document becomes a template the skill can start from, and anything not listed falls back to a generic first pass.)
 
 | Practice area | Common documents |
-|---|---|
+| --- | --- |
 | Immigration | Asylum application (I-589), motion to change venue, client declaration, FOIA request |
 | Housing | Eviction answer, demand letter, repair request, motion to stay |
 | Family | Protective order petition, custody motion, financial disclosure |

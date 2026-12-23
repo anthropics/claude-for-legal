@@ -18,7 +18,7 @@ discontinued — verify before configuring.
 ## US Federal — Primary
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Federal Register | `https://www.federalregister.gov/api/v1/documents.json` | JSON API | All federal rules, proposed rules, notices, presidential documents | None | Filter by `conditions[agencies][]=<slug>`, `conditions[publication_date][gte]=<YYYY-MM-DD>`, `conditions[type][]=RULE\|PRORULE\|NOTICE\|PRESDOCU`. Well-documented: federalregister.gov/developers/documentation/api/v1. Returns abstract, effective date, comment deadline, citation. **Use this first** — most federal agency documents flow through here. |
 | Regulations.gov | `https://api.regulations.gov/v4/documents` | JSON API | Rulemaking dockets, public comments, supporting documents | Key (free) | Key at open.gsa.gov/api/regulationsgov/. Use for docket-level tracking and pulling comments. |
 | Congress.gov | `https://api.congress.gov/v3/bill` | JSON API | Federal bills, laws, committee reports | Key (free) | Key at api.congress.gov/sign-up. Pre-built RSS also at congress.gov/rss (narrower: bills presented to President, most-viewed, floor). |
@@ -44,7 +44,7 @@ prioritized here. Many state regulators publish HTML-only pages — if no RSS,
 configure as "manual" or set up web-page change detection.
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | California AG | `https://oag.ca.gov/news/feed/729/oag.ca.gov` | RSS | Press releases, CCPA enforcement, multistate actions | None | Main press page: `oag.ca.gov/media/news`. |
 | California Privacy Protection Agency (CPPA) | `https://cppa.ca.gov/announcements/` | HTML | CCPA regulations, enforcement, advisories | None | ⚠️ No direct RSS URL located — primary channel is email list (sign-up on page). Monitor page for changes or use manual entry. |
 | New York AG | `https://ag.ny.gov/press-releases` | HTML | Press releases, multistate AG actions | None | ⚠️ No public RSS located. Monthly archive at `ag.ny.gov/press-releases-for-month` is structured enough to scrape. |
@@ -62,7 +62,7 @@ configure as "manual" or set up web-page change detection.
 ## EU / UK — Primary
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | EDPB News | `https://www.edpb.europa.eu/news/news_en` | RSS (2 feeds offered) | Guidelines, opinions, enforcement summaries, binding decisions | None | Feeds advertised at `edpb.europa.eu/sme-data-protection-guide/faq-frequently-asked-questions/answer/how-can-i-keep-edpbs-work_en`. |
 | European Commission Press Corner | `https://ec.europa.eu/commission/presscorner/` | RSS + email | Press releases, speeches, Q&As — DSA, DMA, AI Act implementing acts | None | Subscribe at `ec.europa.eu/commission/presscorner/login/en`. Narrower sub-feeds by topic. |
 | EUR-Lex (OJ) | `https://eur-lex.europa.eu/` | Webservice + RSS by search | Official Journal publications | Key (free, webservice) | Use for tracking final-form regulations and directives. |
@@ -79,7 +79,7 @@ configure as "manual" or set up web-page change detection.
 ## International
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | OECD AI Policy Observatory | `https://oecd.ai/en/` | HTML + newsletter | National AI policies, OECD guidance | None | Best for tracking non-EU, non-US AI rulemaking. |
 | Council of Europe | `https://www.coe.int/en/web/portal/news` | RSS + HTML | CoE treaties including AI Framework Convention | None | |
 | UK Parliament Bills | `https://bills.parliament.uk/rss/publicbills.rss` (verify) | RSS | UK bills | None | |
@@ -93,7 +93,7 @@ source saying "the FTC issued X" means: find X on ftc.gov, then rely on it.
 Tag items pulled from these feeds as `[secondary source]` in the digest.
 
 | Source | Feed URL | Format | Covers | Auth | Notes |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | IAPP Daily Dashboard | `https://iapp.org/rss/daily-dashboard/` | RSS | Global privacy + AI governance news, curated | None (some items paywalled) | Highest signal-to-noise for privacy teams. |
 | Future of Privacy Forum | `https://fpf.org/feed/` | RSS (WordPress) | Privacy commentary, state law trackers, reports | None | |
 | Hogan Lovells | `https://www.hoganlovells.com/en/rss` | RSS (multiple by practice) | Client alerts, engagements | None | Offers per-practice sub-feeds. |
@@ -116,7 +116,7 @@ Monitoring them requires either:
 - Manual checking via the reg-feed-watcher "manual entry" path
 
 | Source | URL | Notes |
-|---|---|---|
+| --- | --- | --- |
 | OFAC Recent Actions | `https://ofac.treasury.gov/recent-actions` | RSS retired Jan 2025; email is supported channel |
 | ENISA | `https://www.enisa.europa.eu/news` | RSS discontinued; new subscription mechanism pending |
 | DPC Ireland | `https://www.dataprotection.ie/en/news-media/latest-news` | No RSS; critical for GDPR enforcement |

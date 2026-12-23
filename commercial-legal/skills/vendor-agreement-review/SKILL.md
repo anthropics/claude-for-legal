@@ -62,7 +62,7 @@ If the contract has the deal-breaker, flag it at the top of the memo and stop th
 Read the whole agreement once, fast. Answer:
 
 | Question | Answer |
-|---|---|
+| --- | --- |
 | What kind of agreement is this? | MSA / SaaS subscription / Professional services / License / Other |
 | Who are we? | Customer / Vendor (this plugin assumes customer — flag if not) |
 | Counterparty | Name, and are they a BigCo (won't negotiate) or a startup (will)? |
@@ -139,7 +139,7 @@ if no fallback exists]
 **Severity calibration:**
 
 | Level | Means |
-|---|---|
+| --- | --- |
 | 🔴 Critical | Don't sign without fixing. A term on the team's "never accept" list in `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`, or a deal-breaker. |
 | 🟠 High | Strongly push; escalate if they won't move. A term outside the playbook's stated fallback range. |
 | 🟡 Medium | Push in first round; accept if it's the last open item. A term inside the fallback range but short of the standard position. |

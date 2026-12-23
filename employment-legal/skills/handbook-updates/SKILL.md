@@ -78,13 +78,13 @@ Flag this. Don't block it — but flag it.
 ### Cross-reference impact
 
 | Section | References changed section | Still accurate? | Fix needed |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [name] | [how] | ✅/⚠️ | [what] |
 
 ### State supplement impact
 
 | State | Current supplement | After change | Action |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [state] | [what it says] | [still valid / obsolete / needs update] | [none / update / new supplement needed] |
 
 ### Promise check

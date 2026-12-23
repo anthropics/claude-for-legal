@@ -91,7 +91,7 @@ Each practice area asks different questions. Use the template from `~/.claude/pl
 While running the practice-area template, listen for issues outside that area:
 
 | Client says | Also flags |
-|---|---|
+| --- | --- |
 | "I'm worried about my immigration status" | Immigration issue — even in a housing intake |
 | "My partner [threatening behavior]" | DV / family law / protective order — even in a consumer intake |
 | "I can't work because of my injury" | Possible benefits/disability claim |
@@ -115,7 +115,7 @@ Flag for professor review. Don't resolve the conflict — surface it.
 Not a case-acceptance decision — a triage input:
 
 | Classification | Means |
-|---|---|
+| --- | --- |
 | **Urgent** | Deadline in days, safety issue, irreversible harm imminent |
 | **Time-sensitive** | Deadline in weeks, harm ongoing but not immediately irreversible |
 | **Standard** | No immediate deadline, can queue normally |
@@ -184,7 +184,7 @@ Rules:
 ## Key facts
 
 | Fact | Source | Documentation |
-|---|---|---|
+| --- | --- | --- |
 | [fact] | [client statement / document provided] | [have it / need it] |
 
 ## Conflict check

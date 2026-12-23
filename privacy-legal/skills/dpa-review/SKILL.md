@@ -102,7 +102,7 @@ Walk every DPA through these terms, clause by clause. The *specific* numeric and
 > Tool-retrieved citations keep their source tag (`[Westlaw]`, `[Commission / regulator site]`, or the MCP tool name); web-search citations remain `[web search — verify]`; user-supplied citations remain `[user provided]`. The tiering surfaces the real verification work — a reader who verifies everything verifies nothing. Never strip or collapse the tags.
 
 | Term | Looking for | Playbook field | Common fights |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Roles** | Clear controller/processor designation; matches reality | — | Counterparty labels the relationship (e.g., "joint controller") in a way that doesn't match reality |
 | **Processing scope** | Limited to documented instructions; defined purposes | — | Open-ended scope expanders ("and related purposes") |
 | **Subprocessors** | Current list disclosed, change mechanism defined | Subprocessor changes | Blanket approval vs. veto vs. notice-only |
@@ -118,7 +118,7 @@ Walk every DPA through these terms, clause by clause. The *specific* numeric and
 Customer DPAs try to push operational burden onto us. For each clause below, compare the customer's ask to the playbook. Where the customer's ask is outside the playbook, push back to the team's standard position (from the config CLAUDE.md) and be ready to fall back to the acceptable position.
 
 | Clause | Risk | Research / playbook lookup |
-|---|---|---|
+| --- | --- | --- |
 | Subprocessor approval right (veto) | Can't add infrastructure without customer-by-customer approval | Apply playbook position on subprocessor changes |
 | On-site audit on short notice | Unworkable at scale | Apply playbook position on audit rights |
 | Aggressive breach notification window | Often demands notice before we know what happened | Research the regulatory floor for each applicable regime (cite primary sources); compare to playbook position |
@@ -132,7 +132,7 @@ Customer DPAs try to push operational burden onto us. For each clause below, com
 Vendor DPAs try to give us nothing. For each clause below, compare to the controller-side playbook.
 
 | Clause | Gap | Research / playbook lookup |
-|---|---|---|
+| --- | --- | --- |
 | No subprocessor list | Don't know who touches our data | Require published current list + advance notice per playbook |
 | "Industry standard security" | Means nothing | Require annex with specific controls, or reference to a named standard (e.g., SOC 2, ISO 27001) |
 | No breach notification timeline | They tell us whenever | Research applicable regulatory floor; require playbook position |

@@ -128,13 +128,13 @@ After processing all matters, write `~/.claude/plugins/config/claude-for-legal/l
 ## Drafted for
 
 | Matter | OC lead | Last updated | Reason for inclusion |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [slug] | [lead] | [date] | [stale / upcoming deadline / --all / --slug] |
 
 ## Skipped
 
 | Matter | Reason |
-|---|---|
+| --- | --- |
 | [slug] | recent update (last touched [date]) |
 | [slug] | no OC email in log — update with `/matter-update [slug]` |
 

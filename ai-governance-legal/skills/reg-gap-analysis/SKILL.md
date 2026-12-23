@@ -89,7 +89,7 @@ Before diffing, answer:
 Read the regulation, guidance, or summary. List every substantive requirement:
 
 | # | Requirement | Citation | Category |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [requirement] | [section] | [see categories below] |
 
 **Categories:**
@@ -151,7 +151,7 @@ Not every gap is equal. Sort by:
 ### Must-do before enforcement
 
 | Gap | Fix | Owner | Due | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [gap] | [specific fix] | [name] | [date] | [ ] |
 
 ### Should-do (important but not blocking enforcement)

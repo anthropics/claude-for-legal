@@ -77,7 +77,7 @@ GREEN — route to signature
 No red flags identified under the playbook. Route for signature per standard process.
 
 | Check | Status | Playbook reference |
-|---|---|---|
+| --- | --- | --- |
 | [Each playbook check] | [pass/fail] | [`~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` section] |
 
 **Next step:** [Submit to [CLM] standard NDA workflow | Send to [approver from `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`] for signature]
@@ -126,7 +126,7 @@ YELLOW — flag for [approver name from `~/.claude/plugins/config/claude-for-leg
 ### Everything else
 
 | Check | Status | Playbook reference |
-|---|---|---|
+| --- | --- | --- |
 | [playbook checks that passed] | pass | [`~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` section] |
 
 **Next step:** Ask [approver] about the flagged items, then route to signature if they're okay with it.

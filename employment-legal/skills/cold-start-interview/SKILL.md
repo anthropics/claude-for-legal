@@ -254,7 +254,7 @@ If they have poor visibility (scattered folders, no system): accept whatever the
 This is the core output. For each state/country in the footprint:
 
 | Jurisdiction | Special rules | Auto-escalate |
-|---|---|---|
+| --- | --- | --- |
 | California | No non-competes. Final pay due last day (or 72hrs if employee quits w/o notice). Meal/rest break penalties. PAGA exposure. | Any termination. Any restrictive covenant. |
 | New York | Pay transparency in postings. NYC has separate rules. Final pay next regular payday. | Exec hires (pay transparency). |
 | [etc.] | | |

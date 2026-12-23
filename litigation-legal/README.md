@@ -18,7 +18,7 @@ The plugin runs end-to-end without either; the integrations are additive.
 ## Who this is for
 
 | Role | Primary use |
-|---|---|
+| --- | --- |
 | **In-house litigation counsel** | All of it — intake, triage, status, history, briefings |
 | **Associate GC / Deputy GC** | Portfolio oversight, board reporting rollups |
 | **GC** | Quick status on the portfolio, deep dive on any one matter |
@@ -42,7 +42,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/litig
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/litigation-legal:cold-start-interview` | Cold-start → writes house `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` |
 | `/litigation-legal:matter-intake` | Uniform intake → writes `matters/[slug]/` + appends to `_log.yaml` |
 | `/litigation-legal:portfolio-status` | Portfolio rollup — risk distribution, upcoming deadlines, stale matters |
@@ -61,7 +61,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/litig
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | House practice profile — risk calibration, landscape, style |
 | **matter-intake** | Uniform intake questions; writes matter file + log row |
 | **portfolio-status** | Rollup across the log — risk, deadlines, staleness |
@@ -82,7 +82,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/litig
 The commands above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | What it watches | Default cadence |
-|---|---|---|
+| --- | --- | --- |
 | **docket-watcher** | Court dockets for matters in the active portfolio — pulls new filings, computes candidate deadlines, cross-references each matter's history and deliverables | Weekly |
 
 ## How the data is organized

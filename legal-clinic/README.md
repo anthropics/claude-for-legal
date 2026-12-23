@@ -17,14 +17,14 @@ This plugin cuts the time cost of everything *around* the lawyering, so the same
 ## Who uses it
 
 | Role | Runs | Gets |
-|---|---|---|
+| --- | --- | --- |
 | **Supervising professor** | `/cold-start-interview` (once), `/supervisor-review-queue` (if formal review enabled) | Clinic context configured, student work reviewed |
 | **Students** | `/ramp` (start of semester), then `/client-intake`, `/draft`, `/memo`, `/research-start`, `/status`, `/client-letter` | Starting points — never final work product |
 
 ## Commands
 
 | Command | What it does | What it doesn't do |
-|---|---|---|
+| --- | --- | --- |
 | `/cold-start-interview` | **Professor.** One-time clinic config: practice areas, jurisdiction, supervision style, handbook/rules upload | — |
 | `/build-guide` | **Professor.** Author a per-practice-area guide: intake questions, pedagogy posture (assist / guide / teach), review gates, cross-plugin checks | Doesn't replace `/cold-start-interview` — this tunes skills for one practice area |
 | `/ramp` | **Students.** Semester onboarding: clinic procedures, tool walkthrough, practice exercises | Doesn't replace the professor's orientation |
@@ -105,7 +105,7 @@ Clinical professors are among the most thoughtful people in legal education abou
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | Professor's one-time setup — practice areas, jurisdiction, supervision style, seed docs |
 | **build-guide** | Professor's per-practice-area guide — intake, pedagogy posture (assist/guide/teach), review gates, cross-plugin checks |
 | **ramp** | Student semester onboarding — procedures, tools, practice exercises |

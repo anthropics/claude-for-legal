@@ -236,7 +236,7 @@ The draft skill honors the skip — pre-draft gate runs regardless, but sections
 ## Seed documents
 
 | Doc | Path |
-|---|---|
+| --- | --- |
 | [underlying contract] | [path or "not shared"] |
 | [prior correspondence] | [path or "not shared"] |
 | [evidence] | [path or "not shared"] |

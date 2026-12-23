@@ -191,7 +191,7 @@ what red line or policy position applies.]
 *If CONDITIONAL — required before proceeding:*
 
 | Requirement | Owner | Done? |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., AI impact assessment] | [AI governance counsel] | ☐ |
 | [e.g., Privacy review / PIA] | [Privacy counsel] | ☐ |
 | [e.g., Human-in-the-loop requirement — no automated decisions] | [Product] | ☐ |
@@ -274,7 +274,7 @@ roadmap — run through each one and output a summary table first, then expand
 each conditional or not-approved entry:
 
 | # | Use case | Classification | Key condition / blocker |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [use case] | 🟢 Approved | — |
 | 2 | [use case] | 🟡 Conditional | Impact assessment required |
 | 3 | [use case] | 🔴 Not approved | Automated adverse decision — red line |

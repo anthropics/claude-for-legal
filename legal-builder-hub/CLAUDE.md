@@ -38,7 +38,7 @@ with more sensitive guardrails may still ask to confirm.*
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Slack | [✓ / ✗] | New-skill and update notifications surface on next `/legal-builder-hub:registry-browser` or `/legal-builder-hub:auto-updater` instead of proactively |
 
 *Re-check: `/legal-builder-hub:cold-start-interview --check-integrations`*
@@ -152,7 +152,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 *Skills installed at cold-start based on practice profile.*
 
 | Skill | Source | Installed | Why recommended |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER] | | | |
 
 ---
@@ -160,7 +160,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 ## Watched registries
 
 | Registry | URL | Last synced | Update preference |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | lpm-skills | https://github.com/legalopsconsulting/lpm-skills | [date] | notify |
 | [PLACEHOLDER — others] | | | |
 

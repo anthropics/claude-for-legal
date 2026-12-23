@@ -114,7 +114,7 @@ This is the part the tool can't do. Output goes to diligence findings in house f
 ### Results
 
 | Clause type | Docs flagged | After judgment layer | Material |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Change of control | [N] | [N actually triggered by deal structure] | [N above threshold] |
 | Assignment | [N] | [N] | [N] |
 

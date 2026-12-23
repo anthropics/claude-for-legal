@@ -66,7 +66,7 @@ The thing that makes a tabular review useful is that Column C means the same thi
 Every column has a **type** that constrains the answer format:
 
 | Type | What it returns | Use for |
-|---|---|---|
+| --- | --- | --- |
 | `verbatim` | Exact quote from the document, character-for-character | Defined terms, operative clause language, anything where the words matter |
 | `classify` | One value from a fixed list you define | Yes/No, present/absent, clause variants (e.g., "sole consent" / "consent not unreasonably withheld" / "silent") |
 | `date` | ISO date | Effective date, expiration, termination notice deadline |
@@ -82,7 +82,7 @@ Every column has a **type** that constrains the answer format:
 A blank cell hides information. Force one of three explicit states whenever you can't produce a positive answer:
 
 | State | Meaning | When to use |
-|---|---|---|
+| --- | --- | --- |
 | `not_present` | The document was read and the clause is not there | You are confident the subject matter isn't addressed |
 | `unclear` | Something is there but you can't classify it confidently | Ambiguous drafting, partial clause, conflicting provisions |
 | `needs_review` | You found something but a human must make the call | Edge case, unusual drafting, the answer depends on a judgment the schema doesn't capture |
@@ -186,7 +186,7 @@ Write the table in three formats:
 **Markdown** (always, for in-session review):
 ```markdown
 | Document | Counterparty | Effective Date | Change of Control | Assignment | ⚠️ Flags |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Vendor MSA — Acme | Acme Corp | 2023-04-01 | consent_required | consent_required | — |
 | Supply Agmt — Beta | Beta LLC | 2021-11-15 | ⚠️ unclear | silent | CoC ambiguous §14.2 |
 ```

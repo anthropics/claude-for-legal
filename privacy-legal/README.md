@@ -7,7 +7,7 @@ In-house privacy counsel workflows: DPA review, DSAR response drafting, PIA gene
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Privacy counsel** | DPA review, PIA sign-off, reg gap analysis |
 | **Privacy program manager** | DSAR handling, PIA intake, vendor privacy review |
 | **Product counsel** | PIA generation for launches |
@@ -26,7 +26,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/priva
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/privacy-legal:cold-start-interview` | Cold-start interview |
 | `/privacy-legal:use-case-triage [activity]` | Does this need a PIA? Quick classification + conditions |
 | `/privacy-legal:dpa-review [file]` | Review a DPA against your playbook (auto-detects direction) |
@@ -39,7 +39,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/priva
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | Writes CLAUDE.md from interview + seed docs |
 | **use-case-triage** | Does this need a PIA / DPIA / can it proceed? Policy conflict check + handoffs |
 | **dpa-review** | Bi-directional (processor/controller) DPA term-by-term review |

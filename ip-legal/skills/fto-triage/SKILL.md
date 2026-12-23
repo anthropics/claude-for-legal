@@ -272,7 +272,7 @@ each independent claim element-by-element.
 **For each selected patent, write out one claim chart per independent claim:**
 
 | Claim element | Does the product practice this? | Basis |
-|---|---|---|
+| --- | --- | --- |
 | "A [preamble phrase]" | [yes / no / possibly / depends on construction] | [one sentence — what in the product maps; what doesn't; what's ambiguous] |
 | "comprising [element 1]" | [yes / no / possibly] | [mapping or gap] |
 | "wherein [element 2]" | [yes / no / possibly] | [mapping or gap] |
@@ -402,7 +402,7 @@ relying on this triage for any launch decision.
 ## Patents identified
 
 | Patent | Jurisdiction | Assignee | Priority / Issue | Expiration | In-force? | Source |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | [number] | [US/EP/...] | [assignee] | [dates] | [date] | [yes/no/unverified] | [search result link or "user-supplied"] |
 
 ## Claim charts — first pass
@@ -412,7 +412,7 @@ relying on this triage for any launch decision.
 > "[Exact text of Claim N]"
 
 | Element | Practiced by the product? | Basis |
-|---|---|---|
+| --- | --- | --- |
 | [element 1] | [yes/no/possibly] | [mapping or gap] |
 | [element 2] | [yes/no/possibly] | [mapping or gap] |
 

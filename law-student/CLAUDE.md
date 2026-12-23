@@ -38,7 +38,7 @@ Rules for every skill, command, and agent in this plugin:
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Document storage (Google Drive / SharePoint / Box / Dropbox) | [✓ / ✗] | Outputs save to local files in plugin directory |
 
 *Re-check: `/law-student:cold-start-interview --check-integrations`*
@@ -177,7 +177,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 ## Current classes
 
 | Class | Exam format | Where you are |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER] | [issue-spotter / policy / closed-book / open-book / MBE-style / etc.] | [week of syllabus] |
 
 *Professor names aren't captured here. If a professor's name appears on an uploaded past exam or syllabus, the exam-forecast and cold-call-prep skills will pick it up from the materials. No need to type it at setup.*
@@ -222,7 +222,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 *What you shared at setup. More is better; downstream skills read from this.*
 
 | Category | Items | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Past outlines | [PLACEHOLDER] | |
 | Graded essays with feedback | [PLACEHOLDER] | |
 | Old exams (same professor) | [PLACEHOLDER] | |

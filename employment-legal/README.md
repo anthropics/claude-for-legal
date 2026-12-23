@@ -7,7 +7,7 @@ In-house employment law workflows: hiring review, termination review, policy dra
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Employment counsel** | Termination review, policy drafting, wage/hour analysis |
 | **HR business partners** | Hiring review, handbook questions, first-line wage/hour Q&A |
 | **GC** | Escalation recipient for high-risk terms and RIFs |
@@ -31,7 +31,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/emplo
 ## Skills
 
 | Skill | Does |
-|---|---|
+| --- | --- |
 | `/employment-legal:cold-start-interview` | Cold-start interview — learns jurisdictional footprint + escalation rules from handbook + term memos |
 | `/employment-legal:hiring-review` | Offer letter + restrictive covenant review, jurisdiction check |
 | `/employment-legal:termination-review` | Termination review with high-risk flag detection |
@@ -57,7 +57,7 @@ Reference skills `internal-investigation` and `international-expansion` carry th
 The skills above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | What it watches | Default cadence |
-|---|---|---|
+| --- | --- | --- |
 | **leave-tracker** | Open leaves with hard legal deadlines — FMLA, state equivalents (CA CFRA, NY PFL), USERRA, ADA leave as accommodation; fires decision-point alerts before deadlines are missed | Weekly (Monday) |
 
 ## How it learns

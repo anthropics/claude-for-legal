@@ -480,7 +480,7 @@ reports — or none]
 *Extracted from interview on [DATE]. Add new use cases as they arise.*
 
 | Use case | Approved | Conditions / Requirements | Never — reason |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [e.g., Resume screening AI] | Conditional | Impact assessment required; human reviews every decision; disclosure to candidates | Fully automated adverse decision |
 | [e.g., AI-drafted legal documents] | Conditional | Attorney reviews before use; no privileged matter input | — |
 | [e.g., Emotion/sentiment detection for HR] | Never | — | Company policy; high litigation risk |
@@ -497,7 +497,7 @@ The following are automatic nos, regardless of framing:
 ### Governance tiers
 
 | Risk tier | Approval path | Example use cases |
-|---|---|---|
+| --- | --- | --- |
 | Standard | [team approval / department head] | Internal productivity tools, assistive drafting |
 | Elevated | [Legal / privacy review required] | Customer-facing AI, HR use cases, data-heavy tools |
 | High | [C-suite / board-level] | Consequential automated decisions, biometric, new AI product launch |
@@ -532,7 +532,7 @@ assessment."]*
 ### What we require from AI vendors
 
 | Term | Our standard | Acceptable fallback | Never |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Data use | [e.g., No training on our data without opt-in] | [Limited retention for safety only] | [Unrestricted training on our inputs] |
 | Auditability | [e.g., SOC 2 + annual third-party audit] | [Documented internal audit process] | [No audit rights] |
 | Liability for AI outputs | [e.g., within the MSA cap] | [Separate capped carveout] | [Zero vendor liability for AI errors] |
@@ -567,7 +567,7 @@ to customers, employees, or affected parties]
 **AI risk owner:** [CISO / CPO / GC / dedicated role]
 
 | Issue | Handle at | Escalate to | When |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | New use case — standard tier | [team / department] | [you] | Ambiguous risk tier |
 | New use case — elevated tier | [you + legal review] | [GC] | Outside approved categories |
 | New use case — high tier | [you + GC] | [C-suite / board] | New consequential AI product, biometric, automated adverse decision |
@@ -580,7 +580,7 @@ to customers, employees, or affected parties]
 ## Seed documents
 
 | Doc | Location | Date reviewed | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | AI / acceptable use policy | [path/URL] | [date] | [version or "none — baseline used"] |
 | Reference impact assessment | [path/link] | [date] | "[feature/use case it was for]" |
 | Key vendor AI agreement | [path/link] | [date] | "[vendor name]" |

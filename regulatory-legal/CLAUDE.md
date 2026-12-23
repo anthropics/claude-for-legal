@@ -26,7 +26,7 @@ Rules for every skill, command, and agent in this plugin:
 ## Regulators we watch
 
 | Regulator | Jurisdiction | Why we watch | Feed source |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER] | | | |
 
 ---
@@ -43,7 +43,7 @@ Rules for every skill, command, and agent in this plugin:
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Regulatory feeds (paid subscription) | [✓ / ✗] | Free Federal Register API + user-pasted alerts; no enrichment layer |
 | Document storage (Google Drive, SharePoint, Box) | [✓ / ✗] | Policy library indexed from local paths |
 | Slack | [✓ / ✗] | Digests emitted as files only; no in-channel alerts |
@@ -60,7 +60,7 @@ Rules for every skill, command, and agent in this plugin:
 
 **Policies indexed:**
 | Policy | File | Last updated | Owner |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER] | | | |
 
 ---

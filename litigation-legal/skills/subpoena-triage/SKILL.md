@@ -196,7 +196,7 @@ Output: `~/.claude/plugins/config/claude-for-legal/litigation-legal/inbound/[slu
 *Every row below requires `[SME VERIFY]` before asserting in writing — jurisdiction, rule currency, waiver risk.*
 
 | Objection | Legal basis | Applies to | Strength | SME verified? |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Relevance | [rule] | [categories] | [strong/reasonable/weak] | [ ] |
 | Burden | [rule] | [categories] | | [ ] |
 | Privilege | A/C, WP | [all producing docs] | strong (always) | [ ] |

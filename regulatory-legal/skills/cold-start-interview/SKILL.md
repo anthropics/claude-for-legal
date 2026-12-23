@@ -290,12 +290,12 @@ Per the template. Key: the materiality threshold table.
 
 **Free feeds (always active):**
 | Regulator | Source | URL/method |
-|---|---|---|
+| --- | --- | --- |
 | [name] | Federal Register API / RSS / manual | [endpoint or "manual entry"] |
 
 **Paid feeds (if configured):**
 | Service | Subscription | Alerts |
-|---|---|---|
+| --- | --- | --- |
 | [Paid feed provider] | [yes/no] | [alert names] |
 | CourtListener | [yes/no] | [tracker names] |
 

@@ -120,7 +120,7 @@ session_history:
 5. Update bucket + next review per the table below:
 
 | Self-assessment | Bucket change | Next review |
-|---|---|---|
+| --- | --- | --- |
 | right | up one (new → learning → review → mastered) | +1d new, +3d learning, +7d review, +21d mastered |
 | partial | same bucket | +1d |
 | wrong | down one (review → learning; learning → new; new stays new) | today +4h |

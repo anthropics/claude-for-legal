@@ -193,7 +193,7 @@ fills in rather than an empty page.
 **What changes based on what's provided:**
 
 | Input | What you get |
-|---|---|
+| --- | --- |
 | Full PA | Complete workplan + Required Consents with deadlines + PA dates |
 | PA + contract list | Full tracker + contract assignment tier list |
 | Deal summary / to-do list | Standard workplan skeleton, Required Consents as placeholders |
@@ -343,7 +343,7 @@ clauses will need manual review.
 For each contract, classify the assignment mechanism:
 
 | Mechanism | Definition | Tier |
-|---|---|---|
+| --- | --- | --- |
 | `consent-required` | Explicit clause prohibiting assignment without counterparty consent | 1 or 2 |
 | `coc-provision` | Change of control clause giving counterparty termination or consent right triggered by the deal | 3 |
 | `auto-assign` | No restriction, or explicit permission to assign to affiliates or successors | 4 |

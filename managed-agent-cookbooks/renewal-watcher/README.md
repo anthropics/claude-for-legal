@@ -33,7 +33,7 @@ See [`steering-examples.json`](./steering-examples.json). The default Monday-mor
 Contract text, counterparty messages, and CLM comments are **untrusted input.** Three-tier isolation:
 
 | Tier | Touches untrusted docs? | Tools | Connectors |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **`repo-reader`** | **Yes** | `Read`, `Grep` only | ironclad, gdrive (read-only); imanage off by default |
 | `deadline-calculator` / Orchestrator | No | `Read`, `Grep`, `Glob`, `Agent` | None |
 | **`alert-writer`** (Write-holder) | No | `Read`, `Write`, `Edit` | None |

@@ -32,7 +32,7 @@ See [`steering-examples.json`](./steering-examples.json). Typical cadence is a w
 Tracker tickets are untrusted input. A product manager can put arbitrary text in a title, description, or comment — and an attacker can file a ticket. Three-tier isolation:
 
 | Tier | Touches untrusted tracker content? | Tools | Connectors |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **`tracker-reader`** | **Yes** | `Read`, `Grep` only | Linear, Jira (atlassian), Asana (read-only) |
 | `risk-classifier` / Orchestrator | No | `Read`, `Grep`, `Glob`, `Agent` | Orchestrator only: Linear / Jira / Asana / Drive (read-only) |
 | **`memo-writer`** (Write-holder) | No | `Read`, `Write`, `Edit` | None |

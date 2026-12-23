@@ -32,7 +32,7 @@ See [`steering-examples.json`](./steering-examples.json).
 Court filings are public records, but they are also UNTRUSTED INPUT. The filer controls the text and can embed prompts, URLs, and instructions aimed at the agent. Three-tier isolation:
 
 | Tier | Touches filings? | Tools | Connectors |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **`docket-reader`** | **Yes** | `Read`, `Grep` only | trellis, courtlistener (read-only) |
 | `deadline-mapper` / Orchestrator | No — sees structured JSON only | `Read`, `Grep`, `Glob`, `Agent` | gdrive (jurisdiction config, read-only) |
 | **`tracker-writer`** (Write-holder) | No | `Read`, `Write`, `Edit` | None |

@@ -54,7 +54,7 @@ Rules for every skill, command, and agent in this plugin:
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Launch tracker (Jira / Linear / Asana) | [PLACEHOLDER ✓/✗] | User pastes or links PRDs directly per review |
 | Document storage (Drive / SharePoint) | [PLACEHOLDER ✓/✗] | Review memos saved locally; seed-doc pulls done manually |
 | Slack | [PLACEHOLDER ✓/✗] | Triage replies delivered inline instead of posted |
@@ -347,17 +347,17 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 
 ### Usually blocks
 | Pattern | Why | Resolution |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER] | | |
 
 ### Usually requires work but ships
 | Pattern | Work | Timeline |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER] | | |
 
 ### Usually FYI
 | Pattern | Why fine | Caveat |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER] | | |
 
 ---
@@ -374,7 +374,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 ## Escalation
 
 | Trigger | To | Via |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER] | | |
 
 ---
@@ -389,7 +389,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 ## Seed reviews
 
 | Launch | Date | Call | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [PLACEHOLDER] | | | |
 
 ---

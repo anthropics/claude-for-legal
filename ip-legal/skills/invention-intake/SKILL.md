@@ -365,7 +365,7 @@ Format:
 > ### Screen results
 >
 > | Screen | Verdict | Notes |
-> |---|---|---|
+> | --- | --- | --- |
 > | Novelty signals | [✓ / 🟡 / 🔴] | [one-line reasoning] |
 > | Obviousness flags | [✓ / 🟡 / 🔴] | [one-line reasoning] |
 > | § 101 eligibility | [✓ / 🟡 / 🔴] | [one-line reasoning] |

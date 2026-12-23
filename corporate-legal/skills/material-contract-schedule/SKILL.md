@@ -60,7 +60,7 @@ The PA's definition is the test. Apply it mechanically — every contract that m
 For each contract reviewed in diligence:
 
 | Contract | Meets prong(s) | Include |
-|---|---|---|
+| --- | --- | --- |
 | [name] | [$X+ annual value; CoC provision] | Yes |
 | [name] | [none] | No |
 
@@ -74,7 +74,7 @@ For each contract reviewed in diligence:
 For each included contract, the schedule typically needs:
 
 | Field | Source |
-|---|---|
+| --- | --- |
 | Counterparty name | Contract |
 | Contract title/type | Contract |
 | Date | Contract |
@@ -122,7 +122,7 @@ Separately (not in the schedule itself — this is internal), track which schedu
 
 
 | Schedule # | Counterparty | Consent required | Status | Owner | Due |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 3.X(a)(1) | [name] | Yes — CoC §12.2 | Requested | [name] | [date] |
 
 This feeds closing-checklist.

@@ -109,7 +109,7 @@ STUDY NOTES — NOT LEGAL ADVICE
 ## Subject weighting (historical)
 
 | Topic | Past exam weight (avg) | In current syllabus? | Forecast weight |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [topic 1] | [%] | [yes/partial/no] | [heavier / stable / lighter] |
 
 ## Question-style forecast

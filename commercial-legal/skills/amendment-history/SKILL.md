@@ -206,7 +206,7 @@ or clear from context. If not stated, omit rather than guess.]
 ## Net current state
 
 | Provision | Current position | §Ref | Last changed |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [clause] | [plain English summary] | §[X.X] | Amendment N, [date] |
 | [clause] | [unchanged from base] | §[X.X] | Base agreement |
 

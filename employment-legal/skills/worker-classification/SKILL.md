@@ -211,7 +211,7 @@ Source: [pinpoint cite to statute/regulation/case]
 Currency: [verified as of date]
 
 | Factor / prong | Intake facts | Signal / pass-fail |
-|---|---|---|
+| --- | --- | --- |
 | [Factor 1 from researched test] | [from intake] | [direction or pass/fail] |
 | [Factor 2] | [from intake] | [direction or pass/fail] |
 | ...                            |                |                   |

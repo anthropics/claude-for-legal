@@ -22,7 +22,7 @@ The plugins are at their best when connected to authoritative sources. If you bu
 Connectors shipped in the default `.mcp.json` of each plugin:
 
 | Connector | Plugins |
-|---|---|
+| --- | --- |
 | **Slack** | all 12 |
 | **Google Drive** (`gdrive`) | all 12 |
 | **CourtListener** | legal-clinic, ip-legal, litigation-legal, law-student |

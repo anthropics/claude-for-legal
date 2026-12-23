@@ -127,7 +127,7 @@ Parse asserted independent claims into numbered elements. Handle:
 - **Structural-term cognates — default to `construction-dependent`.** For each element that recites a structural noun with a common cognate in the prior art of the field, default the row's state to `literal-construction-dependent` (not `literal`) unless the spec expressly defines the term or an existing Markman order forecloses the ambiguity. These are the terms most commonly disputed at Markman — presuming a clean literal read under-flags the risk. Common cognate families to flag proactively:
 
   | Field | Cognate family (flag as `structural-term-cognate`) |
-  |---|---|
+  | --- | --- |
   | Fasteners / anchors | barb / thread / projection / ridge / fin / tooth |
   | Fluidics / catheters | lumen / channel / bore / passage / conduit |
   | Mechanical housings | hub / boss / flange / collar / shoulder |
@@ -162,7 +162,7 @@ For each element, for each target:
 3. **Characterize the mapping.**
 
    | Mapping | Meaning | Where |
-   |---|---|---|
+   | --- | --- | --- |
    | `literal` | Claim language reads on the accused feature / prior-art disclosure | Both |
    | `literal-construction-dependent` | Literal under X; fails under Y | Both |
    | `doe` | Equivalent (function-way-result or insubstantial differences) | Infringement only |
@@ -188,7 +188,7 @@ A dependent-claim row format:
 
 ```markdown
 | [#] | Element (verbatim) | Accused feature (or prior-art disclosure) | Evidence (pin-cited) | Mapping | State | Verified |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 2 [add'l] | "wherein the barb extends at an angle of 15° to 30° from the body axis" | AnchorFast Mini barb angle 18° per [CM-AM-2026-03 Fig. 4 + §2.3] | [CM-AM-2026-03 §2.3] "barb angle 18° ±2°" | literal-construction-dependent | mapped | ☐ |
 ```
 
@@ -202,7 +202,7 @@ Format:
 
 ```markdown
 | [#-DOE] | Element | Accused feature | Function-way-result | PH estoppel? | Dedication risk? | State |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1b-DOE | "at least one barb" | three-barb opposing-face array | function: resist withdrawal; way: mechanical engagement with cancellous bone; result: anchor remains seated under tensile load. | [needs-evidence: prosecution history] | [needs-evidence: disclosed-but-unclaimed alternatives in spec] | construction-dependent |
 ```
 
@@ -274,7 +274,7 @@ Three paths:
 Divergences to surface without being asked (non-exhaustive — add to this list as patterns recur):
 
 | Cause of action / defense | Baseline (Restatement / pattern) | Jurisdiction-specific formulation |
-|---|---|---|
+| --- | --- | --- |
 | Breach of contract | 4 elements (contract, performance, breach, damages; CACI 303) | **DE:** 3 elements — contractual obligation, breach, damages (causation folded into breach) per *VLIW Tech., LLC v. Hewlett-Packard Co.*, 840 A.2d 606 (Del. 2003). **DE adds a 5th element** — no adequate remedy at law — when the claim seeks specific performance. |
 | Breach of contract — goods | Common-law breach elements | **If goods + U.C.C. Article 2 jurisdiction (all 50 states except LA):** load U.C.C. breach elements (conforming tender, acceptance / rejection / revocation, cure, cover, seller's remedies). Present both; let user pick. |
 | Breach of contract — multi-lot goods / installment contract | Common-law breach or U.C.C. § 2-711 (single-delivery breach framework) | **Installment contracts under U.C.C. § 2-612** — "substantial impairment of the value of the installment" replaces the perfect-tender rule; aggregate breach requires "substantial impairment of the value of the whole contract." If the contract calls for goods to be delivered in separate lots (multiple shipments, deliveries), default to § 2-612 framing — it is the governing regime and the analysis is materially different from single-delivery breach. Flag for signer: "This is drafted as an installment contract under § 2-612 — confirm that characterization matches the contract's delivery structure." |
@@ -355,7 +355,7 @@ One table per claim / defense / patent-claim per target.
 
 ```markdown
 | [#] | Element (verbatim) | Accused feature | Evidence (pin-cited) | Mapping | State | Verified |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1a | "a processor configured to..." | SoC per datasheet | [Datasheet p. 7] "..." | literal-construction-dependent | mapped | ☐ |
 | 1b | "means for [function]" (§112(f)) | [alleged equiv.] | [source, file.c:124] "..." | needs-evidence | needs-evidence | ☐ |
 ```
@@ -364,7 +364,7 @@ One table per claim / defense / patent-claim per target.
 
 ```markdown
 | [#] | Element | Evidence supporting (pin-cited) | Evidence contradicting | Strength | State | Verified |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | Existence of a contract | [Ex. 3, MSA § 1; Smith Dep. 22:4–14] | none | strong | supported | ☐ |
 | 2 | Plaintiff's performance | [Jones Decl. ¶¶ 4–9] | [Doe Dep. 101:3–11: "they never delivered Phase 2"] | moderate | disputed | ☐ |
 | 3 | Defendant's breach | — | [Doe Dep. 101:3–11] | none | gap | ☐ |

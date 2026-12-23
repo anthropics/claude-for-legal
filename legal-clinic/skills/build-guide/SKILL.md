@@ -108,7 +108,7 @@ If the supervisor names a document type the skills don't currently have, record 
 Present the options as a table the supervisor fills in:
 
 | Work product | Gate |
-|---|---|
+| --- | --- |
 | Intake summary | [student writes; supervisor reviews at case rounds / supervisor reviews before client sees / student keeps] |
 | Memo (internal) | [supervisor reviews / student keeps] |
 | Client letter (appointment / doc request / brief status) | [supervisor reviews / student sends directly] |
@@ -189,7 +189,7 @@ Per-document overrides (optional):
 ## Review gates
 
 | Work product | Gate |
-|---|---|
+| --- | --- |
 | Intake summary | [gate] |
 | Memo (internal) | [gate] |
 | Client letter — routine | [gate] |
@@ -203,7 +203,7 @@ Per-document overrides (optional):
 ## Cross-plugin checks
 
 | Skill | When students use it | Supervision wrapper |
-|---|---|---|
+| --- | --- | --- |
 | [plugin:skill] | [situation] | [wrapper] |
 
 ---

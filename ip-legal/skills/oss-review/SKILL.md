@@ -106,7 +106,7 @@ This is the single most important input after the license list — the same libr
 > 4. **Embedded / firmware** — shipped in hardware or as closed-system firmware
 
 | Deployment | Licenses that materially matter |
-|---|---|
+| --- | --- |
 | SaaS | AGPL (network-trigger), permissive attribution in any UI, SSPL/BUSL/Elastic if repurposing as competing service |
 | Distributed binary | GPL, LGPL, MPL, EPL (all trigger on distribution), permissive attribution |
 | Internal only | Most copyleft does not trigger — no distribution. Permissive attribution still good hygiene. AGPL still triggers if users outside the company interact over the network. |
@@ -121,7 +121,7 @@ For every package, determine the license. Read the actual license text, not just
 Classify into:
 
 | Bucket | Examples | Key obligations |
-|---|---|---|
+| --- | --- | --- |
 | **Permissive** | MIT, BSD-2-Clause, BSD-3-Clause, Apache-2.0, ISC, Zlib, Unlicense | Attribution, preserve license text, Apache-2.0 adds patent grant + NOTICE requirement |
 | **Weak copyleft** | LGPL-2.1, LGPL-3.0, MPL-2.0, EPL-1.0, EPL-2.0, CDDL | File-level or library-level source disclosure; linking rules vary |
 | **Strong copyleft** | GPL-2.0, GPL-3.0, AGPL-3.0, OSL, EUPL (depending on version) | Broad source disclosure; AGPL extends to network use |
@@ -169,7 +169,7 @@ For each classified dependency, state what the deployment model triggers:
 **Severity calibration:**
 
 | Level | Means |
-|---|---|
+| --- | --- |
 | 🔴 Critical | Strong copyleft in a deployment that triggers it (e.g., GPL in a distributed binary, AGPL in a SaaS). Non-OSI license that the business model actually conflicts with (e.g., SSPL while we're building a managed service). License cannot be determined and the package is load-bearing. |
 | 🟠 High | Weak copyleft with obligations the team hasn't set up for (file-level disclosure, NOTICE requirements). Dual-licensed where the chosen license is ambiguous. License file says one thing, headers say another. |
 | 🟡 Medium | Permissive with attribution requirements that haven't been wired into the build (missing NOTICES file, missing LICENSE in distribution). Transitive copyleft in a position that may or may not trigger, depending on how the library is consumed. |

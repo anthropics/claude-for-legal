@@ -57,7 +57,7 @@ For each regulator in the watchlist:
 
 Agency slug reference for common watchlist regulators:
 | Regulator | API slug |
-|---|---|
+| --- | --- |
 | FTC | federal-trade-commission |
 | SEC | securities-and-exchange-commission |
 | CFPB | consumer-financial-protection-bureau |
@@ -99,7 +99,7 @@ forward.
 Each item gets a materiality tier per `~/.claude/plugins/config/claude-for-legal/regulatory-legal/CLAUDE.md`:
 
 | Item type | Match against threshold |
-|---|---|
+| --- | --- |
 | Final rule | Usually "always material" |
 | Proposed rule / NPRM | Usually "review-worthy" — and always log comment deadline |
 | ANPR (Advance Notice of Proposed Rulemaking) | Review-worthy for **strategy**, not compliance — no imposed requirements yet, but signals direction and carries a real comment deadline. Log the comment deadline. Route to `/regulatory-legal:policy-diff` only as a pre-positioning analysis, not as a gap-closure diff. |

@@ -44,7 +44,7 @@ When the role is supervising attorney, clinic student, or clinic staff, every ou
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Clio (case management) | [✓ / ✗] | Case metadata captured in local intake / status files; no auto-sync |
 | Document storage (Google Drive / SharePoint / Box) | [✓ / ✗] | Student outputs save to local filesystem; review stays in-plugin |
 
@@ -108,7 +108,7 @@ editing here or uploading templates.*
 **Intake template:** [PLACEHOLDER — path or "default questions"]
 **Common documents:**
 | Document | Template | Notes |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER] | [path or "build from scratch"] | |
 
 ### [Practice area 2]
@@ -133,7 +133,7 @@ editing here or uploading templates.*
 **LIMITED DATA:** [yes / no]
 
 | Doc | Location | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | Clinic handbook | [PLACEHOLDER] | `/ramp` teaches from this |
 | Filing guides | [PLACEHOLDER] | `/draft` applies these |
 | Local court rules | [PLACEHOLDER] | `/draft` applies these |

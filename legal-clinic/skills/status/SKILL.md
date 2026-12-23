@@ -114,7 +114,7 @@ discovery / motion pending / etc.]
 ## Upcoming
 
 | Date | What | Action needed by |
-|---|---|---|
+| --- | --- | --- |
 | [date] | [deadline/hearing] | [date] |
 
 ## Needs professor input

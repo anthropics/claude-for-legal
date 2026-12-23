@@ -67,7 +67,7 @@ Read the IP clauses in an agreement and tell the lawyer what each one does, how 
 Read the whole agreement once, fast. Answer:
 
 | Question | Answer |
-|---|---|
+| --- | --- |
 | What kind of agreement is this? | Employment / consulting or SOW / vendor MSA / in-license / out-license / collaboration or JDA / settlement / acquisition or asset purchase / other |
 | Which side are we on for IP? | Granting rights or receiving them / assigning IP or acquiring it / licensor or licensee |
 | Who is the counterparty? | Name, and sophistication — individual, startup, BigCo |
@@ -166,7 +166,7 @@ ways. Do not silently decide a subjective allocation question.]
 **Severity calibration:**
 
 | Level | Means |
-|---|---|
+| --- | --- |
 | 🔴 Critical | Don't sign without fixing. Assignment gap in a document that should have one. Unlimited license where a narrow one was intended. Exclusive grant where non-exclusive was intended. |
 | 🟠 High | Strongly push; escalate if they won't move. Ambiguous scope, missing moral rights waiver in a moral rights jurisdiction, missing further assurances, narrow indemnity. |
 | 🟡 Medium | Push in first round; accept if it's the last open item. Cosmetic but imprecise language, survival periods shorter than standard. |

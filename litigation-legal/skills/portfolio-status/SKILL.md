@@ -51,7 +51,7 @@ Flags:
 ## By risk
 
 | Risk | Count | Matters |
-|---|---|---|
+| --- | --- | --- |
 | Critical | [N] | [slugs] |
 | High | [N] | [slugs] |
 | Medium | [N] | [count only — expand with `--risk=medium`] |
@@ -60,7 +60,7 @@ Flags:
 ## Upcoming deadlines
 
 | Within | Matters |
-|---|---|
+| --- | --- |
 | 14 days | [slug — deadline — brief] |
 | 15–30 days | [...] |
 | 31–60 days | [...] |
@@ -70,7 +70,7 @@ Flags:
 ## Materiality
 
 | Category | Count | Total exposure (midpoint) |
-|---|---|---|
+| --- | --- | --- |
 | Reserved | [N] | [$X] |
 | Disclosed | [N] | [$X] |
 | Monitored | [N] | — |

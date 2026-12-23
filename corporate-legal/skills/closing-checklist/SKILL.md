@@ -150,7 +150,7 @@ CP-002: Acme responded, consent form attached, needs countersignature
 ### 🔴 Blocking and at risk
 
 | ID | Item | Due | Status | Days to due |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [CP-XXX] | [item] | [date] | [status] | **[N]** |
 
 ### 🟡 Blocking, on track

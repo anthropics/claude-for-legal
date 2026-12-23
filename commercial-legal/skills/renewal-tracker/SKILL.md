@@ -125,7 +125,7 @@ When saas-msa-review or vendor-agreement-review finds a renewal clause, it hands
 ### 🔴 Cancel-by deadline in 0–13 days
 
 | Counterparty | Cancel by | Renewal date | Annual $ | Owner | Notes |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | [name] | **[date]** | [date] | $[n] | [email] | [notes] |
 
 ### 🟠 Cancel-by deadline in 14–44 days
@@ -165,7 +165,7 @@ The following agreements had cancel-by deadlines that have passed and no
 cancellation was recorded:
 
 | Counterparty | Cancel-by was | Renewal date | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [name] | [date] | [date] | Will auto-renew on [date] |
 
 **Options:**

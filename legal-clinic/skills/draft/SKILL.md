@@ -62,7 +62,7 @@ Whatever the posture, the output always includes: "**Pedagogy mode: [assist/guid
 Match the request to the clinic's template set (from `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md`). Common set by practice area:
 
 | Practice area | Documents |
-|---|---|
+| --- | --- |
 | **Immigration** | I-589 asylum application narrative, client declaration, motion to change venue, motion to continue, FOIA request, country conditions summary |
 | **Housing** | Eviction answer, demand letter (repairs/deposit), motion to stay execution, discovery requests |
 | **Family** | Protective order petition, custody declaration, motion to modify, financial affidavit |
@@ -76,7 +76,7 @@ If the requested document isn't in the template set: "The clinic's templates don
 Read the intake summary or case notes. For each fact the document needs: do we have it?
 
 | Document needs | Have? | Source |
-|---|---|---|
+| --- | --- | --- |
 | [fact] | ✓ / ✗ | [intake / client doc / need to get] |
 
 Missing required facts → don't guess. Mark them: `[FACT NEEDED: client's entry date — get from I-94 or ask client]`.

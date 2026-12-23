@@ -60,7 +60,7 @@ jurisdiction table doesn't cover this. Research needed before offer goes out."
 Exempt or non-exempt? The offer should say, and the role should support it.
 
 | Test | Check |
-|---|---|
+| --- | --- |
 | Salary basis | Paid a fixed salary regardless of hours? |
 | Salary level | Above the applicable federal and state thresholds? |
 | Duties test | Does the role actually involve the exempt duties? |

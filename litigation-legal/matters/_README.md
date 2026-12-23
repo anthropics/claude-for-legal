@@ -28,7 +28,7 @@ Year makes the slug stable even if a similar matter arises later. The folder nam
 ## Who writes what
 
 | File | Written by | Edit directly? |
-|---|---|---|
+| --- | --- | --- |
 | `_log.yaml` | `/matter-intake`, `/matter-update`, `/matter-close` | Yes, but reflect the change in the matter's `history.md` |
 | `matter.md` | `/matter-intake` at intake; appended by `/matter-close` | Yes, for evolving theory / posture notes |
 | `history.md` | `/matter-intake` seeds; `/matter-update` and `/matter-close` append | Append-only in practice — treat past entries as record |

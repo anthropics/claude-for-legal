@@ -209,7 +209,7 @@ Read `_log.yaml`. Produce a report:
 ## Active holds
 
 | Matter | Issued | Last refresh | Next refresh | Custodians | Status |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | [slug] | [date] | [date] | [date] | [N] | [ok / ⚠️ refresh due / ❌ overdue] |
 
 ## ⚠️ Attention

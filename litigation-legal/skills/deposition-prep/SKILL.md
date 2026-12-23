@@ -177,7 +177,7 @@ Each topic is a thing you want to establish or explore. Organize around the theo
 ## Exhibit list
 
 | # | Bates | Description | Used in section |
-|---|---|---|---|
+| --- | --- | --- | --- |
 
 ## Marker discipline
 

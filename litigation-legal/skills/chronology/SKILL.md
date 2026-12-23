@@ -198,7 +198,7 @@ Location: `~/.claude/plugins/config/claude-for-legal/litigation-legal/matters/[s
 ## Timeline
 
 | Date | Event | Tag | 🔒 | Sources |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [YYYY-MM-DD] | [what happened, one sentence] | 🔴/🟡/⚪ | [blank / 🔒-flag / 🔒-review] | [file paths or Bates] |
 
 ---

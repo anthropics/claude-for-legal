@@ -63,7 +63,7 @@ gaps:
 **`gap_type` semantics:**
 
 | Value | Meaning | Typical reminder cadence |
-|---|---|---|
+| --- | --- | --- |
 | `none` | Policy already covers the requirement. Logged for audit trail only. Should be rare — if most entries are `none`, the diff is probably running against the wrong policy. | No auto-reminder. |
 | `partial` | Policy addresses the topic but doesn't fully cover the new requirement. Needs an amendment. | 30 days before due. |
 | `full` | Policy contradicts or silently omits the new requirement. Needs a rewrite or new section. | 30 days before due. |
@@ -116,7 +116,7 @@ was not sent and flag for manual follow-up.
 ### 🔴 Overdue
 
 | ID | Requirement | Policy | Owner | Due | Days over |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 
 ### 🟠 Due in <30 days
 
@@ -133,7 +133,7 @@ compliance gaps. Surface separately so the overdue / due-soon bands contain
 only real compliance deadlines.]
 
 | ID | Item | Type (ANPR/NPRM/RFI) | Comment deadline | Owner |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 
 ### In progress
 

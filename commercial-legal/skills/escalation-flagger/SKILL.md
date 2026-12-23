@@ -59,7 +59,7 @@ Read `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` → 
 Expected structure:
 
 | Can approve | Threshold | Escalates to | Via |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Paralegal | Standard terms, <$50K | Counsel | Slack |
 | Counsel | Non-standard but within fallbacks, <$500K | GC | Slack or email |
 | GC | Everything else | CFO/Board | Meeting |

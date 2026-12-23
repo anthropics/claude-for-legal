@@ -46,7 +46,7 @@ If VDR MCP (Box/Intralinks/Datasite) is connected, pull the index. Map VDR folde
 ## VDR Inventory: [Deal code]
 
 | Request category | VDR folder | Docs | Status |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Corporate & Organizational | /01-Corporate | 45 | Reviewed |
 | Material Contracts | /02-Contracts | 312 | In progress |
 | IP | /03-IP | 89 | Not started |

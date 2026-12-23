@@ -428,7 +428,7 @@ contract lifecycle management.
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | CLM (Ironclad, Agiloft, etc.) | [✓ / ✗] | Manual record-keeping; renewal-tracker runs against a local register |
 | E-signature (DocuSign, etc.) | [✓ / ✗] | User routes for signature outside the plugin |
 | Document storage (Drive / SharePoint / Box) | [✓ / ✗] | User uploads agreements directly for each review |
@@ -504,7 +504,7 @@ contract lifecycle management.
 ## Escalation
 
 | Can approve | Without escalation | Escalate to | Via |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [Junior] | [their threshold] | [You] | [Slack/email] |
 | [You] | [your threshold] | [GC] | [method] |
 | [GC] | [GC threshold] | [Business owner] | [method] |
@@ -542,7 +542,7 @@ Remove the header from externally-facing deliverables (counterparty-facing redli
 ## Seed documents reviewed
 
 | Agreement | Counterparty | Date signed | Notable terms |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [filename] | [name] | [date] | [what you learned from it] |
 
 ---

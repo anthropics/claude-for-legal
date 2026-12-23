@@ -9,7 +9,7 @@ AI law moves faster than model training data. Before relying on an effective dat
 ## US state AI laws (enacted, effective dates shifting)
 
 | State | Law | Status as of May 2026 | Verify |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Colorado | SB 24-205 (Colorado AI Act) | Effective date postponed to **June 30, 2026** (SB 25B-004). Pending ADMT Framework rewrite would push to Jan 2027. | [Colorado AG](https://coag.gov) |
 | Texas | TRAIGA | **In force Jan 1, 2026.** Texas AG exclusive enforcement, $10K–$200K/violation, 60-day cure. | [Texas AG](https://www.texasattorneygeneral.gov) |
 | Nebraska | LB 525 (Conversational AI Safety Act) | Signed April 14, 2026. Disclosure to minors + chatbot-is-not-human disclosure. | NE Legislature |

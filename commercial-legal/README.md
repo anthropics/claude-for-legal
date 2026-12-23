@@ -7,7 +7,7 @@ In-house commercial contracts workflows: vendor agreement review, NDA triage, Sa
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Commercial counsel** | Vendor agreement review, escalation routing, stakeholder summaries |
 | **Contracts manager / paralegal** | NDA triage, renewal tracking, first-pass review |
 | **Procurement** | Renewal awareness, stakeholder summaries as recipients |
@@ -28,7 +28,7 @@ It writes what it learns to `~/.claude/plugins/config/claude-for-legal/commercia
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/commercial-legal:cold-start-interview` | Run (or re-run) the cold-start interview |
 | `/commercial-legal:review [file]` | Review a vendor agreement, NDA, or SaaS subscription against your playbook |
 | `/commercial-legal:renewal-tracker` | What's renewing in the next 90 days and when the cancel-by deadlines are |
@@ -40,7 +40,7 @@ It writes what it learns to `~/.claude/plugins/config/claude-for-legal/commercia
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | First-run interview that writes `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` |
 | **vendor-agreement-review** | Full playbook-vs-contract deviation analysis with redlines |
 | **nda-review** | Fast GREEN/YELLOW/RED triage so legal only reads the NDAs that need it |
@@ -56,7 +56,7 @@ It writes what it learns to `~/.claude/plugins/config/claude-for-legal/commercia
 The commands above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | What it watches | Default cadence |
-|---|---|---|
+| --- | --- | --- |
 | **renewal-watcher** | Renewal register — posts what's coming up in the next 90 days, with red-flag escalation for cancel-by windows in 0–13 days | Weekly (Monday) |
 | **deal-debrief** | Recently signed agreements for playbook deviations; prompts the attorney to log context while memory is fresh | Weekly (Monday) |
 | **playbook-monitor** | Deviation log — proposes playbook updates when a clause has been overridden 5+ times in a rolling 12-month window | Data-triggered (after each deal-debrief) |

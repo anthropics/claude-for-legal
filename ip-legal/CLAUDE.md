@@ -52,7 +52,7 @@ before doing anything. Fix something here and it's fixed everywhere.*
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | IP management system (Anaqua, CPA Global, PatSnap, Clarivate, etc.) | [PLACEHOLDER ✓/✗] | Portfolio tracked in `portfolio.yaml` by hand; renewal-watcher runs against that register |
 | Legal research (CourtListener, Descrybe) | [PLACEHOLDER ✓/✗] | Manual research — the skill will tell you which cases to pull |
 | Patent research (Solve Intelligence) | [PLACEHOLDER ✓/✗] | FTO and prior-art skills work from user-supplied references; no automated literature pull |
@@ -236,7 +236,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 **Outside counsel roster:**
 
 | Practice area | Work type | Firm / attorney |
-|---|---|---|
+| --- | --- | --- |
 | Trademark prosecution | [PLACEHOLDER] | [PLACEHOLDER] |
 | Patent prosecution | [PLACEHOLDER] | [PLACEHOLDER] |
 | IP litigation | [PLACEHOLDER] | [PLACEHOLDER] |
@@ -283,7 +283,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 **Approval to send an assertion letter (C&D, soft letter, DMCA):**
 
 | Letter type | Approver | Escalation trigger |
-|---|---|---|
+| --- | --- | --- |
 | DMCA takedown (ordinary) | [PLACEHOLDER — e.g., IP counsel] | [PLACEHOLDER — e.g., counter-notice received] |
 | Soft letter | [PLACEHOLDER] | [PLACEHOLDER] |
 | Cease-and-desist | [PLACEHOLDER — typically GC or Head of IP] | [PLACEHOLDER] |

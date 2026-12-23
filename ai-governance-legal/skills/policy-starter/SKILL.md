@@ -114,7 +114,7 @@ policies and guidance.
 **Derive the model policy sources from the practice profile's `## Regulatory footprint`.** Don't hardcode US sources for a global user.
 
 | Jurisdiction | Model policy sources |
-|---|---|
+| --- | --- |
 | US | ABA Formal Opinion 512, state bar guidance (CA, FL, NY, TX all have published AI guidance), ILTA model policy, CLOC templates, peer firm published AI policies |
 | UK | Solicitors Regulation Authority risk outlook, Law Society AI principles, ICO AI guidance, Bar Council guidance |
 | EU | EU AI Act compliance framework (Article 4 AI literacy, Article 17 quality management), national DPA AI guidance (CNIL, DSB, Garante, AEPD), EDPB guidelines, EU institutions' AI policies |
@@ -158,7 +158,7 @@ a starting draft for their review, not a policy you can adopt."
 A table of the model policies / guidance / regulations the draft drew from:
 
 | Source | URL | Accessed | What the draft took from it |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | ABA Formal Op. 512 | [url] | [date] | Disclosure and competence framing |
 | ILTA Model AI Policy v.[X] | [url] | [date] | Approval workflow, data handling |
 | [State] Bar Op. [X] | [url] | [date] | Disclosure to clients |

@@ -27,7 +27,7 @@ inbound/
 ## Workflow
 
 | Type | Command | Outputs |
-|---|---|---|
+| --- | --- | --- |
 | Demand letter received | `/litigation-legal:demand-received [path]` | triage.md + optional response draft |
 | Subpoena served | `/litigation-legal:subpoena-triage [path]` | triage.md + objections memo |
 | Regulator inquiry | *future skill* | |

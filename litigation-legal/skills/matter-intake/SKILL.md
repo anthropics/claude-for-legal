@@ -219,7 +219,7 @@ Confirm slug is unique in `_log.yaml` before writing.
 ## Seed documents
 
 | Doc | Path / pointer |
-|---|---|
+| --- | --- |
 | [e.g., complaint] | [path or "not yet shared"] |
 ```
 

@@ -55,7 +55,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | HRIS (Workday, BambooHR, Rippling, ADP) | [✓ / ✗] | Leave data tracked in `~/.claude/plugins/config/claude-for-legal/employment-legal/leave-register.yaml`; manual entry via `/employment-legal:log-leave` |
 | Document storage (Google Drive, SharePoint, Box) | [✓ / ✗] | Read local paths for handbook + seed documents |
 | Slack | [✓ / ✗] | Reviews emitted as files only; no in-channel summaries |
@@ -361,7 +361,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 *Built from handbook + termination memos at cold-start.*
 
 | Jurisdiction | Special rules | Escalate when |
-|---|---|---|
+| --- | --- | --- |
 | [PLACEHOLDER — e.g., California] | [No non-competes, final pay on last day, etc.] | [Any termination, any restrictive covenant] |
 
 ---
@@ -377,7 +377,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 ## Escalation
 
 | Issue | Handle at | Escalate to | When |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Routine offer letter | [HR] | [You] | Restrictive covenants, exec, new jurisdiction |
 | Performance termination | [HR + you] | [GC] | High-risk flags present |
 | RIF | — | [GC + outside counsel] | Always |
@@ -388,7 +388,7 @@ When a skill doesn't know which matter is active and workspaces are enabled, it 
 ## Seed documents
 
 | Doc | Location | Date | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Handbook | [PLACEHOLDER] | | |
 | Term memo 1 | [PLACEHOLDER] | | |
 | Term memo 2 | [PLACEHOLDER] | | |

@@ -138,7 +138,7 @@ If you see a second gap while redrafting — a provision that's clearly out of s
 ### Change summary
 
 | # | Provision | Current | Proposed | Why | Verify |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | §2.1 PII definition | "…names, addresses, SSNs…" | "…names, addresses, SSNs, biometric identifiers…" | COPPA 2025 amendments expand PII to cover biometrics | [Federal Register] |
 | 2 | §4.3 Retention period | "30 days" | "14 days" | New rule imposes 14-day cap | `[verify — model knowledge]` |
 
