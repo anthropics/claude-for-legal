@@ -575,3 +575,6 @@ Everything here is markdown and JSON. Fork, edit, PR.
 Licensed under the [Apache License, Version 2.0](LICENSE).
 
 Copyright 2026 Anthropic PBC.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L1 -->
