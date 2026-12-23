@@ -100,6 +100,7 @@ contracts:
 ```
 
 **Workplan item structure:**
+
 ```yaml
 - id: "W-001"
   description: "[action item]"
@@ -116,6 +117,7 @@ contracts:
 ```
 
 **Consent entry structure:**
+
 ```yaml
 - id: "CON-001"
   counterparty: "[name]"
@@ -130,6 +132,7 @@ contracts:
 ```
 
 **Contract entry structure:**
+
 ```yaml
 - id: "C-001"
   name: "[contract name or filename]"
@@ -179,6 +182,7 @@ fills in rather than an empty page.
 > terms, and earn-out provisions.
 >
 > **Also useful — share any combination of:**
+>
 > - Deal summary or term sheet (gives me the key economics and timeline)
 > - Integration to-do list or post-close checklist from outside counsel
 > - Existing workplan or integration tracker (I'll import and continue from it)
@@ -205,14 +209,17 @@ in as more information becomes available.
 **From the PA extract:**
 
 *Required Consents schedule:*
+
 - For each consent: counterparty name, contract type, and the contractual
   deadline. Set as required_consent: true with pa_deadline populated.
 
 *Post-closing obligations:*
+
 - Map each obligation to a workplan item. Assign to the correct phase based
   on the deadline. Tag as pa-obligation in deadline_basis.
 
 *Key dates:*
+
 - Required Consents deadline — extract from the PA
 - Rep and warranty survival expiry — pull the specific survival periods from the PA.
   General, fundamental, and tax reps typically have different survival periods; pull
@@ -227,6 +234,7 @@ Generate standard workplan items for each phase. Add PA obligations extracted
 in Step 2. Items inherited from the closing checklist are pre-populated.
 
 **Day 1 — legal-owns:**
+
 - Entity name change filing (if acquired entity is being renamed) [priority: critical]
 - Bank account signatory updates — notify bank with closing documentation [priority: critical]
 - Registered agent notification of ownership change [priority: high]
@@ -236,11 +244,13 @@ in Step 2. Items inherited from the closing checklist are pre-populated.
 - Secretary of State ownership notifications where required by state law [priority: high]
 
 **Day 1 — legal-supports:**
+
 - Employee announcement and communications (HR owns, legal reviews) [priority: critical]
 - Benefits day-1 coverage confirmation (HR owns, legal advises on COBRA and plan terms)
 - Customer communication letters (business owns, legal reviews for accuracy)
 
 **Day 30 — legal-owns:**
+
 - Required Consents initial push — contact all counterparties, document outreach [priority: critical]
 - IP assignment recordal at USPTO (patents, trademarks) [priority: high]
 - Copyright assignment filing [priority: medium]
@@ -249,10 +259,12 @@ in Step 2. Items inherited from the closing checklist are pre-populated.
 - Insurance tail policy final confirmation [priority: high]
 
 **Day 30 — legal-supports:**
+
 - Data migration privacy review (IT owns, legal advises on data transfer mechanisms)
 - Real estate lease review for assignment provisions (facilities owns, legal advises)
 
 **Day 90 — legal-owns:**
+
 - Required Consents deadline — all Required Consents must be obtained or escalated [priority: critical, deadline: pa_dates.required_consents_deadline]
 - Entity rationalization decision — recommend keep separate / merge / dissolve [priority: high]
 - Benefits plan assumption or termination documentation [priority: high]
@@ -260,9 +272,11 @@ in Step 2. Items inherited from the closing checklist are pre-populated.
 - Tier 3 change of control contract resolution [priority: critical]
 
 **Day 90 — legal-supports:**
+
 - Full HR harmonization documentation (HR owns, legal advises on employment law)
 
 **Day 180 — legal-owns:**
+
 - Entity merger filing — if rationalization decision is to merge [priority: high]
 - Entity dissolution filing — if rationalization decision is to wind down [priority: high]
 - Full contract novation — contracts requiring acquiror's name [priority: high]
@@ -313,6 +327,7 @@ Two paths — use whichever applies:
 > assignment clause and counterparty.
 
 Search the connected repository. For each document found:
+
 - Extract filename and file path
 - Read the document — identify: contract party (counterparty name), contract
   type (from header or subject matter), assignment clause text, change of
@@ -321,6 +336,7 @@ Search the connected repository. For each document found:
 **Path B: Manual list upload**
 
 > Upload a contract list. This can be:
+>
 > - The Material Contracts schedule from the PA disclosure schedules
 > - A CSV or Excel export from their contract management system
 > - A manually prepared list
@@ -382,6 +398,7 @@ that is running right now.
 ### Step 4: Generate status entries
 
 For each contract, create a tracker entry with:
+
 - All extracted fields (counterparty, type, value, mechanism, tier)
 - Initial status: tier 4 → `no_action`; tier 3 → `coc_triggered`; tiers 1/2 → `consent_pending`; not_reviewed → `not_reviewed`
 - pa_deadline populated for tier 1 from Required Consents schedule
@@ -487,6 +504,7 @@ Flag any items in the update that don't match an existing tracker entry —
 may be new items to add.
 
 After any update, show:
+
 ```
 Updated [N] items.
 
@@ -539,7 +557,6 @@ board integration update.
 - It does not read contracts in real time during status reporting. Contract
   status is what the attorney has updated in the tracker. The skill reads the
   tracker, not the contracts, at report time.
-
 
 ## Formula injection defense
 

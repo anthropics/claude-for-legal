@@ -65,6 +65,7 @@ For each contract reviewed in diligence:
 | [name] | [none] | No |
 
 **Edge cases to flag for human decision:**
+
 - Contract is $X-1 (just under threshold) but important to the business
 - Contract meets a prong but is being terminated anyway
 - Oral agreements or side letters that may or may not count
@@ -119,7 +120,6 @@ The following are the Material Contracts as of the date hereof:
 Separately (not in the schedule itself — this is internal), track which scheduled contracts require consent.
 
 > The consent overlay and any pre-delivery working draft of the schedule are derived from privileged diligence materials and inherit their privilege and confidentiality status — distribution beyond the privilege circle can waive privilege. The schedule itself, once delivered as an exhibit to the executed PA, is a deal document and is not privileged; strip any internal annotations before delivery.
-
 
 | Schedule # | Counterparty | Consent required | Status | Owner | Due |
 | --- | --- | --- | --- | --- | --- |
