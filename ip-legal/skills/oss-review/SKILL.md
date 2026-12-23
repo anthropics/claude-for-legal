@@ -157,6 +157,7 @@ For each classified dependency, state what the deployment model triggers:
 ```
 
 > **How is the copyleft dependency consumed?** The linking relationship determines whether copyleft actually triggers. Ask or determine:
+>
 > - **Static linking / compilation together:** The works are combined into one binary. Strong signal that copyleft triggers (LGPL "work based on the Library," GPL derivative work).
 > - **Dynamic linking / shared library:** The works remain separable at runtime. LGPL explicitly permits this ("work that uses the Library"). GPL's position is contested (FSF says derivative, others disagree).
 > - **Header inclusion / inline functions:** Can create a derivative work depending on how much is included.
@@ -280,4 +281,3 @@ Likewise, when the copyleft-trigger analysis turns on a contested question (AGPL
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
 
 If the scan surfaced more than ~10 packages, or any time the user asks: offer the dashboard (see CLAUDE.md `## Outputs → Dashboard offer for data-heavy outputs`). Shape the offer to what's useful here — counts by license family (permissive / weak copyleft / strong copyleft / AGPL / proprietary / unknown), risk distribution, and a table of findings with severity and package version.
-

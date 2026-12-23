@@ -122,6 +122,7 @@ If `~/.claude/plugins/config/claude-for-legal/ip-legal/CLAUDE.md` contains `[PLA
 > I notice you haven't configured your practice profile yet — that's how I tailor posture, jurisdictions, and approval chain to your practice.
 >
 > **Two choices:**
+>
 > - Run `/ip-legal:cold-start-interview` (2 minutes) to configure your profile, then I'll run this tailored to YOUR practice.
 > - Say **"provisional"** and I'll run this against generic defaults — US jurisdiction, middle risk appetite, lawyer role, no playbook — and tag every output `[PROVISIONAL — configure your profile for tailored output]` so you can see what I do before committing.
 
@@ -296,6 +297,7 @@ each independent claim element-by-element.
   require patent counsel.
 
 > **Patent systems differ by jurisdiction.** The US claim chart (all-elements rule, doctrine of equivalents, prosecution history estoppel, §284/§289 damages) does not transfer to other systems:
+>
 > - **Germany:** Utility models (Gebrauchsmuster), the Schneidmesser/Kunststoffrohrteil questions for DOE, bifurcated validity/infringement proceedings.
 > - **China:** Utility models (shiyong xinxing), CNIPA examination, different claim construction.
 > - **Japan:** Utility models, JPO examination, a narrower DOE.
