@@ -124,6 +124,7 @@ Every fact → record cite (Bates, depo page:line, exhibit).
 Every legal proposition → case cite with pincite.
 
 **Marker discipline — use liberally:**
+
 - `[VERIFY: specific factual assertion]` — anything not confirmed against the record
 - `[UNCERTAIN: specific legal proposition]` — anything not confirmed against current authority
 - `[CITE NEEDED: specific cite — fact/rule believed but cite not yet pinned]`

@@ -42,6 +42,7 @@ The interview also asks which side the user mostly represents — plaintiff (ass
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -406,6 +407,7 @@ After Section S3, continue to the **Firm-associate path** below. Solo practition
 > Before the questions: do you have a privilege-log format, a chronology format, or a review-protocol doc I can read? Paste the contents, share file paths, or say 'no' and I'll ask one at a time.
 
 If not:
+
 - eDiscovery platform (Everlaw, Relativity, DISCO, Aurora)
 - Review protocol — coding categories, who makes priv calls
 - Privilege log format
@@ -444,6 +446,7 @@ Where a template section carries in-house-only vocabulary ("ASC 450 reserves", "
 After the interview, before writing, summarize and **wait for an answer**:
 
 > Here's what I captured. Gaps I noticed:
+>
 > - [list any skipped sections, placeholders left blank, questions where the user said "come back later"]
 >
 > Want to fill any of these now, or leave them as placeholders? You can also fill them later via `/litigation-legal:cold-start-interview --redo` or by editing the plugin config directly. This one is worth thinking about before I write: [name the most important gap and why].
@@ -470,7 +473,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Run `/portfolio-status` — it shows you at a glance where the portfolio sits, and it's zero-input to try. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 - If `in-house`: "The in-house practice profile is now written. Every matter intake will read from it. Want to run `/litigation-legal:matter-intake` on your most live matter to see it in action?"
 - If `firm-associate`: "Here's the theory as I captured it. Read the pivot fact — did I get it right? What's the next deadline? Let's start there."

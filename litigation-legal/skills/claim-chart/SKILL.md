@@ -63,6 +63,7 @@ If `CLAUDE.md` has `[PLACEHOLDER]` markers, surface this bounce:
 > I notice you haven't configured your practice profile yet — that's how I tailor risk calibration, landscape, and house style to your practice.
 >
 > **Two choices:**
+>
 > - Run `/litigation-legal:cold-start-interview` (2 minutes) to configure your profile, then I'll run this tailored to YOUR practice.
 > - Say **"provisional"** and I'll run this against generic defaults — US jurisdiction, middle risk appetite, lawyer role, no playbook — and tag every output `[PROVISIONAL — configure your profile for tailored output]` so you can see what I do before committing.
 
@@ -224,6 +225,7 @@ For §102: every element in a single reference. Partial across references is §1
 For §103: primary reference + secondary reference(s) + documented motivation under *KSR*. Flag explicit teaching/suggestion/motivation, market or design-need motivation, reasonable expectation of success, and **secondary considerations** (*Graham v. John Deere Co.*, 383 U.S. 1 (1966)) — commercial success, long-felt need, failure of others, industry praise, copying.
 
 Also flag:
+
 - **§101** — *Alice Corp. Pty. Ltd. v. CLS Bank Int'l*, 573 U.S. 208 (2014); *Mayo Collaborative Servs. v. Prometheus Labs., Inc.*, 566 U.S. 66 (2012)
 - **§112 ¶ 1** — written description, enablement (*Amgen Inc. v. Sanofi*, 598 U.S. 594 (2023))
 - **§112 ¶ 2** — definiteness (*Nautilus*, supra)
@@ -373,6 +375,7 @@ One table per claim / defense / patent-claim per target.
 ```
 
 Follow with:
+
 - **Defenses / thresholds** (patent mode: invalidity / indirect / willfulness flags; civil mode: affirmative-defense flags, Iqbal/Twombly flags pre-pleading)
 - **Gap list** (civil mode) / **needs-evidence list** (patent mode) — **the priority output**
 - **What cuts which way — summary** — strongest elements, weakest elements
@@ -382,6 +385,7 @@ Follow with:
 ### CSV (always)
 
 Two files per chart:
+
 - `[chart-slug].csv` — values
 - `[chart-slug]_sources.csv` — verbatim quotes, pin cites, notes
 

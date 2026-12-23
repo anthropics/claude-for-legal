@@ -106,23 +106,28 @@ Organize by date. Flag the hot docs — the ones that matter most for the theory
 Each topic is a thing you want to establish or explore. Organize around the theory:
 
 **Background (always first — lock in uncontroversial facts before the witness is defensive):**
+
 - Role, tenure, responsibilities
 - Reporting structure
 - How they interacted with the key players
 
 **Good facts (lock them in before confronting):**
+
 - Facts from `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` → key facts for us, that this witness can establish
 - Documents that support our theory, authored or received by this witness
 
 **Bad facts (confront with documents):**
+
 - Facts against us that this witness will be asked about anyway — get your version first
 - Documents that hurt — know how the witness will explain them
 
 **Impeachment (if hostile or if they contradict):**
+
 - Prior inconsistent statements (from docs, prior testimony, declarations)
 - Documents that contradict what you expect them to say
 
 **The pivot fact:**
+
 - The sequence of questions that establishes (or undermines) the fact the case turns on
 - This is the most carefully constructed section. Question form follows witness posture from Step 1a: tight closed leading on adverse, controlled open on friendly, mixed on neutral. Don't default to one pattern.
 

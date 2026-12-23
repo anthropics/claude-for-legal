@@ -19,6 +19,7 @@ matters/
 ## Slug conventions
 
 Lowercase, hyphens, year at the end. Examples:
+
 - `acme-v-us-2026`
 - `ftc-inquiry-2026`
 - `employment-smith-2026`

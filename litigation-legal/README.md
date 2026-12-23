@@ -155,4 +155,3 @@ Three markers appear in skill outputs and drafts. They are not disclaimers — t
 A draft or triage with unresolved markers is not final, regardless of how polished it reads.
 
 ## Testing & QA
-

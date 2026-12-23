@@ -65,6 +65,7 @@ For in-house defense practitioners who receive demand letters more than they sen
 Before the pre-draft gate, confirm the matter-level posture. Demand-letter tone and terms are case-by-case, not a practice default. Confirm with the user (reading the intake's `## Posture` section if present; asking if not):
 
 > **Posture for this matter.** Demand-letter tone and terms are case-by-case, not a practice default. Ask:
+>
 > - **Tone:** measured / assertive / aggressive? (depends on the relationship, the amount, and whether litigation is likely)
 > - **Response window:** what's reasonable given the claim? (14 days is common for payment demands; 30 days for cure; 7 days for cease-and-desist — but the contract or protocol may set it)
 > - **Marking:** does this need a "without prejudice" or "without prejudice save as to costs" marking? (settlement communications do; assertions of claim often don't; jurisdiction matters — ask if unsure)
@@ -155,6 +156,7 @@ Check `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` →
 Each is a skeleton — headings and expected content. Deviate when the facts require.
 
 **Payment demand skeleton:**
+
 1. Parties and relationship context (1 paragraph)
 2. Facts — the obligation and its source (contract § / invoice / order), dates
 3. The default — what's owed, when due, what happened (or didn't)
@@ -164,6 +166,7 @@ Each is a skeleton — headings and expected content. Deviate when the facts req
 7. Signature block
 
 **Breach / cure notice skeleton:**
+
 1. Parties and agreement (identify the contract — effective date, parties)
 2. The obligation alleged breached — contract section, plain language
 3. The breach — specific facts, dates, evidence available
@@ -173,6 +176,7 @@ Each is a skeleton — headings and expected content. Deviate when the facts req
 7. Signature block
 
 **Cease & desist skeleton:**
+
 1. Parties and our rights (trademark/copyright/contract/common law — identify the right)
 2. The infringement / violation — specific acts, dates, evidence
 3. Demand — cease immediately, remove, account for past use, confirm compliance in writing
@@ -182,6 +186,7 @@ Each is a skeleton — headings and expected content. Deviate when the facts req
 7. Signature block
 
 **Employment separation demand skeleton:**
+
 1. Parties and relationship context (ex-employee, dates of employment)
 2. The obligation — post-employment obligations breached (confidentiality, non-solicit, non-compete, IP assignment); cite the agreement
 3. The specific conduct alleged
@@ -192,6 +197,7 @@ Each is a skeleton — headings and expected content. Deviate when the facts req
 8. Signature block
 
 **Preservation demand skeleton:**
+
 1. Parties and context — what dispute is anticipated
 2. Scope — categories of documents, data, systems, communications
 3. Custodians — named individuals expected to have relevant material
@@ -203,7 +209,7 @@ Each is a skeleton — headings and expected content. Deviate when the facts req
 
 ## Drafting rules
 
-0. **Installment-contract default for multi-lot goods disputes.** For any breach-of-contract demand involving a multi-delivery goods contract under the U.C.C. (multiple shipments, lots, or deliveries over time), default to the installment-contract framework of **U.C.C. § 2-612** — "substantial impairment of the value of the installment" — rather than § 2-601's perfect-tender rule or § 2-711's single-delivery buyer's-remedies framework.
+**Installment-contract default for multi-lot goods disputes.** For any breach-of-contract demand involving a multi-delivery goods contract under the U.C.C. (multiple shipments, lots, or deliveries over time), default to the installment-contract framework of **U.C.C. § 2-612** — "substantial impairment of the value of the installment" — rather than § 2-601's perfect-tender rule or § 2-711's single-delivery buyer's-remedies framework.
 
 Perfect tender under § 2-601 applies cleanly to single-delivery goods contracts. It does NOT transfer cleanly to installment contracts, where § 2-612 modifies the rule: a buyer can reject a nonconforming installment only when the nonconformity substantially impairs the value of that installment and cannot be cured; and can treat the whole contract as breached only when the nonconformity substantially impairs the value of the whole contract.
 
@@ -239,6 +245,7 @@ Single-delivery breach: use § 2-601 perfect-tender framing. Installment: use §
 ### Primary: `~/.claude/plugins/config/claude-for-legal/litigation-legal/demand-letters/[slug]/draft-v[N].docx`
 
 Use the `docx` skill to produce a letter-formatted .docx:
+
 - Letterhead / sender address block
 - Date
 - Recipient address block

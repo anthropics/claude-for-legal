@@ -30,6 +30,7 @@ One read that answers: what do I own right now, what needs attention, and what's
 Default: active matters only (exclude `status: closed`).
 
 Flags:
+
 - `--all` — include closed
 - `--risk=high` (or `critical` / `medium` / `low`) — filter by risk band
 - `--stale` — only matters with `last_updated` > 30 days
