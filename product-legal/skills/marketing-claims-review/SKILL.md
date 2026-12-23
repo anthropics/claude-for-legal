@@ -36,6 +36,7 @@ Marketing wants to say the product is the best. Legal needs it to be true, or at
 ## Load standards
 
 Read `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md` → `## Marketing claims`:
+
 - Comparative claims policy (allowed with substantiation / discouraged / never)
 - Substantiation standard (what's required before a claim ships)
 - Common rejected claims (learn from history)

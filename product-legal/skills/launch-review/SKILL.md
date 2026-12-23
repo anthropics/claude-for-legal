@@ -40,6 +40,7 @@ Read the PRD, check every category in this team's framework, calibrate against w
 ## Load calibration
 
 Read `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md`:
+
 - `## Review framework` — the categories to check
 - `## Risk calibration` — what blocks vs. what's FYI *at this company*
 - `## Launch review process` — output format

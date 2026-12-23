@@ -34,6 +34,7 @@ Run daily. Set a morning reminder (calendar block, cron, or team ritual) to invo
 Beyond calibration patterns, also flag tickets mentioning:
 
 **Privacy triggers:**
+
 - "new data" / "collect" / "tracking"
 - "under 13" / "children" / "COPPA" — triggers children's privacy review
 - "teen" / "minor" / "13-17" / "age-appropriate" / "student" — triggers teen / age-appropriate-design review (different regime, different calibration)
@@ -45,6 +46,7 @@ Beyond calibration patterns, also flag tickets mentioning:
 - "beta" → "GA" transitions (commitments change)
 
 **AI governance triggers:**
+
 - "AI" / "ML" / "model" / "LLM" / "GPT" / "Claude" / "Gemini" / "Copilot"
 - "machine learning" / "neural" / "algorithm"
 - "automated" / "auto-" (when combined with decision or action)
