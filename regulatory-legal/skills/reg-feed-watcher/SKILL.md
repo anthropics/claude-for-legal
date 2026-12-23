@@ -56,6 +56,7 @@ For each regulator in the watchlist:
   configuration (SEC, FTC, CFPB, state agencies, EU DPAs, etc.).
 
 Agency slug reference for common watchlist regulators:
+
 | Regulator | API slug |
 | --- | --- |
 | FTC | federal-trade-commission |
@@ -120,6 +121,7 @@ Each item gets a materiality tier per `~/.claude/plugins/config/claude-for-legal
 **NPRM comment deadline handling:**
 
 For every NPRM classified at any tier above "skip":
+
 - Extract comment deadline (Federal Register API returns this as structured data)
 - If comment tracking is enabled in ~/.claude/plugins/config/claude-for-legal/regulatory-legal/CLAUDE.md: append to `~/.claude/plugins/config/claude-for-legal/regulatory-legal/comment-tracker.yaml`
   with status "undecided" and the default comment decision owner from ~/.claude/plugins/config/claude-for-legal/regulatory-legal/CLAUDE.md

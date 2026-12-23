@@ -46,6 +46,7 @@ Three inputs are required. If any is missing, ask — don't infer.
 ### 1a. The gap
 
 One of:
+
 - A `GAP-ID` from the gap tracker — load the entry from `~/.claude/plugins/config/claude-for-legal/regulatory-legal/gap-tracker.yaml` (or the matter-level equivalent).
 - A gap described in the user's message — capture the requirement, the regulation, and the affected policy.
 - A diff summary pasted from `/regulatory-legal:policy-diff` output.
@@ -53,6 +54,7 @@ One of:
 ### 1b. The current policy text
 
 One of:
+
 - A file path — read it, then ask: "Is this the approved version of the policy, and is it the latest? A redraft against an outdated policy creates divergence." Note the answer in the reviewer note.
 - Pasted text — trust but flag in the reviewer note: "Policy text was pasted directly; I assumed it was the current approved version. Confirm before applying."
 - Neither — ask for one. Do not guess at the policy text from the gap tracker or from web search.
@@ -60,6 +62,7 @@ One of:
 ### 1c. The rule text
 
 One of:
+
 - The diff output (already has the rule extracted and tagged).
 - A fetched regulation — note the source with a provenance tag.
 - Pasted rule text from the user — tag `[user provided]`.
