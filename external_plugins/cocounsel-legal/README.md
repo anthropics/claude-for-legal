@@ -39,8 +39,7 @@ Any questions answerable from caselaw, statutes, regulations, administrative mat
 - Comparisons across more than three jurisdictions
 - Boolean search queries (the tool expects natural language)
 
-
 ### Links
 
-- **Documentation:** https://legal-mcp.thomsonreuters.com/docs/connector-guide
-- **Support:** cocounselsupport@tr.com
+- **Documentation:** <https://legal-mcp.thomsonreuters.com/docs/connector-guide>
+- **Support:** <cocounselsupport@tr.com>
