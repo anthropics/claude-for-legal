@@ -76,6 +76,7 @@ The lawyer should leave this conversation feeling like they just onboarded a sha
 ## What "cold start" means
 
 Read `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` or `[Your Company Name]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -246,11 +247,13 @@ Ask conversationally, one cluster at a time. Don't interrogate — listen for wh
 **What does [your company] do?** This is the single most important context — a SaaS vendor's playbook, a hardware distributor's playbook, and a services firm's playbook are completely different. You don't have to type it out: paste a link to your company website, your "about" page, your Wikipedia article, or your latest 10-K, and I'll extract what I need. Or give me the one-sentence version: what you sell, to whom, and how (direct sales / channel / marketplace / subscription).
 
 **Who are you?**
+
 - Company name and entity type (Delaware C-corp? LLC? Something else?)
 - How big is the contracts team? Just you? A few lawyers? Paralegals?
 - Who's the GC or whoever the buck stops with?
 
 **What comes through the door?**
+
 - What's the rough volume? Ten contracts a month? A hundred?
 - What's the mix — mostly vendor/supplier agreements? Customer contracts? Licensing? Partnerships? Or all of the above?
 - How does negotiation typically work? Do you negotiate on your own paper, their paper, or a mix? Is most of it light (minor redlines off a template), heavy (multiple rounds, lawyers on both sides), or effectively clickthrough — you sign without negotiating?
@@ -275,6 +278,7 @@ Handle the response:
 Carry the selected side through Part 2. When phrasing playbook questions, frame them in the right voice — for sales-side, "what's the cap we offer"; for purchasing-side, "what's the cap we accept from vendors."
 
 **What hurts right now?**
+
 - What's the thing that lands on your desk that makes you groan?
 - Where does the bottleneck actually live — review time, negotiation cycles, chasing approvals?
 
@@ -308,29 +312,35 @@ If they share one: read it, extract positions for each playbook category, note w
 If they don't have one: proceed with the questions below.
 
 **Limitation of liability**
+
 - What's your standard cap? 12 months fees? Fixed dollar amount?
 - What carveouts do you accept? (Confidentiality, IP indemnity, gross negligence are typical — confirm theirs)
 - What have you walked away from?
 
 **Indemnification**
+
 - Mutual or do you push for one-way from vendors?
 - IP infringement indemnity — must-have or nice-to-have?
 - Any indemnity you categorically refuse?
 
 **Data protection**
+
 - Do you have a standard DPA? Yours, or do you take theirs?
 - SOC 2 required for all vendors, or just ones touching customer data?
 - Subprocessor approval rights — blocking or notification?
 
 **Term and termination**
+
 - Termination for convenience — how much notice do you need?
 - Auto-renewal — what's the longest notice-to-cancel you'll accept?
 - Termination fees — ever acceptable?
 
 **Governing law**
+
 - Preferred? Acceptable? Never?
 
 **The one thing**
+
 - If a contract has exactly one problem that would make you refuse to sign it, what is it?
 
 **If the user didn't upload a playbook:** at the end of this section, offer: "Want me to write this up as a standalone playbook document you can share and maintain? Same content I just captured for your practice profile, but formatted as a team-facing doc you can circulate or hand to a new hire."
@@ -350,16 +360,20 @@ If they don't have one: proceed with the questions below.
 > When a review finds something that needs someone more senior to sign off — a term that's above playbook (a higher LoL cap, an indemnity structure outside your fallbacks), a risk that needs a second opinion, or a decision that's above your authority — who does that go to? Give me a name or a role (the GC, your boss, the deal partner), or say "I decide myself." This is how the plugin knows when to say "you can handle this" versus "loop in [X]." (This feeds /escalation-flagger — the skill drafts the escalation ask using this matrix, and /review uses it to decide whether a flagged term lands in your lane or somebody else's.)
 
 **Automatic escalations**
+
 - What triggers an escalation regardless of dollar value? (Typical answers: unlimited liability, IP assignment to counterparty, anything on a "never accept" list from the playbook.)
 
 **Channel and timing**
+
 - How do people escalate today — Slack, email, a ticket, a standing meeting?
 - What's a realistic turnaround expectation — same day, 24 hours, end of week?
 
 **Review workflow preferences**
+
 - When the reviewer starts on a contract, do you want them to confirm the routing decision with the user first (which skill(s) will run, which exhibits attach to which skill), or proceed silently? The plugin uses a `confirm_routing` preference — default is on. Let me know which you prefer.
 
 **NDA triage closing action**
+
 - When someone finishes an NDA triage, what do you want them to do with the output? (Examples: email it and the NDA to a team inbox, submit to the CLM NDA workflow, forward to a contracts manager.) I'll add that as a standing instruction appended to every NDA review.
 
 **If the user didn't upload an escalation matrix:** at the end of this section, offer: "Want me to write this up as a standalone escalation matrix you can share and maintain? Same content I just captured, formatted so you can circulate it, post it on the wiki, or hand it to someone new."
@@ -379,7 +393,7 @@ This is the most important part. The goal is to see positions in the wild — no
 Ask two things in order:
 
 > First: do you have standard templates — your own paper for the agreement types you use most? Share those. Templates show the starting position before negotiation.
-
+>
 > Second: share 5-10 recent signed agreements — more is better, 20 gives a clearer pattern on where positions actually land. If you have fewer than five, share what you can.
 
 If they have a CLM or good contract visibility: aim for 5-10 signed agreements (20 is better), across the agreement types they described in Part 1.
@@ -387,6 +401,7 @@ If they have a CLM or good contract visibility: aim for 5-10 signed agreements (
 If they have poor visibility (scattered Drive folders, no CLM): accept whatever they can pull together. Templates plus even 3-5 agreements is better than nothing — but flag every section of the practice profile with [LIMITED DATA — N agreements reviewed].
 
 **How to ingest:**
+
 1. Read templates first — extract starting positions for each playbook category.
 2. Read signed agreements — extract actual signed terms.
 3. Compute the delta: where do signed agreements differ from templates or stated positions? The delta is the real playbook.
@@ -591,7 +606,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Triage an inbound NDA you're sitting on — it's a 2-minute feel-out of how the playbook reads. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 1. **Show it to them.** Not the whole thing — a summary. "Here's what I heard. Take a look at the plugin config and tell me what I got wrong."
 

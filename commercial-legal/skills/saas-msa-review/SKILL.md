@@ -113,8 +113,6 @@ Check each element against `~/.claude/plugins/config/claude-for-legal/commercial
 - **Deprecation notice period** for features the team relies on
 - **Feature parity on replacement** (same price tier, higher tier)
 
-
-
 ## AI and machine learning rights
 
 **AI/ML data rights decision procedure.** Don't just check whether an AI training clause exists. The #1 emerging negotiation point in SaaS contracts is structurally more than a one-line existence check. Work through:
@@ -158,6 +156,7 @@ When the playbook position conflicts with the contract's governing-law enforceab
 **Edit at the smallest possible granularity.** A redline is a negotiation artifact, not a rewrite. Wholesale clause replacement signals "we threw out your drafting" — it's aggressive, it forces the counterparty to re-read the whole clause, and it discards the parts of their drafting that were fine. Surgical redlines — strike a word, insert a phrase, restructure a subclause — signal "we have specific asks" and are faster to read, understand, and accept.
 
 Default to the smallest edit that achieves the playbook position:
+
 - Replace a **word** before a phrase. ("twelve (12)" → "twenty-four (24)")
 - Replace a **phrase** before a sentence. ("paid by the Buyer" → "paid and payable by the Buyer")
 - Restructure a **subclause** before replacing the sentence. (Add "(a)" and "(b)" to split a compound condition.)
@@ -171,6 +170,7 @@ When in doubt, smaller. A client who receives a surgical redline trusts that you
 Use the vendor-agreement-review memo structure, with a SaaS-specific section added after the standard playbook checks. The vendor-agreement-review memo already carries the privilege header.
 
 **Dual severity.** Every SaaS-specific finding carries both axes (see CLAUDE.md `## Dual severity`):
+
 - **Legal risk:** 🔴 Critical | 🟠 High | 🟡 Medium | 🟢 Low
 - **Business friction:** 🔴 Blocks deals | 🟠 Slows deals | 🟡 Confuses customers | 🟢 Invisible
 
@@ -242,4 +242,3 @@ Calibrate based on contract value and switching cost. A $5K/year tool with easy 
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

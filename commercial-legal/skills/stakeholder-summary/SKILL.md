@@ -49,6 +49,7 @@ Ask who this is for if it's not obvious from context.
 ### Length cap — enforced
 
 The summary is:
+
 - **One paragraph** for the verdict and what this is (business terms, plain English)
 - **One paragraph** for the catch — the thing the stakeholder would be surprised by later if nobody told them now
 - **A 2-3 item checklist** for what the stakeholder actually needs to do (at most three items; if you want a fourth, the first three aren't tight enough)
@@ -173,6 +174,7 @@ Include a short reconciliation block in the summary — above the checklist, bel
 ```
 
 If all N have been routed:
+
 ```markdown
 **Escalation status:** [N] of [N] escalation targets routed.
 ```

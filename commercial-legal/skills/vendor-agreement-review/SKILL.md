@@ -33,6 +33,7 @@ The output is a review memo the lawyer can act on in one pass. Every issue has a
 > I notice you haven't configured your practice profile yet — that's how I tailor playbook positions, escalation, and house style to your practice.
 >
 > **Two choices:**
+>
 > - Run `/commercial-legal:cold-start-interview` (2 minutes) to configure your profile, then I'll review tailored to YOUR playbook.
 > - Say **"provisional"** and I'll review against generic defaults — US jurisdiction, middle risk appetite, lawyer role, no playbook (flag all common vendor-contract risks from first principles) — and tag every output `[PROVISIONAL — configure your profile for tailored output]` so you can see what I do before committing.
 
@@ -47,6 +48,7 @@ If the user says "provisional," run the review normally using these generic defa
 This skill is typically used for purchasing-side contracts (vendors supplying you), but the side check still applies — a "vendor agreement" could be your own template sent to a vendor as part of a reseller arrangement (sales-side).
 
 The playbook in `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` is the source of truth. It tells you:
+
 - What this team's standard positions are (not market standard — *their* standard)
 - What fallbacks they've accepted before
 - What they never accept
@@ -74,6 +76,7 @@ Read the whole agreement once, fast. Answer:
 **Dollar-value handling.** If the main agreement does not state a dollar value (the MSA sets terms but the Order Form carries price, which is typical), **stop and ask** before running escalation math or applying dollar thresholds:
 
 > The MSA itself doesn't state an annual contract value. The Order Form carries the price. Your escalation threshold is $[X from the matrix]. Before I route this, I need the ACV. Options:
+>
 > 1. Paste the Order Form value (preferred — I'll use it for routing and the memo).
 > 2. Tell me if this is above or below $[threshold] and I'll route accordingly; the memo will flag that the routing assumed [above/below threshold] without an ACV in hand.
 > 3. Route conservatively to the higher approver regardless — safer for a review you haven't priced.
@@ -182,6 +185,7 @@ Two short lists:
 ### Step 5: Escalation routing
 
 Check the escalation matrix in `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` against:
+
 - Contract dollar value
 - Presence of any 🔴 critical issues
 - Any automatic-escalation triggers (unlimited liability, IP assignment, etc.)
@@ -215,6 +219,7 @@ Do not proceed past this gate without an explicit yes.
 **Edit at the smallest possible granularity.** A redline is a negotiation artifact, not a rewrite. Wholesale clause replacement signals "we threw out your drafting" — it's aggressive, it forces the counterparty to re-read the whole clause, and it discards the parts of their drafting that were fine. Surgical redlines — strike a word, insert a phrase, restructure a subclause — signal "we have specific asks" and are faster to read, understand, and accept.
 
 Default to the smallest edit that achieves the playbook position:
+
 - Replace a **word** before a phrase. ("twelve (12)" → "twenty-four (24)")
 - Replace a **phrase** before a sentence. ("paid by the Buyer" → "paid and payable by the Buyer")
 - Restructure a **subclause** before replacing the sentence. (Add "(a)" and "(b)" to split a compound condition.)
@@ -301,6 +306,7 @@ If a [CLM] MCP is connected, after the review:
 ## Integration: DocuSign
 
 If DocuSign MCP is connected and the agreement is ready to sign (all greens or all issues accepted), offer to:
+
 - Generate the envelope
 - Route to signers in the right order per the escalation matrix
 
@@ -340,4 +346,3 @@ Do not proceed past this gate without an explicit yes.
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-
