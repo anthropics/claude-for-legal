@@ -127,6 +127,7 @@ understand what the question is testing.
 > complete the picture, the more accurate the analysis:
 >
 > **The work**
+>
 > - What will this person actually do day-to-day?
 > - Is this work part of your company's core business, or peripheral to it?
 >   (e.g., a software engineer at a software company = core; an IT
@@ -136,6 +137,7 @@ understand what the question is testing.
 >   doesn't?
 >
 > **Control**
+>
 > - Who sets their hours and schedule — them or you?
 > - Where will they work — your office, their location, or either?
 > - Will you direct how they do the work (methods, process, sequence), or
@@ -143,6 +145,7 @@ understand what the question is testing.
 > - Will they supervise any of your employees?
 >
 > **Economics**
+>
 > - How will they be paid — hourly, daily, or fixed project fee?
 > - Will you provide equipment, tools, or software, or do they use their own?
 > - Do they work for other companies, or will this be exclusive?
@@ -151,6 +154,7 @@ understand what the question is testing.
 > - Do they have their own business entity (LLC, S-corp, sole proprietor)?
 >
 > **The arrangement**
+>
 > - How do you want to structure this — direct contractor, staffing agency
 >   temp, or vendor/SOW (company-to-company)?
 > - If staffing agency: who pays the worker — the agency or you? Who controls
@@ -160,12 +164,14 @@ understand what the question is testing.
 > - Will they work alongside your employees doing similar work?
 >
 > **Purpose(s) of the classification**
+>
 > - What legal purposes does the classification need to serve — federal
 >   payroll tax, FLSA wage/hour, state wage/hour, unemployment insurance,
 >   workers' compensation, benefits eligibility? Different purposes are often
 >   governed by different tests, and the answers can diverge.
 >
 > **Jurisdiction**
+>
 > - Where will this person physically perform the work?
 
 Wait for responses before proceeding. If the attorney can't answer certain
@@ -211,7 +217,7 @@ Source: [pinpoint cite to statute/regulation/case]
 Currency: [verified as of date]
 
 | Factor / prong | Intake facts | Signal / pass-fail |
-|---|---|---|
+| --- | --- | --- |
 | [Factor 1 from researched test] | [from intake] | [direction or pass/fail] |
 | [Factor 2] | [from intake] | [direction or pass/fail] |
 | ...                            |                |                   |
@@ -279,6 +285,7 @@ Gaps — where the arrangement doesn't match the intended structure:
 
 Escalate per `~/.claude/plugins/config/claude-for-legal/employment-legal/CLAUDE.md` if any of the following, or any team-specific
 triggers recorded in that config:
+
 - The jurisdiction uses a strict test and the proposed work is core to the
   company's business — do not proceed without counsel review.
 - Prior misclassification settlement or audit noted in the config — heightened

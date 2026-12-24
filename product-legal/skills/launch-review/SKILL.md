@@ -40,6 +40,7 @@ Read the PRD, check every category in this team's framework, calibrate against w
 ## Load calibration
 
 Read `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md`:
+
 - `## Review framework` — the categories to check
 - `## Risk calibration` — what blocks vs. what's FYI *at this company*
 - `## Launch review process` — output format
@@ -84,7 +85,7 @@ ensures it's never skipped even if the PRD is vague.
 For each category in `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md` → Review framework. If the team doesn't have one, use the 8-category default below. The categories are stable framing concepts; within each category, research the regulatory regimes applicable to the product's sector, audience, and jurisdictions before calibrating severity. What blocks in one jurisdiction or sector may be routine in another — `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md` captures the team's calibration.
 
 | # | Category | Key question | Auto-skip if |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | **Contractual commitments** | Does this conflict with any customer-facing promise (ToS, SLA, marketing)? | No customer-facing changes |
 | 2 | **Privacy** | New data collection, new purpose, new sharing? | No data changes |
 | 3 | **Security** | New attack surface, new data at rest, new access patterns? | UI-only, no backend change |
@@ -123,7 +124,7 @@ For each category in `~/.claude/plugins/config/claude-for-legal/product-legal/CL
 **Sector hints.** The 8-category framework above is enterprise-SaaS-shaped. If the launch involves any of the sectors below, add the overlay: ask the overlay question alongside the base-framework question for each affected category, and surface the sector-specific regime before calibrating severity. A launch that checks all 8 boxes but misses a sector regime still ships with a hole.
 
 | Sector | Overlay regimes to surface |
-|---|---|
+| --- | --- |
 | **Children / minors** | COPPA (US — operators of services directed to children under 13 or with actual knowledge), CA AADC / state age-appropriate design codes, platform age ratings (ESRB, PEGI), addictive-design scrutiny (NY Safe for Kids Act, CA SB 976 and analogs), FTC endorsement guides for kid-directed influencers |
 | **Gaming / loot boxes / in-game currency** | Loot-box odds disclosure (CA AB 2476-style, Chinese / Korean / Belgian / Dutch regimes), ESRB / PEGI descriptors (In-Game Purchases, Loot Boxes, Real Gambling), state gambling law (games-of-chance vs. games-of-skill lines, sweepstakes promotions law), FTC dark-patterns guidance, platform-store policies (Apple, Google, console) |
 | **Financial / fintech** | GLBA (NPI, Safeguards Rule, Reg P), state money transmission licensing (MTLs across ~50 states + DC), CFPB UDAAP, state UDAP, bank-partner sponsorship requirements and "true lender" exposure, Reg E / Reg Z where applicable, FINRA if brokerage |
@@ -185,7 +186,7 @@ Format per `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md` �
 ## Action items
 
 | # | Item | Owner | Due | Blocking? |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1 | [specific] | [PM/eng/legal] | [date] | Yes/No |
 
 ---

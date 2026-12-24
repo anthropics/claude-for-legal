@@ -25,7 +25,7 @@ This skill surfaces open comment periods and records decisions.
 ### ⏰ Deadline in <14 days
 
 | ID | Regulation | Deadline | Days left | Decision | Owner |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | CMT-001 | [name] | [date] | [N] | Undecided | [owner] |
 
 ### 🟡 Open (>14 days)
@@ -35,7 +35,7 @@ This skill surfaces open comment periods and records decisions.
 ### Recently decided
 
 | ID | Regulation | Decision | Rationale |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | CMT-002 | [name] | Not filing | [reason] |
 
 ---

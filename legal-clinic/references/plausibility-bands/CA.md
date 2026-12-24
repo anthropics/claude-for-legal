@@ -12,7 +12,7 @@ These are rough plausibility ranges, not computations. If a student-entered due 
 ## California
 
 | Deadline type | Typical range from triggering event | Notes |
-|---|---|---|
+| --- | --- | --- |
 | CA UD response (post-AB 2347) | ~10-14 calendar days after service | Computed in court days per CCP § 1167 + § 12a; confirm against the current rule |
 | CA answer to complaint (non-UD) | ~30 days after service | CCP § 412.20 / § 430.40; confirm |
 | CA demurrer / MTD | ~30 days after service | Filed in lieu of answer; CCP § 430.40 |
@@ -28,7 +28,7 @@ These are rough plausibility ranges, not computations. If a student-entered due 
 ## Federal (always loaded alongside any state)
 
 | Deadline type | Typical range from triggering event | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Federal civil answer (Rule 12(a)) | ~21 days after service (60 / 90 if waived) | FRCP 12(a); confirm by service method |
 | Federal MTD / Rule 12 motion | Same as answer window | Filed in lieu of answer; FRCP 12(b) |
 | Notice of appeal (federal civil) | ~30 days after judgment entry | FRAP 4(a)(1)(A); 60 days if US is a party (FRAP 4(a)(1)(B)) |

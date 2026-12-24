@@ -7,7 +7,7 @@ In-house corporate counsel workflows across four practice areas: M&A deals, boar
 ## Who this is for
 
 | Role | Active modules |
-|---|---|
+| --- | --- |
 | **In-house M&A counsel** | M&A |
 | **Corporate / assistant secretary** | Board & Secretary |
 | **GC at a public company** | M&A + Public Company + Board & Secretary |
@@ -31,7 +31,7 @@ Per-deal setup (M&A module only):
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/corporate-legal:cold-start-interview` | Modular cold-start, or `--new-deal` / `--module [m&a \| board \| public \| entities]` |
 | `/corporate-legal:diligence-issue-extraction [folder]` | Read VDR docs, extract issues in house format |
 | `/corporate-legal:tabular-review` | Tabular review — one row per document, one column per data point, every cell cited to source, Excel output |
@@ -51,7 +51,7 @@ Configure MCP servers in `.mcp.json` at the repo or user level. Skills and agent
 ## Skills
 
 | Skill | Module | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | **cold-start-interview** | All | Modular interview — activates only relevant sections |
 | **diligence-issue-extraction** | M&A | VDR docs → issues in house format, by category |
 | **tabular-review** | M&A | Review a document set against a typed column schema; cited cells; `.xlsx` / `.csv` / markdown output; feeds material-contract-schedule |
@@ -63,7 +63,7 @@ Configure MCP servers in `.mcp.json` at the repo or user level. Skills and agent
 | **written-consent** | Board & Secretary | Unanimous written consents with precedent search from consents repository; scope warning for major one-off actions |
 | **entity-compliance** | Entity Management | Compliance calendar tracker (YAML); filing deadlines by entity and state; health audit; CT Corp report ingestion; CSV export |
 | **integration-management** | M&A | Post-closing integration tracker; phased workplan (Day 1/30/90/180); Required Consents tracker with PA deadlines; contract assignment at scale (repository or manual list); weekly status reports |
-| **matter-workspace** | Create, list, switch, and close matter workspaces for multi-client practices; isolates each client/matter so context does not leak across them |
+| **matter-workspace** | | Create, list, switch, and close matter workspaces for multi-client practices; isolates each client/matter so context does not leak across them |
 
 *Public Company skills coming in next release.*
 
@@ -72,7 +72,7 @@ Configure MCP servers in `.mcp.json` at the repo or user level. Skills and agent
 The commands above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | Module | What it watches | Default cadence |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **dataroom-watcher** | M&A | VDR for new document uploads; flags uploads that match high-priority categories; runs closing checklist status | Weekly |
 
 ## Integrations

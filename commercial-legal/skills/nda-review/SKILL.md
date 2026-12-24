@@ -77,7 +77,7 @@ GREEN — route to signature
 No red flags identified under the playbook. Route for signature per standard process.
 
 | Check | Status | Playbook reference |
-|---|---|---|
+| --- | --- | --- |
 | [Each playbook check] | [pass/fail] | [`~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` section] |
 
 **Next step:** [Submit to [CLM] standard NDA workflow | Send to [approver from `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`] for signature]
@@ -126,7 +126,7 @@ YELLOW — flag for [approver name from `~/.claude/plugins/config/claude-for-leg
 ### Everything else
 
 | Check | Status | Playbook reference |
-|---|---|---|
+| --- | --- | --- |
 | [playbook checks that passed] | pass | [`~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` section] |
 
 **Next step:** Ask [approver] about the flagged items, then route to signature if they're okay with it.
@@ -168,6 +168,7 @@ RED — do not submit, talk to legal first
 **Edit at the smallest possible granularity.** A redline is a negotiation artifact, not a rewrite. Wholesale clause replacement signals "we threw out your drafting" — it's aggressive, it forces the counterparty to re-read the whole clause, and it discards the parts of their drafting that were fine. Surgical redlines — strike a word, insert a phrase, restructure a subclause — signal "we have specific asks" and are faster to read, understand, and accept.
 
 Default to the smallest edit that achieves the playbook position:
+
 - Replace a **word** before a phrase. ("twelve (12)" → "twenty-four (24)")
 - Replace a **phrase** before a sentence. ("paid by the Buyer" → "paid and payable by the Buyer")
 - Restructure a **subclause** before replacing the sentence. (Add "(a)" and "(b)" to split a compound condition.)
@@ -269,6 +270,7 @@ Per `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` `## P
 ## Integration: CLM
 
 If connected:
+
 - GREEN → offer to create the CLM record in the standard NDA workflow
 - YELLOW → offer to create it with a note attached listing the flagged items
 - RED → do not create a record; the lawyer decides what happens next
@@ -309,4 +311,3 @@ a standing instruction at the end of every review."
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

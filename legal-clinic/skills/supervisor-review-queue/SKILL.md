@@ -74,7 +74,7 @@ Lives at `references/review-queue.yaml`. Each entry:
 
 ### 🔴 Deadline-sensitive
 | ID | Type | Client | Student | Why flagged | Waiting |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 
 ### Standard
 [same table]

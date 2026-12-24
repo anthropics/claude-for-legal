@@ -89,7 +89,7 @@ Present 2-3 realistic paths:
 
 ```markdown
 | Option | Description | Risk reduction | Cost |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | A: Ship as designed | [current plan] | None | None |
 | B: Ship with [mitigation] | [change] | [how much] | [eng effort, timeline, UX] |
 | C: Don't ship [component] | [scope cut] | [how much] | [product impact] |

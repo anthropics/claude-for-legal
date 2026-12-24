@@ -82,6 +82,7 @@ This step is not about the skill deciding whether a conflict exists — that's t
 ### 3. Source
 
 How did this arrive?
+
 - `demand-letter | complaint-served | subpoena | regulator-inquiry | internal-report | pre-suit-threat`
 - *Seed doc opportunity:* "If you have the initiating document (complaint, demand, subpoena), attach or share the path. It sharpens the intake."
 
@@ -98,6 +99,7 @@ If the risk calibration in `~/.claude/plugins/config/claude-for-legal/litigation
 ### 5. Materiality
 
 Against the house thresholds in `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md`:
+
 - `reserved | disclosed | monitored | none`
 - If `reserved`: reserve amount and whether finance has been notified
 - If `disclosed`: filing and footnote location
@@ -116,6 +118,7 @@ If risk is medium or higher and no outside counsel is assigned — flag it.
 ### 7. Internal owners
 
 From `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` landscape — which internal stakeholders are involved?
+
 - Business lead
 - HR partner (if employment)
 - Comms contact (if reputational risk)
@@ -139,6 +142,7 @@ From `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md` land
 ### 10. Initial posture
 
 One-paragraph theory:
+
 - What's our story?
 - What's theirs?
 - What's the pivot fact?
@@ -219,7 +223,7 @@ Confirm slug is unique in `_log.yaml` before writing.
 ## Seed documents
 
 | Doc | Path / pointer |
-|---|---|
+| --- | --- |
 | [e.g., complaint] | [path or "not yet shared"] |
 ```
 

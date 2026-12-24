@@ -29,6 +29,7 @@ Employment law is jurisdictional down to the bone. The right answer in Texas is 
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/employment-legal/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -205,15 +206,18 @@ If not:
 If not:
 
 **Hiring:** When does legal see an offer?
+
 - Every offer? Only exec? Only with restrictive covenants? Never?
 - What's in the standard offer letter? Restrictive covenants vary by state — non-competes are unenforceable in California, fine in Florida.
 
 **Termination:** When does legal see a termination?
+
 - Every term? Performance only? RIFs only?
 - What's the standard severance — formula, discretionary, none?
 - Release required? Always, or only above X severance?
 
 **The high-risk flags:** What makes a termination scary? (This feeds /termination-review — every future termination memo gets checked against these flags before the skill concludes.)
+
 - Recent complaint (harassment, discrimination, whistleblower)
 - Recently returned from protected leave
 - Protected class + thin documentation
@@ -254,7 +258,7 @@ If they have poor visibility (scattered folders, no system): accept whatever the
 This is the core output. For each state/country in the footprint:
 
 | Jurisdiction | Special rules | Auto-escalate |
-|---|---|---|
+| --- | --- | --- |
 | California | No non-competes. Final pay due last day (or 72hrs if employee quits w/o notice). Meal/rest break penalties. PAGA exposure. | Any termination. Any restrictive covenant. |
 | New York | Pay transparency in postings. NYC has separate rules. Final pay next regular payday. | Exec hires (pay transparency). |
 | [etc.] | | |
@@ -286,7 +290,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
 
-
 - "Here's your jurisdiction table. The California row is the one to double-check."
 - "What's the next termination? Let me take a look."
 - Flag handbook gaps: "Your handbook doesn't have a remote work policy and you're remote-first. Want one?"
@@ -297,7 +300,6 @@ This solves the cold-start problem (the supervisor doesn't know what to do first
 
 <!-- COLLATERAL LINKS: when onboarding collateral exists, add here:
      "Want a walkthrough? [Watch the 3-minute intro](URL) or [read the getting-started guide](URL)." -->
-
 
 ### Close with the "you can change anything later" note
 

@@ -66,6 +66,7 @@ The lawyer should leave this conversation feeling like they just onboarded a sha
 ## What "cold start" means
 
 Read `~/.claude/plugins/config/claude-for-legal/ip-legal/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` or `[Your Company Name]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -328,6 +329,7 @@ Before asking enforcement or approval questions, check what they already have.
 > Share whatever you have. Skip what you don't.
 
 When the user shares documents:
+
 1. Read each one.
 2. Extract the positions — approval thresholds, enforcement triggers, OSS acceptable-use, clause defaults.
 3. For each question in Parts 4 and 5 below, check whether the document already answered it. Don't re-ask answered questions; confirm ambiguous ones.
@@ -424,7 +426,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Run `/portfolio` — it's the fastest read on whether the plugin's portfolio register matches the real one. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 1. **Show it to them.** Not the whole thing — a summary. "Here's what I heard. Take a look at the plugin config and tell me what I got wrong."
 

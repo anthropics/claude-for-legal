@@ -62,6 +62,7 @@ If the question is too broad, narrow it with the student: "That's three research
 List statutes *likely* relevant. State explicitly these are likely, not confirmed.
 
 > **Likely relevant statutes** (UNVERIFIED — confirm currency and applicability):
+>
 > - [State] Landlord-Tenant Act, likely at [State Code Title X] — look for "warranty of habitability" or "repair and deduct"
 > - Local housing code for [City/County] — may define specific conditions (heat, water) as required
 > - `[VERIFY each citation is current and correct — codes get renumbered]`
@@ -70,6 +71,7 @@ List statutes *likely* relevant. State explicitly these are likely, not confirme
 Not cases — *areas*. The student finds the cases.
 
 > **Case law areas:**
+>
 > - [State] Supreme Court or appellate decisions on implied warranty of habitability — look for the leading case establishing the doctrine
 > - Cases on what conditions qualify — heat specifically, if any
 > - Cases on procedural prerequisites — did tenant have to give notice? withhold rent? escrow?
@@ -79,6 +81,7 @@ Not cases — *areas*. The student finds the cases.
 If applicable (immigration especially).
 
 > **Administrative sources:**
+>
 > - [Agency] regulations at [CFR cite area]
 > - Agency guidance or policy manuals — often more current than regs
 > - For immigration: USCIS Policy Manual, BIA precedent decisions
@@ -87,6 +90,7 @@ If applicable (immigration especially).
 Where to get the framework before diving into primary.
 
 > **Secondary sources (for framework, not to cite):**
+>
 > - [State] practice guide on landlord-tenant (check clinic library)
 > - Relevant CLE materials
 > - Law review notes on the specific issue if it's contested
@@ -95,6 +99,7 @@ Where to get the framework before diving into primary.
 For Westlaw, or whatever the clinic uses.
 
 > **Search terms to try:**
+>
 > - Westlaw: `"warranty of habitability" /s heat! & [State]`
 > - CourtListener: `implied warranty of habitability AND (heat OR heater) AND [State]`
 > - Refine based on what comes back — these are starting queries
@@ -117,6 +122,7 @@ Uncertainty is stated, not hidden.
 If the student has already done some research and uploads it: read it, identify what's covered and what's missing.
 
 > **From your research so far:**
+>
 > - You have: [summary of what's covered]
 > - Gap: [what the roadmap above suggests that you haven't found yet]
 > - `[VERIFY: the case you cited — [name] — run through a citator (verify it is good law) it, it may have been distinguished or limited]`
@@ -200,4 +206,3 @@ match this issue — proceeding to primary sources."]
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

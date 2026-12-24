@@ -14,7 +14,7 @@ Every citation here is `[model knowledge — verify]` unless replaced with a con
 ## Illinois
 
 | Deadline type | Typical range from triggering event | Notes |
-|---|---|---|
+| --- | --- | --- |
 | IL answer to complaint | `[FILL IN — typically ~30 days after service]` | 735 ILCS 5/2-602; confirm and cite |
 | IL forcible entry & detainer (eviction) response | `[FILL IN — short, often days not weeks]` | 735 ILCS 5/9-106.1 and local rule; confirm |
 | IL 735 ILCS 5/9-209 notice (nonpayment of rent) | `[FILL IN — 5-day notice]` | Cure period, confirm against statute |
@@ -30,7 +30,7 @@ Every citation here is `[model knowledge — verify]` unless replaced with a con
 ## Federal (always loaded alongside any state)
 
 | Deadline type | Typical range from triggering event | Notes |
-|---|---|---|
+| --- | --- | --- |
 | Federal civil answer (Rule 12(a)) | ~21 days after service (60 / 90 if waived) | FRCP 12(a); confirm by service method |
 | Federal MTD / Rule 12 motion | Same as answer window | Filed in lieu of answer; FRCP 12(b) |
 | Notice of appeal (federal civil) | ~30 days after judgment entry | FRAP 4(a)(1)(A); 60 days if US is a party |

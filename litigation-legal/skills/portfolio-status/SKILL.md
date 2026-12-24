@@ -30,6 +30,7 @@ One read that answers: what do I own right now, what needs attention, and what's
 Default: active matters only (exclude `status: closed`).
 
 Flags:
+
 - `--all` — include closed
 - `--risk=high` (or `critical` / `medium` / `low`) — filter by risk band
 - `--stale` — only matters with `last_updated` > 30 days
@@ -51,7 +52,7 @@ Flags:
 ## By risk
 
 | Risk | Count | Matters |
-|---|---|---|
+| --- | --- | --- |
 | Critical | [N] | [slugs] |
 | High | [N] | [slugs] |
 | Medium | [N] | [count only — expand with `--risk=medium`] |
@@ -60,7 +61,7 @@ Flags:
 ## Upcoming deadlines
 
 | Within | Matters |
-|---|---|
+| --- | --- |
 | 14 days | [slug — deadline — brief] |
 | 15–30 days | [...] |
 | 31–60 days | [...] |
@@ -70,7 +71,7 @@ Flags:
 ## Materiality
 
 | Category | Count | Total exposure (midpoint) |
-|---|---|---|
+| --- | --- | --- |
 | Reserved | [N] | [$X] |
 | Disclosed | [N] | [$X] |
 | Monitored | [N] | — |

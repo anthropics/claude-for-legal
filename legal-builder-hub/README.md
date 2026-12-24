@@ -39,7 +39,7 @@ If a skill goes wrong after install: `/legal-builder-hub:disable [skill]` quiets
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/legal-builder-hub:cold-start-interview` | Practice profile + starter pack recommendation |
 | `/legal-builder-hub:registry-browser [query]` | Search watched registries for skills |
 | `/legal-builder-hub:skill-installer [skill]` | Install a community skill |
@@ -52,7 +52,7 @@ If a skill goes wrong after install: `/legal-builder-hub:disable [skill]` quiets
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | Practice profile → starter pack |
 | **registry-browser** | Search across watched registries |
 | **skill-installer** | Allowlist-gate, fetch, show raw SKILL.md, trust-check, QA, install community skills |
@@ -68,7 +68,7 @@ If a skill goes wrong after install: `/legal-builder-hub:disable [skill]` quiets
 The commands above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | What it watches | Default cadence |
-|---|---|---|
+| --- | --- | --- |
 | **registry-sync** | Watched registries for new and updated skills; posts notifications per update preferences | Weekly |
 
 ## Watched registries (default)

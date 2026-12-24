@@ -330,31 +330,37 @@ Not a legal opinion — a structured read:
 Present 4-5 options with tradeoffs:
 
 **A — Comply quickly**
+
 - When: the claim is colorable, compliance is cheap, and the fight isn't worth it
 - Tradeoff: establishes a concession they may point to later; may embolden future assertions
 - Next step: confirm compliance in writing (narrow), do not concede broader theory
 
 **B — Negotiate**
+
 - When: there's a middle-ground business deal (license, coexistence, rebranding timeline) that resolves it
 - Tradeoff: commits time; requires care on settlement-communication posture (FRE 408 or state equivalent; protection attaches from substance and context, not labeling alone)
 - Next step: holding letter + opening negotiation track
 
 **C — Respond firmly (reject)**
+
 - When: their claim is weak, overbroad, or factually wrong; we want to close this down without litigating
 - Tradeoff: locks in a position; if the claim is in fact colorable, our response becomes an exhibit
 - Next step: draft a response letter — consider running it through `/ip-legal:cease-desist --send` reframed as a response
 
 **D — Ignore (and preserve)**
+
 - When: the claim is frivolous, the sender has no apparent capacity to sue, the deadline has no legal consequence
 - Tradeoff: silence can be used as non-denial in some contexts; legal hold required regardless; risk that filing follows
 - Next step: issue legal hold via matter-level process; log the demand; move on
 
 **E — Pre-empt with a DJ action or cancellation**
+
 - When: we face real business uncertainty, the claim is weak, and we benefit from our own forum
 - Tradeoff: we go on offense; budget and leadership sign-off required; now there's a lawsuit
 - Next step: escalate to outside counsel per practice profile, do not draft
 
 **F — File to cancel their mark (TTAB) or invalidate their copyright registration**
+
 - When: their rights themselves are vulnerable and we want to take the instrument off the board
 - Tradeoff: slow, expensive, public; separate from the dispute itself
 - Next step: escalate to outside counsel

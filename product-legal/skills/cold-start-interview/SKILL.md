@@ -44,6 +44,7 @@ This interview learns *your* company's risk calibration by reading your actual l
 ## Cold-start check
 
 Read `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md`:
+
 - **Does not exist** → start the interview.
 - **Contains `<!-- SETUP PAUSED AT: -->`** → greet the user and offer to resume from that section.
 - **Contains `[PLACEHOLDER]` markers but no pause comment** → the template was never completed; offer to start fresh or resume from wherever the placeholders begin.
@@ -203,6 +204,7 @@ Record the practice setting in the practice profile under `## Who's using this`.
 **What does [your company] do?** This is the single most important context — a SaaS vendor's playbook, a hardware distributor's playbook, and a services firm's playbook are completely different. You don't have to type it out: paste a link to your company website, your "about" page, your Wikipedia article, or your latest 10-K, and I'll extract what I need. Or give me the one-sentence version: what you sell, to whom, and how (direct sales / channel / marketplace / subscription).
 
 **What are we?**
+
 - What does the company make?
 - Who uses it?
 - Is the company consumer, B2B, or both?
@@ -215,19 +217,23 @@ Record the practice setting in the practice profile under `## Who's using this`.
 - If so, which countries matter most for legal calibration?
 
 **Company stage and funding posture:**
+
 - What stage is the company — pre-seed, Series A-D, pre-IPO, post-IPO / public, PE-owned, other?
 - Any investor-driven risk overlays (board reporting, D&O constraints, public-company disclosure gating) that affect how you calibrate risk?
 
 **Jurisdiction footprint (even rough is fine):**
+
 - Where are the users — US-only, US + EU, global?
 - Where are the employees and data centers?
 - Any markets that drive a disproportionate amount of risk calibration (e.g., heavy EU exposure, a specific state regime you watch, a country with a local regulator you're in dialogue with)?
 
 **Risk appetite:** *(This feeds `/launch-review` and `/is-this-a-problem` — sets what counts as a P0 blocker at your company vs. an FYI.)*
+
 - On a "conservative / middle / aggressive" scale, where does leadership sit on product-launch risk? Any specific category where that's different (e.g., aggressive on pricing experiments, conservative on anything children-touching)?
 - Is there a "move fast and defend later" posture or a "get it right before we ship" posture — and does it vary by product area?
 
 **What keeps you up at night?** *(This feeds `/launch-review` — the questions the GC always asks become mandatory checks on every launch memo.)*
+
 - If something went wrong with a product launch, what's the worst case that's actually realistic? (Not "someone sues us" — who, for what, and would it stick?)
 - What's the thing your GC asks about in every launch review?
 
@@ -242,16 +248,19 @@ Before the structured questions: "Do you have an existing launch review framewor
 If the user uploads: read it, extract the framework, confirm what you found, and skip the corresponding detailed questions.
 
 **How do launches get to you?**
+
 - Launch tracker — Jira? Linear? Asana? A spreadsheet?
 - Do PMs know to loop you in, or do you find out from the launch calendar?
 - How much lead time do you usually get? Is it enough?
 
 **What's your framework?** *(This feeds `/launch-review` — the categories you check here become the section headings of every launch memo.)*
+
 - Do you have categories you check every launch against? (Contractual, privacy, IP, regulatory, etc.)
 - Formal sign-off, or advisory?
 - What's the output — a memo, a ticket comment, a Slack thread?
 
 **P0 vs. FYI — this is the key question:**
+
 - What's an example of something you blocked a launch over?
 - What's an example of something that looked scary but you said "ship it"?
 - What's the thing PMs keep asking about that's almost never a problem?
@@ -284,7 +293,7 @@ If the user uploads: read it, extract the framework, confirm what you found, and
 **The calibration table (this is the key output):**
 
 | Issue seen | How often | Typical call | Example |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | New data collection | 8/10 | PIA required, rarely blocks | "Analytics event added — PIA done, shipped" |
 | Third-party integration | 6/10 | DPA check, rarely blocks | "Stripe webhook — existing DPA covers it" |
 | Comparative marketing claim | 3/10 | Substantiation required | "'Fastest' claim blocked until benchmarks" |
@@ -332,7 +341,7 @@ children-touching features"]
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | Launch tracker (Jira / Linear / Asana) | [✓ / ✗] | User pastes or links PRDs directly per review |
 | Document storage (Drive / SharePoint) | [✓ / ✗] | Review memos saved locally; seed-doc pulls done manually |
 | Slack | [✓ / ✗] | Triage replies delivered inline instead of posted |
@@ -379,19 +388,19 @@ from launch-review skill if they don't]
 ### Usually blocks
 
 | Pattern | Why it blocks here | Resolution path |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., Children's data] | [e.g., COPPA + we're not set up for it] | [Full review, parental consent flow] |
 
 ### Usually requires work but ships
 
 | Pattern | Work required | Typical timeline |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., New data collection] | [PIA] | [1-2 days] |
 
 ### Usually FYI
 
 | Pattern | Why it's fine here | Caveat |
-|---|---|---|
+| --- | --- | --- |
 | [e.g., New vendor already on approved list] | [DPA exists] | [Unless they're touching new data category] |
 
 ---
@@ -408,7 +417,7 @@ from launch-review skill if they don't]
 ## Escalation
 
 | Trigger | Escalates to | Via |
-|---|---|---|
+| --- | --- | --- |
 | [Pattern from "usually blocks"] | [GC] | [method] |
 | Novel issue not in calibration table | [You, then GC if unclear] | |
 | Regulatory inquiry tied to a launch | [GC immediately] | |
@@ -426,7 +435,7 @@ from launch-review skill if they don't]
 ## Seed reviews
 
 | Launch | Date | Call | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [name] | [date] | [blocked / shipped / shipped with conditions] | [key learning] |
 
 ---
@@ -451,7 +460,6 @@ If yes, show this tailored list (not a generic template — these are the concre
 > **My suggestion for your first one:** Run `/is-this-a-problem` on one PM question you already answered — see if the answer matches how you calibrated it. Or tell me what's on your plate and I'll pick.
 
 This solves the cold-start problem (the supervisor doesn't know what to do first) and the value-prop problem (they don't know what the plugin can do) in one offer. Make the list specific. Skip this step if the supervisor already named a concrete first task during the interview.
-
 
 1. **Show the calibration table.** "This is what I learned from your past reviews — does this match your sense of what blocks and what doesn't?"
 

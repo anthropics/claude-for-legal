@@ -35,7 +35,7 @@ Reviews an inbound agreement against the playbook in `~/.claude/plugins/config/c
    Map each identified document or section to a skill:
 
    | Document / section title contains | Skill |
-   |---|---|
+   | --- | --- |
    | Non-Disclosure, NDA, Confidentiality Agreement (as the *main* agreement) | **nda-review** |
    | Master Services Agreement, Professional Services, Statement of Work, Consulting Agreement | **vendor-agreement-review** |
    | Subscription, SaaS, Cloud Services, Order Form with auto-renewal, Software License with recurring fees | **saas-msa-review** (overlay on vendor-agreement-review) |

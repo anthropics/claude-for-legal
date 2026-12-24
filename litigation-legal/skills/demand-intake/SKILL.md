@@ -34,6 +34,7 @@ The drafting is downstream. The value is in the pre-writing — forcing the ques
 ### Posture for this matter (ask FIRST, before the core)
 
 > **Posture for this matter.** Demand-letter tone and terms are case-by-case, not a practice default. Ask:
+>
 > - **Tone:** measured / assertive / aggressive? (depends on the relationship, the amount, and whether litigation is likely)
 > - **Response window:** what's reasonable given the claim? (14 days is common for payment demands; 30 days for cure; 7 days for cease-and-desist — but the contract or protocol may set it)
 > - **Marking:** does this need a "without prejudice" or "without prejudice save as to costs" marking? (settlement communications do; assertions of claim often don't; jurisdiction matters — ask if unsure)
@@ -48,36 +49,43 @@ Record the answers in the intake under a `## Posture` section before `## Parties
 `payment | breach-cure | cease-desist | employment-separation | preservation | other`
 
 **2. Parties**
+
 - **Sender:** our company (and any specific entity if multi-entity)
 - **Recipient:** counterparty — name, entity, address
 - **Recipient audience:** who actually reads (GC? CEO? individual? in-house legal?)
 - **Relationship:** `customer | vendor | ex-employee | competitor | third-party | other`
 
 **3. Triggering event**
+
 - What happened and when (dates matter — statute-of-limitations, notice periods)
 - Evidence available (contracts, emails, records, witnesses)
 
 *Seed doc opportunity: "If you can share the underlying contract, correspondence, or evidence, the draft will be materially sharper. Paths work."*
 
 **4. Legal / contractual basis**
+
 - Which provisions — specific contract sections if applicable
 - Governing law (jurisdiction, choice-of-law clause)
 - Statutes or rules relied on (placeholders OK — the draft will flag `[CITE:___]` anyway)
 
 **5. Desired outcome**
+
 - Specific asks. Not "resolution" — payment of $X by date Y; cessation of specific activity Z; cure within N days; return of specific property.
 - If multiple asks, order them (primary vs. fallback)
 
 **6. Deadlines**
+
 - External deadline driving this (SoL, ongoing harm window, business event)
 - Demand compliance deadline — how long we give the recipient. Use the response window captured in `## Posture for this matter` above; do not fall back to a practice-level default.
 
 **7. Prior outreach**
+
 - Has this been raised informally? When, by whom, in what form?
 - Any response so far?
 - Why is escalation to a demand letter happening now?
 
 **8. Distribution**
+
 - Delivery method (ask; no practice-level default)
 - Signer — captured in `## Posture for this matter` above
 - Copies — internal stakeholders, insurance carrier (if tendering pre-demand per practice-level tender-timing rule), counsel
@@ -94,6 +102,7 @@ Materiality heuristic: ask the strategic block if any of the following are true.
 **Explicit skip option.** When the strategic block is triggered, the user can decline to answer it. Ask plainly:
 
 > This is a material demand by the heuristic. The strategic block (leverage, BATNA, tone, privilege filters) is where most of the pre-writing value lives. Skipping it produces a thinner draft.
+>
 > - **Answer now** — walk the strategic block (5-7 min)
 > - **Answer partial** — walk the subset you feel prepared for
 > - **Skip** — proceed to draft with only the core block; I'll flag `strategic_block: skipped` in the intake
@@ -108,30 +117,36 @@ skipped_reason: string | null   # captured if user provided one
 The draft skill honors the skip — pre-draft gate runs regardless, but sections that depend on strategic-block answers get `[SME VERIFY: leverage/tone/privilege not captured in intake]` markers. The `/demand-draft` command also prompts a second time, asking whether the user wants to complete the strategic block before drafting.
 
 **9. Leverage and BATNA**
+
 - What gives us negotiating power (contractual rights, factual leverage, reputational, commercial)
 - What if they refuse — are we prepared to litigate? Go public? Accept a smaller outcome?
 - Their likely BATNA — what's their best alternative? (If they don't think we'll sue, the demand is weak.)
 
 **10. Downside tolerance**
+
 - Reputational exposure if this becomes public
 - Precedent risk — does this letter set a pattern that affects other matters?
 - Regulatory / disclosure implications (is this the kind of dispute that becomes a 10-Q item?)
 - Insurance implications — does sending without tendering waive coverage?
 
 **11. Tone posture**
+
 - Already captured in `## Posture for this matter` above. Here, probe the trade-off if the user chose a stronger tone than the facts seem to warrant, or a weaker tone than the facts seem to warrant.
 - Worth naming explicitly: aggressive tone burns the relationship. If you want to keep the business relationship but need to protect the legal position, `measured` is usually the right call.
 
 **12. Settlement-communication posture**
+
 - Research the settlement-communication protections applicable in the forum (FRE 408 in federal, the state equivalent otherwise). Is this letter a settlement communication that should be protected? Or an assertion of rights that shouldn't be?
 - If protected: the draft will include the settlement-communication marker and will be structured so the substance (a discussion of compromise) — not just the label — supports the posture.
 - Protection attaches from conduct and context, not merely from labeling. The marker is a belt-and-suspenders choice.
 
 **13. Privilege filters**
+
 - What's in our internal analysis that must NOT appear in the letter? (Facts we haven't verified, our doubts about our case, strategic reasoning, prior settlement discussions)
 - A single badly-worded sentence can waive privilege on related analysis. Be explicit about what stays out.
 
 **14. Admission and accord-and-satisfaction risk**
+
 - Anything in the letter that the counterparty could later characterize as an admission of fact or liability?
 - Does this demand risk inadvertently satisfying (or purporting to accept) a separate claim? (Accord-and-satisfaction: cashing a check marked "payment in full" can end a disputed debt.)
 
@@ -236,7 +251,7 @@ The draft skill honors the skip — pre-draft gate runs regardless, but sections
 ## Seed documents
 
 | Doc | Path |
-|---|---|
+| --- | --- |
 | [underlying contract] | [path or "not shared"] |
 | [prior correspondence] | [path or "not shared"] |
 | [evidence] | [path or "not shared"] |

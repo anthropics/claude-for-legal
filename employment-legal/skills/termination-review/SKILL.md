@@ -60,7 +60,7 @@ This is the most important step. Check every flag from `~/.claude/plugins/config
 set:
 
 | Flag | Why it's high-risk | Check |
-|---|---|---|
+| --- | --- | --- |
 | **Recent complaint** | Retaliation claim | Has this employee filed any complaint (HR, ethics hotline, regulatory) recently? |
 | **Protected leave** | Leave-law interference/retaliation | Currently on or recently returned from protected leave (FMLA/state equivalents, disability, parental, military)? |
 | **Protected class + timing** | Discrimination claim | Protected class AND recently disclosed/visible (pregnancy announcement, religious accommodation request, disability disclosure)? |
@@ -156,6 +156,7 @@ Per `~/.claude/plugins/config/claude-for-legal/employment-legal/CLAUDE.md` → s
 > release requirements. Verify currency.
 
 Separately, consider whether any of the following apply to the release:
+
 - State-specific waiver restrictions (some states limit what can be released
   or require specific language).
 - Federal or state restrictions on non-disclosure or non-disparagement

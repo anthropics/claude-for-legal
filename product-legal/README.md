@@ -7,7 +7,7 @@ Product legal workflows: launch review, marketing claims review, feature risk as
 ## Who this is for
 
 | Role | Primary workflows |
-|---|---|
+| --- | --- |
 | **Product counsel** | Launch review, feature risk assessment, calibration maintenance |
 | **Product managers** | "Is this a problem?" triage self-serve |
 | **Marketing** | Claims review before ship |
@@ -26,7 +26,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/produ
 ## Commands
 
 | Command | Does |
-|---|---|
+| --- | --- |
 | `/product-legal:cold-start-interview` | Cold-start interview |
 | `/product-legal:launch-review [PRD or ticket]` | Full launch review against your framework |
 | `/product-legal:marketing-claims-review [copy]` | Marketing claims review |
@@ -36,7 +36,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/produ
 ## Skills
 
 | Skill | Purpose |
-|---|---|
+| --- | --- |
 | **cold-start-interview** | Writes ~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md from interview + past launch reviews |
 | **launch-review** | Category-by-category review, calibrated to your company |
 | **marketing-claims-review** | Claims taxonomy: puffery/factual/comparative/implied/absolute |
@@ -49,7 +49,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/produ
 The commands above run when you invoke them — for when you're working a matter. The agents below run on a schedule — for what moves while you're not looking:
 
 | Agent | What it watches | Default cadence |
-|---|---|---|
+| --- | --- | --- |
 | **launch-watcher** | Launch tracker (Jira/Linear) for upcoming launches that likely need legal review; filters tickets with launch dates in the next 30 days per the calibration table | Daily |
 
 ## Integrations

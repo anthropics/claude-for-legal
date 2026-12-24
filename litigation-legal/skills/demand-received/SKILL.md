@@ -82,21 +82,25 @@ Output a triage rating: **substantial merit / debatable / weak / frivolous**. Be
 Present 3-4 options with tradeoffs:
 
 **Option A — substantive response**
+
 - When: their demand has merit or is at least debatable; a reasoned reply protects the record
 - Tradeoff: commits us to a position in writing
 - Next step: `/demand-intake` with pre-populated fields for a counter-response letter
 
 **Option B — holding letter**
+
 - When: need time to investigate; don't want to concede anything or trigger their deadline math
 - Tradeoff: doesn't resolve anything; buys 2-4 weeks
 - Next step: short acknowledgment draft
 
 **Option C — settlement response**
+
 - When: early resolution is cheaper than litigation; willing to discuss without admitting
 - Tradeoff: settlement-communication posture required — research the applicable rule (FRE 408 or state equivalent) and structure the response so the substance, not just the label, qualifies as a compromise discussion. Must be careful not to waive claims.
 - Next step: `/demand-intake` with `type: settlement-response`
 
 **Option D — ignore + preserve**
+
 - When: demand is frivolous or the deadline doesn't create legal prejudice
 - Tradeoff: silence can be used against us in some contexts (e.g., account stated); legal hold still required
 - Next step: issue legal hold via `/legal-hold --issue` if not already; log the demand and move on

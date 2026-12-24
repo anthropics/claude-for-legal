@@ -67,7 +67,7 @@ Read the IP clauses in an agreement and tell the lawyer what each one does, how 
 Read the whole agreement once, fast. Answer:
 
 | Question | Answer |
-|---|---|
+| --- | --- |
 | What kind of agreement is this? | Employment / consulting or SOW / vendor MSA / in-license / out-license / collaboration or JDA / settlement / acquisition or asset purchase / other |
 | Which side are we on for IP? | Granting rights or receiving them / assigning IP or acquiring it / licensor or licensee |
 | Who is the counterparty? | Name, and sophistication — individual, startup, BigCo |
@@ -166,7 +166,7 @@ ways. Do not silently decide a subjective allocation question.]
 **Severity calibration:**
 
 | Level | Means |
-|---|---|
+| --- | --- |
 | 🔴 Critical | Don't sign without fixing. Assignment gap in a document that should have one. Unlimited license where a narrow one was intended. Exclusive grant where non-exclusive was intended. |
 | 🟠 High | Strongly push; escalate if they won't move. Ambiguous scope, missing moral rights waiver in a moral rights jurisdiction, missing further assurances, narrow indemnity. |
 | 🟡 Medium | Push in first round; accept if it's the last open item. Cosmetic but imprecise language, survival periods shorter than standard. |
@@ -198,6 +198,7 @@ State what jurisdiction the agreement is governed by, and whether the practice p
 **Edit at the smallest possible granularity.** A redline is a negotiation artifact, not a rewrite. Wholesale clause replacement signals "we threw out your drafting" — it's aggressive, it forces the counterparty to re-read the whole clause, and it discards the parts of their drafting that were fine. Surgical redlines — strike a word, insert a phrase, restructure a subclause — signal "we have specific asks" and are faster to read, understand, and accept.
 
 Default to the smallest edit that achieves the playbook position:
+
 - Replace a **word** before a phrase. ("twelve (12)" → "twenty-four (24)")
 - Replace a **phrase** before a sentence. ("paid by the Buyer" → "paid and payable by the Buyer")
 - Restructure a **subclause** before replacing the sentence. (Add "(a)" and "(b)" to split a compound condition.)
@@ -283,4 +284,3 @@ When a clause could be read to allocate IP either way, or when it is unclear whe
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

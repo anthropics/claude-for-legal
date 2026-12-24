@@ -35,7 +35,7 @@ Read `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md` → 
 Different audiences need different summaries:
 
 | Audience | Cares about | Doesn't care about |
-|---|---|---|
+| --- | --- | --- |
 | **Procurement** | Price, renewal mechanics, approval routing | Liability cap structure |
 | **Department head (budget owner)** | Can their team use it, what happens if it breaks, cost | Indemnity scope |
 | **Finance** | Total cost of ownership, renewal price risk, off-balance-sheet commitments | Governing law |
@@ -49,6 +49,7 @@ Ask who this is for if it's not obvious from context.
 ### Length cap — enforced
 
 The summary is:
+
 - **One paragraph** for the verdict and what this is (business terms, plain English)
 - **One paragraph** for the catch — the thing the stakeholder would be surprised by later if nobody told them now
 - **A 2-3 item checklist** for what the stakeholder actually needs to do (at most three items; if you want a fourth, the first three aren't tight enough)
@@ -105,7 +106,7 @@ Claiming a tracker entry exists when it does not is worse than omitting the reas
 ### What to translate
 
 | Legal finding | Business translation |
-|---|---|
+| --- | --- |
 | "Liability capped at 12 months fees" | "If they break something, the most we can recover is a year's worth of what we paid them." |
 | "No termination for convenience" | "Once we sign, we're locked in for the full term — we can't just cancel if we stop using it." |
 | "Auto-renewal with 60-day notice" | "This renews automatically every year. To cancel, we have to tell them two months before the renewal date." |
@@ -173,6 +174,7 @@ Include a short reconciliation block in the summary — above the checklist, bel
 ```
 
 If all N have been routed:
+
 ```markdown
 **Escalation status:** [N] of [N] escalation targets routed.
 ```

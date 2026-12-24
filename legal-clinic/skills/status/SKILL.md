@@ -50,12 +50,14 @@ Case notes for facts.
 **Reader:** The client. Probably stressed. Possibly unfamiliar with legal process. Reading level per `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md` plain-language standards (default 6th grade).
 
 **Include:**
+
 - What's happened since they last heard from the clinic
 - What's happening next and when
 - What (if anything) they need to do
 - How to reach the clinic
 
 **Don't include:**
+
 - Legal analysis (they don't need to know the IRAC)
 - Weaknesses in their case (unless it's time to have that conversation — and that's a call for the professor, not a status update)
 - Jargon
@@ -95,6 +97,7 @@ Under the supervision of [Supervising Attorney]
 **Reader:** The supervising professor. Knows the law. Wants to know where the case stands and what the student needs from them.
 
 **Include:**
+
 - Procedural status (where in the life of the case)
 - What's been done since last check-in
 - What's coming up (deadlines, hearings)
@@ -114,7 +117,7 @@ discovery / motion pending / etc.]
 ## Upcoming
 
 | Date | What | Action needed by |
-|---|---|---|
+| --- | --- | --- |
 | [date] | [deadline/hearing] | [date] |
 
 ## Needs professor input
@@ -136,6 +139,7 @@ that's your thinking, not a summary of notes]
 **Reader:** A judge or clerk. Formal. Specific to what the court needs (often a status report ordered by the court, or a statement in advance of a status conference).
 
 **Include:**
+
 - Procedural history (briefly)
 - Current status of discovery/motions/settlement
 - What's outstanding
@@ -178,6 +182,7 @@ requirements — per current [Court] rules]
 ## Supervision routing
 
 Per `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md`:
+
 - Client-facing → usually a flag trigger (client communication)
 - Internal → no flag (it's going to the professor anyway)
 - Court-ready → always flagged if formal queue enabled (court filings)
@@ -191,4 +196,3 @@ Per `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md`:
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

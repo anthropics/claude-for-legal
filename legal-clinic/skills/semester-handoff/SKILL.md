@@ -76,7 +76,7 @@ For each case:
 *Pulled from `~/.claude/plugins/config/claude-for-legal/legal-clinic/deadlines.yaml`. Incoming student's first job is to confirm these are accurate and owned.*
 
 | Due | Type | Description | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [date] | [type] | [one-line] | [if tight: "URGENT — due within [N] days of semester start"] |
 
 ## What's been done
@@ -144,7 +144,7 @@ After all per-case memos, produce `~/.claude/plugins/config/claude-for-legal/leg
 ## Transitions
 
 | Case | Outgoing | Incoming | Practice area | Urgency |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [case_id] | [name] | [name or TBD] | [area] | [standard / deadline within 2 weeks / urgent] |
 
 ## Unassigned

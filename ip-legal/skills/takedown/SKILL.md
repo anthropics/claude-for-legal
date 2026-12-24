@@ -257,21 +257,25 @@ Extract:
 Present 4 options with tradeoffs:
 
 **A — Comply (let the takedown stand)**
+
 - When: they're right, or the fight isn't worth it
 - Tradeoff: content stays down; may affect SEO, accounts with strikes policies, livelihood for creators
 - Next step: log the event, confirm no counter-notice deadline issues, move on
 
 **B — Send a counter-notice** (§512(g)(3))
+
 - When: we have a good-faith belief the material was misidentified or removed by mistake — often applies where the use is licensed, fair use, or the sender doesn't own the work
 - Tradeoff: sworn under penalty of perjury, consents to federal court jurisdiction in the sender's district (or our own if outside the US and we designate), puts the decision in the sender's hands for 10–14 business days — if they sue, content stays down; if they don't, content is restored
 - Next step: `/ip-legal:takedown --counter`
 
 **C — Engage the sender directly**
+
 - When: there's room for a business resolution (license, credit, takedown of a narrower portion)
 - Tradeoff: the content stays down during the conversation; settlement-communication hygiene matters (FRE 408 or equivalent; protection from substance and context, not labeling)
 - Next step: outreach letter to the sender; do not send the counter-notice while discussions are live
 
 **D — Ignore and let it stand; raise it elsewhere**
+
 - When: the harm is small, we don't want the federal-jurisdiction admission, and we'd rather deal with the sender separately
 - Tradeoff: content stays down; if the takedown itself was bad-faith, we may have §512(f) to assert on our own schedule — but that's its own fight
 

@@ -70,19 +70,23 @@ Once the meeting is identified, confirm or fill in:
 Ask for the attendee list, or offer to pull from the calendar invite if the connector is authorized.
 
 **Directors present:**
+
 - Pull from board composition in `~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md` as the starting point
 - Ask who was actually present, who was absent, and whether any absent directors had advance notice
 
 **Management present:**
+
 - Who from management attended? (CFO, CAO, CTO, etc.)
 - Note: management attendees are typically listed separately from directors
 
 **Guests:**
+
 - Outside counsel present? (Name and firm)
 - Investment bankers, auditors, or other advisors?
 - Any guests who attended for specific agenda items only (note their attendance as limited to that item)
 
 **Chair:**
+
 - Who chaired the meeting?
 - Who acted as secretary?
 
@@ -102,6 +106,7 @@ Ask for the meeting materials. These are the source for the agenda items and any
 > If materials weren't distributed in advance, tell me the agenda items and I'll draft placeholders for each.
 
 **From the agenda and slides, extract:**
+
 - Agenda items in order
 - Any resolutions proposed (look for board approval language: "approve," "authorize," "ratify," "adopt," "elect")
 - Any exhibits referenced (management presentations, financial reports, legal memos, valuations)
@@ -118,6 +123,7 @@ Use the house format from `~/.claude/plugins/config/claude-for-legal/corporate-l
 ### Standard structure (adapt to house format)
 
 **Header block:**
+
 ```
 MINUTES OF [MEETING TYPE] OF THE BOARD OF DIRECTORS
 [OR: MINUTES OF THE [COMMITTEE NAME] OF THE BOARD OF DIRECTORS]
@@ -128,12 +134,14 @@ OF [COMPANY NAME]
 ```
 
 **Opening:**
+
 - Meeting called to order by [Chair name] at [time]
 - Notice: [proper notice given / notice waived — attach waiver as exhibit if applicable]
 - Quorum confirmed: [N of M directors present]
 - Secretary: [name]
 
 **Attendees:**
+
 - Directors present: [list]
 - Directors absent: [list, if any]
 - Also present: [management, outside counsel, guests — with roles]

@@ -65,7 +65,7 @@ Rule-status uncertainty travels downstream. When handing off a gap to `gap-surfa
 Read the regulatory change. List each discrete new or changed requirement:
 
 | # | Requirement | Effective | Citation |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [what it requires] | [date] | [section] |
 
 Be specific. "Enhanced disclosure requirements" is not a requirement. "Must disclose X in Y format at Z point in the flow" is.
@@ -162,7 +162,7 @@ Full per-requirement analysis as specified below. The detailed diff format is fo
 ### Summary
 
 | # | Requirement | Policy affected | Gap | Owner |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1 | [short] | [policy name or "none"] | None/Partial/Full | [name] |
 
 ### Detailed diffs

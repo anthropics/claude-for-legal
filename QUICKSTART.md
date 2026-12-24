@@ -3,11 +3,12 @@
 **60 seconds.** This gets you to using your plugins.
 
 ## Install in Claude Cowork
+
 1. [Install Claude Desktop](https://claude.com/download)
 2. Get access to Claude Cowork
 3. Follow the instructions in the video below:
 
-https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
+<https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5>
 
 ## Install in Claude Code
 
@@ -18,6 +19,7 @@ https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
    (Or type the full path: `/plugin marketplace add /Users/you/Desktop/claude-for-legal`)
 
 3. **Install your plugin.** Pick the one that matches your work from the table below, then:
+
    ```
    /plugin install privacy-legal@claude-for-legal
    ```
@@ -25,6 +27,7 @@ https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
 4. **⚠️ Restart Claude Code.** Close and reopen. This step is not optional — the plugin isn't live until you restart.
 
 5. **Run setup.** Takes 2 minutes (quick start) or 10-15 minutes (full).
+
    ```
    /privacy-legal:cold-start-interview
    ```
@@ -42,7 +45,7 @@ If you already installed project-scoped and want to switch: `/plugin uninstall <
 ## Which plugin is for me?
 
 | You are a… | Install… | First command |
-|---|---|---|
+| --- | --- | --- |
 | Privacy lawyer / DPO | `privacy-legal` | `/privacy-legal:use-case-triage` |
 | Commercial / contracts lawyer | `commercial-legal` | `/commercial-legal:review` |
 | Corporate / M&A lawyer | `corporate-legal` | `/corporate-legal:diligence-issue-extraction` |

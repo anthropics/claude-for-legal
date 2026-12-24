@@ -47,6 +47,7 @@ This analysis assumes the jurisdictional scope specified in your configuration. 
 ## Load the process
 
 Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md` → `## DSAR process`. That section has:
+
 - The systems list (every place user data lives)
 - Identity verification method
 - Response SLA
@@ -107,7 +108,7 @@ This pauses the clock (arguably) but don't sit on it — respond to say you need
 Walk the systems list from `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md`. For each system:
 
 | System | Queried? | Data found? | What |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Production database | | | |
 | Analytics (e.g., Mixpanel, Amplitude) | | | |
 | Support tickets (e.g., Zendesk) | | | |
@@ -199,7 +200,7 @@ We received your request on [date] for a copy of the personal data we hold about
 We hold the following categories of personal data associated with [identifier]:
 
 | Category | Source | Purpose | Retained until |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [Account info: name, email] | You, at signup | Account management | Account deletion |
 | [Usage data] | Our service | Analytics, product improvement | [period] |
 | [Support correspondence] | You | Customer support | [period] |
@@ -231,7 +232,7 @@ We received your request on [date] to delete the personal data we hold about you
 **What we deleted:**
 
 | Category | System | Deleted on |
-|---|---|---|
+| --- | --- | --- |
 | [Account and profile] | Production | [date] |
 | [Analytics events] | [Amplitude/etc.] | [date] |
 | [etc.] | | |
@@ -239,7 +240,7 @@ We received your request on [date] to delete the personal data we hold about you
 **What we retained and why:**
 
 | Category | Reason | Retained until |
-|---|---|---|
+| --- | --- | --- |
 | [Transaction records] | Legal obligation (tax record retention, [cite law]) | [date] |
 | [Backup snapshots] | Will be deleted on next rotation | [date] |
 
@@ -252,6 +253,7 @@ Your account is now closed. If you have questions, contact [privacy contact].
 ### Step 6: Log it
 
 DSARs get audited. Record:
+
 - Date received
 - Date identity verified
 - Date responded

@@ -30,7 +30,7 @@ The deal lead doesn't read 200 findings. They read: what's material, what change
 Per `~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md` — what the business reads vs. what's for the file. Default tiers:
 
 | Audience | Gets | Doesn't get |
-|---|---|---|
+| --- | --- | --- |
 | **Board / exec sponsor** | Top 3-5 material issues, price/structure impact, decision items | Category detail, green findings, process |
 | **Deal lead** | All reds, all yellows, progress, decision items, next steps | Green finding detail |
 | **Working team** | Everything — full findings, status by category, gaps | Nothing withheld |
@@ -82,7 +82,7 @@ Same as above plus:
 ## Progress
 
 | Category | Docs reviewed | Coverage | Reds | Yellows | Status |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | [name] | [N/M] | [%] | [N] | [N] | [Complete / In progress / Blocked] |
 
 ## Gaps and follow-ups

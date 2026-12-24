@@ -36,6 +36,7 @@ Marketing wants to say the product is the best. Legal needs it to be true, or at
 ## Load standards
 
 Read `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md` → `## Marketing claims`:
+
 - Comparative claims policy (allowed with substantiation / discouraged / never)
 - Substantiation standard (what's required before a claim ships)
 - Common rejected claims (learn from history)
@@ -65,7 +66,7 @@ The categories below are structural patterns the reviewer should be able to reco
 Subjective assertions with no measurable content. Whether they are actionable depends on jurisdiction, context, and audience — research before concluding.
 
 | Example |
-|---|
+| --- |
 | "The best way to manage your projects" |
 | "You'll love it" |
 | "Revolutionary" |
@@ -75,7 +76,7 @@ Subjective assertions with no measurable content. Whether they are actionable de
 Measurable, specific, a reasonable person might rely on it.
 
 | Example | Substantiation to look for |
-|---|---|
+| --- | --- |
 | "50% faster than [competitor]" | Benchmark data, disclosed methodology, date |
 | "Trusted by 10,000 companies" | Actual count (not cumulative signups — *currently* trusted) |
 | "Saves 5 hours per week" | Study or customer data, disclosed sample |
@@ -87,7 +88,7 @@ Measurable, specific, a reasonable person might rely on it.
 Naming a competitor or implying one. Research the applicable rules for comparative advertising in the relevant jurisdictions and media before clearing.
 
 | Example | Fix pattern |
-|---|---|
+| --- | --- |
 | "Faster than Slack" | Either name Slack with head-to-head data you can defend, or abstract to "faster than legacy chat tools" with substantiation |
 | "The only platform that does X" | False if anyone else does X — "The first platform to..." (if true) or drop "only" |
 | "[Competitor] can't do this" | Show your feature. Let the viewer compare. |
@@ -99,7 +100,7 @@ Per `~/.claude/plugins/config/claude-for-legal/product-legal/CLAUDE.md` — if c
 Not stated outright but a reasonable reader infers it. Research the treatment of implied claims under the applicable advertising regime — implied claims often carry the same substantiation burden as express ones.
 
 | Example | Implication | Fix |
-|---|---|---|
+| --- | --- | --- |
 | "Finally, a secure alternative" | Competitors are insecure | "Finally, security you can verify" |
 | Customer logos without context | These companies endorse us | "Customers include..." is fine; "Trusted by..." implies more |
 | "Built for healthcare" | HIPAA compliant | Clarify or qualify |
@@ -109,7 +110,7 @@ Not stated outright but a reasonable reader infers it. Research the treatment of
 No room for error. One counter-example makes them false. Research whether qualifications cure the issue in the applicable jurisdiction.
 
 | Example | Fix pattern |
-|---|---|
+| --- | --- |
 | "Never goes down" | "99.9% uptime" (with SLA that defines it) |
 | "100% accurate" | A specific, substantiated percentage tied to a benchmark |
 | "Guaranteed" | Only if you actually offer a guarantee with terms — this creates warranty exposure |
@@ -190,7 +191,7 @@ A meta-description of changes is never an acceptable output for a short asset �
 ## Substantiation needed before ship
 
 | Claim | Need | From whom |
-|---|---|---|
+| --- | --- | --- |
 | [claim] | [data type] | [PM / data team / eng] |
 
 ---

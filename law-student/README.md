@@ -21,7 +21,7 @@ This one's about you, not an org. Your classes, your bar jurisdiction, your lear
 Every skill is invoked as `/law-student:<skill-name>`.
 
 | Skill | Does |
-|---|---|
+| --- | --- |
 | `/law-student:cold-start-interview` | About-you interview + materials intake — classes, bar, learning style, materials |
 | `/law-student:socratic-drill [subject]` | Socratic drilling — it asks, you answer, it pushes back. Does not give the answer. |
 | `/law-student:case-brief [case]` | Case brief in your preferred format |
@@ -91,7 +91,6 @@ law-student/
 ```
 
 ## Testing & QA
-
 
 ## How it learns
 

@@ -123,10 +123,10 @@ The `cocounsel-legal` MCP server must be connected. Verify it is available befor
 
 If the system fails or the user has questions about access, share the following:
 
-- Support email: cocounselsupport@tr.com
-- Subscription required: CoCounsel Legal subscription with the MCP connector enabled for the user's account. Direct entitlement or access questions to cocounselsupport@tr.com.
+- Support email: <cocounselsupport@tr.com>
+- Subscription required: CoCounsel Legal subscription with the MCP connector enabled for the user's account. Direct entitlement or access questions to <cocounselsupport@tr.com>.
 - Provider: Thomson Reuters
 - Relevant policies:
-  - Privacy: https://www.thomsonreuters.com/en/privacy-statement.html
-  - Terms: https://www.thomsonreuters.com/en/terms-of-use.html
-  - Accessibility: https://www.thomsonreuters.com/en/policies/accessibility.html
+  - Privacy: <https://www.thomsonreuters.com/en/privacy-statement.html>
+  - Terms: <https://www.thomsonreuters.com/en/terms-of-use.html>
+  - Accessibility: <https://www.thomsonreuters.com/en/policies/accessibility.html>

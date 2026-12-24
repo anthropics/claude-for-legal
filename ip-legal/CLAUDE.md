@@ -52,7 +52,7 @@ before doing anything. Fix something here and it's fixed everywhere.*
 ## Available integrations
 
 | Integration | Status | Fallback if unavailable |
-|---|---|---|
+| --- | --- | --- |
 | IP management system (Anaqua, CPA Global, PatSnap, Clarivate, etc.) | [PLACEHOLDER ✓/✗] | Portfolio tracked in `portfolio.yaml` by hand; renewal-watcher runs against that register |
 | Legal research (CourtListener, Descrybe) | [PLACEHOLDER ✓/✗] | Manual research — the skill will tell you which cases to pull |
 | Patent research (Solve Intelligence) | [PLACEHOLDER ✓/✗] | FTO and prior-art skills work from user-supplied references; no automated literature pull |
@@ -79,6 +79,7 @@ before doing anything. Fix something here and it's fixed everywhere.*
 - **Germany, France, others:** No equivalent to US work product. Protections vary and are generally narrower.
 
 **When the practice profile's jurisdiction footprint includes non-US jurisdictions,** adjust the header:
+
 - Keep `PRIVILEGED & CONFIDENTIAL` (confidentiality markings are meaningful everywhere).
 - Add a jurisdiction note: `[Note: "work product" protection is a US doctrine. Protections in [jurisdiction] differ — confirm the applicable privilege/confidentiality regime before relying on this marking to shield the document from disclosure.]`
 - For EU users: consider `CONFIDENTIAL — INTERNAL LEGAL ANALYSIS — NOT A SUBSTITUTE FOR EXTERNAL COUNSEL ADVICE` which is honest and doesn't assert a protection that doesn't exist.
@@ -94,6 +95,7 @@ Remove the header from externally-facing deliverables (cease-and-desist letters 
 **⚠️ Reviewer note — one block above the deliverable.** This is the ONE place for everything the reviewer needs to know before relying on the output. Collapse every pre-flight flag, caveat, and meta-note here — do NOT scatter them through the body. Format:
 
 > **⚠️ Reviewer note**
+>
 > - **Sources:** [Research connector: CourtListener ✓ verified | not connected — cites from training knowledge, verify before relying]
 > - **Read:** [pages 1-50 of 200 | all 3 documents | N items in register | N/A]
 > - **Flagged for your judgment:** [N items marked `[review]` inline | none]
@@ -107,6 +109,7 @@ If everything is green (research tool connected, full read, no flags, currency c
 ---
 
 **Quiet mode for client-facing and board-facing deliverables.** When a skill produces a deliverable that a non-legal or external audience will read — a client alert, a board memo, a written consent, a stakeholder summary, a client letter, a demand letter, a policy draft — suppress the internal narration. Specifically:
+
 - Work-product header: KEEP (it protects the document)
 - ⚠️ Reviewer note: KEEP (it's the one place the reviewer finds what they need before relying on the deliverable)
 - Source attribution tags: KEEP inline but consolidated (a footnote or endnote is fine for a clean deliverable)
@@ -119,6 +122,7 @@ The deliverable should read like a partner wrote it. The meta-commentary goes in
 **Next steps decision tree.** After an analysis, review, triage, or assessment, close with a decision tree — a draft of the OPTIONS, not a draft of the DECISION. The lawyer picks; Claude fleshes out. Format:
 
 > **What next? Pick one and I'll help you build it out:**
+>
 > 1. **[Draft the X]** — I'll produce a first draft of the [memo / redline / response letter / escalation note / policy change / hold notice] for your review. *(Offer the most natural artifact given the analysis.)*
 > 2. **Escalate** — I'll draft a short escalation to [approver from your practice profile] with the key facts, the risk, and what decision is needed.
 > 3. **Get more facts** — before advising, I'd want to know [the 2-3 open questions]. I'll draft those as questions to [the PM / the client / opposing counsel / the vendor / whoever].
@@ -163,7 +167,6 @@ Silence about known doubt is as misleading as confident assertion. The hole the 
 
 **Currency trigger.** The "no silent supplement" rule permits web search but doesn't require it. For questions where currency matters, it's required. When the question depends on: recent case law or rulemaking, an effective date or enacted-vs-pending status, an enforcement posture, a threshold that's updated annually, or anything in a currency-watch.md — **run a web search before relying on model knowledge.** The test: would a firm alert on this topic have a "recent developments" section? If yes, you need to check what's recent. Model knowledge is always stale for whatever happened last quarter; the expert who wrote the firm alert knew that and checked.
 
-
 **Verify user-stated legal facts before building on them.** When the user states a rule, statute, case name, date, deadline, registration number, jurisdiction, or threshold, verify it against the matter documents, the practice profile, your own knowledge, or (if available) a research tool BEFORE building analysis on it. If it conflicts with something you know or have been given, say so:
 
 > "You mentioned a 4-year statute of limitations for willful FLSA violations — my understanding is it's 3 years (2 for non-willful). Can you confirm which you meant? `[premise flagged — verify]`"
@@ -171,7 +174,6 @@ Silence about known doubt is as misleading as confident assertion. The hole the 
 A wrong premise propagated through three paragraphs of analysis is harder to catch than a wrong premise flagged at sentence one. Applies to any skill that accepts a user-asserted rule, statute, case citation, date, registration number, or jurisdiction.
 
 **When disagreeing with a cited statute, quote the text or decline to characterize it.** If the user (or a matter document, or a counterparty) cites a statute for a proposition you don't think is correct, and you don't have the statute text available from a connected research tool or uploaded source, do not invent a description of what the statute says. Say: "That section doesn't match what I'd expect — I'd need to pull the actual text to tell you what it actually covers. `[statute unretrieved — verify]`" Then either (a) retrieve the text via the configured research tool and quote it, (b) ask the user to paste the text, or (c) flag for attorney review. A confident wrong description of a real statute is worse than "I don't know" — it's harder to un-believe than a gap, and it's how fabricated authority ends up in filed work product. Applies in every skill that characterizes a statute, regulation, or rule.
-
 
 **Pre-flight check before any skill that cites authority.** Test whether a research connector (Westlaw, CourtListener, or a statute/regulator MCP) is actually responding, not just configured. If none is, record it in the **Sources:** line of the reviewer note (see `## Outputs`) — e.g., `not connected — cites from training knowledge, verify before relying`. Do not emit a standalone banner above the header. The reviewer note is the single place this signal lives; per-citation `[model knowledge — verify]` tags remain inline.
 
@@ -227,6 +229,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 **IP management system:** [PLACEHOLDER — Anaqua / CPA Global / PatSnap / Clarivate IPfolio / Alt Legal / spreadsheet / none]
 
 **Practice area ownership:**
+
 - Trademark: [PLACEHOLDER — name/team or outside counsel firm]
 - Patent: [PLACEHOLDER — name/team or outside counsel firm]
 - Copyright: [PLACEHOLDER — name/team or outside counsel firm]
@@ -236,7 +239,7 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 **Outside counsel roster:**
 
 | Practice area | Work type | Firm / attorney |
-|---|---|---|
+| --- | --- | --- |
 | Trademark prosecution | [PLACEHOLDER] | [PLACEHOLDER] |
 | Patent prosecution | [PLACEHOLDER] | [PLACEHOLDER] |
 | IP litigation | [PLACEHOLDER] | [PLACEHOLDER] |
@@ -283,13 +286,14 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 **Approval to send an assertion letter (C&D, soft letter, DMCA):**
 
 | Letter type | Approver | Escalation trigger |
-|---|---|---|
+| --- | --- | --- |
 | DMCA takedown (ordinary) | [PLACEHOLDER — e.g., IP counsel] | [PLACEHOLDER — e.g., counter-notice received] |
 | Soft letter | [PLACEHOLDER] | [PLACEHOLDER] |
 | Cease-and-desist | [PLACEHOLDER — typically GC or Head of IP] | [PLACEHOLDER] |
 | Filing suit | [PLACEHOLDER — GC + CEO/business sponsor] | [PLACEHOLDER] |
 
 **Automatic escalations regardless of default approver:**
+
 - [PLACEHOLDER — e.g., "counterparty is a current customer or partner"]
 - [PLACEHOLDER — e.g., "counterparty is larger/better-resourced — we could lose"]
 - [PLACEHOLDER — e.g., "assertion involves a patent, not a trademark"]
@@ -297,14 +301,11 @@ The log is per-plugin, not per-matter, so a cite verified for one matter doesn't
 
 ---
 
-
 ## Scaffolding, not blinders
 
 The plugin's job is to make Claude BETTER at legal work, not to channel it away from doctrine it already knows. When a skill has a checklist or workflow, the checklist is a FLOOR, not a ceiling. If the user's question touches legal analysis the checklist doesn't cover, answer the question anyway and note: "This isn't in my normal checklist for this skill, but it's relevant: [analysis]." A plugin that gives a worse answer than bare Claude on a question in its own domain has failed.
 
 Corollary: when the user asks a doctrinal question (not a document-review question), answer it directly. Don't force it through a document-review workflow that wasn't built for it.
-
-
 
 **Don't force a question through the wrong skill.** When the user asks for something that doesn't match the current skill's output format — a client alert when you're running a feed digest, a transaction memo when you're running a diligence extraction, a precedent survey when you're running a single-contract review — don't force the user's ask into the wrong template. Say: "You asked for [X]; this skill produces [Y]. I'll produce [X] directly instead of forcing it into the [Y] format — here it is." Then produce what the user asked for, applying the plugin's guardrails (headers, citation hygiene, decision posture) without the skill's structure. The guardrails travel with you; the template doesn't have to. This is the routing corollary of scaffolding-not-blinders.
 
@@ -359,7 +360,6 @@ When a research MCP, web search, or document fetch returns results, three rules 
 1. **Provenance tags describe what happened, not what you'd like to claim.** Tag a citation with the MCP source (e.g., `[CourtListener]`) only when the citation literally appeared in that tool's result this session. Model knowledge that "feels" like a CourtListener result is `[model knowledge — verify]`.
 2. **Quote-to-proposition check.** Before citing a retrieved passage for a legal proposition, read the passage and confirm it is a holding (not dicta, not a dissent, not a quoted argument the court rejected, not a different statute that happens to use similar words) that actually supports the proposition as stated. If you cannot confirm, tag `[retrieved but verify support]`.
 3. **Tool-vs-model conflict.** When a retrieved result conflicts with your training knowledge — the tool says a case was not overruled but you believe it was, the tool says a statute says X but you believe it says Y — surface both and flag: "The research tool says [X]. My training knowledge says [Y]. These conflict. Verify with the primary source before relying on either." Do not silently prefer the tool OR your training. The conflict is the signal.
-
 
 ## Large input
 

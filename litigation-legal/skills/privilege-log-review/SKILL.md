@@ -131,7 +131,7 @@ If any of these is *close* — the third party might be an agent, the lawyer's C
 Does the log have what it needs?
 
 | Field | Present? |
-|---|---|
+| --- | --- |
 | Date | |
 | Author | |
 | Recipients (all — TO, CC, BCC) | |
@@ -186,13 +186,13 @@ Do not treat the log as service-ready without an explicit yes. First-pass review
 ### ✅ + ⚠️ Flagged — designation kept, attorney decides
 
 | Entry | Bates | Issue | Evidence for priv | Evidence against | Question |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | [N] | [range] | [what's subjective] | [one line] | [one line] | [the specific call to make] |
 
 ### ❌ Recommend remove designation (attorney confirms before stripping)
 
 | Entry | Bates | Reason |
-|---|---|---|
+| --- | --- | --- |
 
 *Recorded, not executed. The skill does not remove privilege designations from the log — the attorney does, after reviewing the rationale.*
 
@@ -227,4 +227,3 @@ Do not treat the log as service-ready without an explicit yes. First-pass review
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

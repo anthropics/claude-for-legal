@@ -67,7 +67,7 @@ Don't lecture — check understanding. "So if a client comes in with an eviction
 Walk through each command the student will actually use:
 
 | Command | When you use it | What you get |
-|---|---|---|
+| --- | --- | --- |
 | `/client-intake` | Client interview | Formatted case summary with issues spotted, conflict flags, triage |
 | `/draft [doc type]` | Need a first draft of a common document | Practice-area template filled from case notes — *starting point, not final* |
 | `/memo` | Need to analyze a case internally | IRAC-format memo with research gaps flagged |

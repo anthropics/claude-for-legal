@@ -78,21 +78,25 @@ Subpoenas come in flavors with different rules; confirm the specifics against th
 ### Step 4: Analyze scope, burden, privilege
 
 **Scope / relevance**
+
 - Do the categories map to actual documents we plausibly have?
 - Is any category a fishing expedition (overbroad, untethered to claims/defenses of the underlying case)?
 - Place of compliance / geographic reach — apply the researched rule; limits differ by subpoena type (trial vs. document vs. deposition).
 
 **Burden**
+
 - Custodians implicated, systems searched, time period
 - Estimated volume (rough: small / medium / large / extreme)
 - Cost — third-party responders may have cost-shifting available; check the researched rule.
 
 **Privilege**
+
 - Attorney-client or work product likely implicated? (Almost always yes for anything legal-related; often yes for communications involving in-house or outside counsel.)
 - Other privileges — trade secret, HIPAA (if applicable), state privilege, common interest
 - Privilege log will be required — flag the format per `~/.claude/plugins/config/claude-for-legal/litigation-legal/CLAUDE.md`
 
 **Other objection grounds**
+
 - Confidentiality — protective order needed?
 - Duplicative — do they already have this from another party?
 - Not possessed — we don't have what they're asking for (document with specificity)
@@ -103,6 +107,7 @@ Subpoenas come in flavors with different rules; confirm the specifics against th
 Draft a structured objections outline — not the final objections letter, but the outline of what objections apply and why. The user (often with outside counsel) finalizes.
 
 Each objection:
+
 - Legal basis — cite the pinpoint from the rule researched in Step 0
 - Specific application to this subpoena (which categories, which custodians)
 - Strength (strong / reasonable / weak)
@@ -196,7 +201,7 @@ Output: `~/.claude/plugins/config/claude-for-legal/litigation-legal/inbound/[slu
 *Every row below requires `[SME VERIFY]` before asserting in writing — jurisdiction, rule currency, waiver risk.*
 
 | Objection | Legal basis | Applies to | Strength | SME verified? |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Relevance | [rule] | [categories] | [strong/reasonable/weak] | [ ] |
 | Burden | [rule] | [categories] | | [ ] |
 | Privilege | A/C, WP | [all producing docs] | strong (always) | [ ] |

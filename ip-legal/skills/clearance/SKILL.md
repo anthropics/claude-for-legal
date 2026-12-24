@@ -92,6 +92,7 @@ If `~/.claude/plugins/config/claude-for-legal/ip-legal/CLAUDE.md` contains `[PLA
 > I notice you haven't configured your practice profile yet — that's how I tailor posture, jurisdictions, and approval chain to your practice.
 >
 > **Two choices:**
+>
 > - Run `/ip-legal:cold-start-interview` (2 minutes) to configure your profile, then I'll run this tailored to YOUR practice.
 > - Say **"provisional"** and I'll run this against generic defaults — US jurisdiction, middle risk appetite, lawyer role, no playbook — and tag every output `[PROVISIONAL — configure your profile for tailored output]` so you can see what I do before committing.
 
@@ -128,7 +129,7 @@ of prior registrations. For each, assess plainly and flag. Do not rationalize aw
 a clear issue.
 
 | Bar | What it means | Flag when |
-|---|---|---|
+| --- | --- | --- |
 | **Generic** | The term IS the category (e.g., "Soap" for soap) | The mark names what the thing is |
 | **Descriptive** | Directly describes a feature, function, quality, or ingredient | A consumer reads the mark and knows what the product does without imagination |
 | **Deceptive / deceptively misdescriptive** | Misrepresents a material feature | The mark suggests a quality the goods don't have and that quality would matter |
@@ -236,6 +237,7 @@ with a confirmation prompt:
 > the category before I continue.
 
 > **When non-English-speaking jurisdictions are in scope,** the English-only phonetic sweep misses the most common source of cross-border conflicts. Add:
+>
 > - **Translation equivalents.** The mark translated into the relevant languages. The EU's foreign-equivalents doctrine treats a translation as the same mark for confusion purposes.
 > - **Transliteration.** The mark written in the relevant script (Cyrillic, Chinese/Japanese/Korean, Arabic, Hangul, Thai). Phonetic equivalence across scripts is a recognized conflict basis.
 > - **Script variations.** Marks registered in a non-Latin script that sound like your mark when romanized.
@@ -360,7 +362,7 @@ or invests in this mark.
 ## Knockout issues
 
 | Bar | Flag | Note |
-|---|---|---|
+| --- | --- | --- |
 | Generic / descriptive / deceptive / geographic / surname / false connection / prohibited / functional | [none / flagged] | [one line if flagged] |
 
 ## Similar marks check
@@ -381,7 +383,7 @@ connector, time not available), it is listed explicitly as a next-step input
 to the full professional search — not silently skipped.*
 
 | Mark | Source | Classes / G&S | Owner | Status | First use | Note |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | [exact] | [registration no. / citation / URL] | [class list] | [owner from record] | [reg/pending/abandoned/cancelled] | [date or "not available"] | [why it matters — exact match / adjacent family] |
 
 *If no search was run:* **No database search was run.** This triage did not hit
@@ -395,7 +397,7 @@ For each of the factors under the test applied, a one-line flag noting what cuts
 each way.
 
 | Factor | Flag | Direction |
-|---|---|---|
+| --- | --- | --- |
 | Similarity of marks (sight / sound / meaning / commercial impression) | [note] | [weighs toward / against conflict / mixed] |
 | Similarity of goods or services | [note] | [direction] |
 | Channels of trade | [note] | [direction] |

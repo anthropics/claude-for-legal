@@ -80,6 +80,7 @@ Trigger phrases: "where's the [clause]", "latest [provision]", "how did
 [term] change", "find the indemnity", "what does it say now about [topic]"
 
 Common provision mappings:
+
 - "indemnity" / "indemnification" → indemnification section
 - "liability" / "liability cap" → limitation of liability
 - "termination" → term and termination
@@ -120,6 +121,7 @@ self-explanatory from document titles (e.g., "Amendment No. 1",
 or document header — proceed without asking.
 
 Only ask the user to confirm ordering if:
+
 - Filenames give no indication of sequence (e.g., "agreement-final.pdf",
   "agreement-v2.pdf", "agreement-markup.pdf")
 - Dates are absent from both filenames and document headers
@@ -131,6 +133,7 @@ top of the output only where uncertain:
 > about: [specific document]. Confirm if this affects your review."
 
 **Ordering rules:**
+
 - Always establish chronological order before reading content.
 - If execution dates are available in metadata, use them.
 - If not, look for dates in the document header or recitals
@@ -148,6 +151,7 @@ This skill reads the base agreement and amendments — often privileged or confi
 ## Step 2: Read and index
 
 Read each document in chronological order. For each, extract:
+
 - Document type (base agreement, amendment number, addendum, etc.)
 - Execution date
 - Parties (confirm they match across documents — flag if a new party
@@ -206,7 +210,7 @@ or clear from context. If not stated, omit rather than guess.]
 ## Net current state
 
 | Provision | Current position | §Ref | Last changed |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [clause] | [plain English summary] | §[X.X] | Amendment N, [date] |
 | [clause] | [unchanged from base] | §[X.X] | Base agreement |
 

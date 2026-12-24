@@ -43,6 +43,7 @@ judgment call.
 ## Load current state
 
 Read `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`:
+
 - `## Regulatory footprint` — what already applies
 - `## Use case registry` — what AI you're actually running, and under what conditions
 - `## AI policy commitments` — what you've publicly or contractually committed to
@@ -89,10 +90,11 @@ Before diffing, answer:
 Read the regulation, guidance, or summary. List every substantive requirement:
 
 | # | Requirement | Citation | Category |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | [requirement] | [section] | [see categories below] |
 
 **Categories:**
+
 - **Transparency** — disclosures to users, employees, or affected parties about AI use
 - **Impact assessment** — required documentation before deployment
 - **Human oversight** — mandatory human review, override, or appeals mechanisms
@@ -151,7 +153,7 @@ Not every gap is equal. Sort by:
 ### Must-do before enforcement
 
 | Gap | Fix | Owner | Due | Status |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [gap] | [specific fix] | [name] | [date] | [ ] |
 
 ### Should-do (important but not blocking enforcement)

@@ -62,7 +62,7 @@ Whatever the posture, the output always includes: "**Pedagogy mode: [assist/guid
 Match the request to the clinic's template set (from `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md`). Common set by practice area:
 
 | Practice area | Documents |
-|---|---|
+| --- | --- |
 | **Immigration** | I-589 asylum application narrative, client declaration, motion to change venue, motion to continue, FOIA request, country conditions summary |
 | **Housing** | Eviction answer, demand letter (repairs/deposit), motion to stay execution, discovery requests |
 | **Family** | Protective order petition, custody declaration, motion to modify, financial affidavit |
@@ -76,7 +76,7 @@ If the requested document isn't in the template set: "The clinic's templates don
 Read the intake summary or case notes. For each fact the document needs: do we have it?
 
 | Document needs | Have? | Source |
-|---|---|---|
+| --- | --- | --- |
 | [fact] | ✓ / ✗ | [intake / client doc / need to get] |
 
 Missing required facts → don't guess. Mark them: `[FACT NEEDED: client's entry date — get from I-94 or ask client]`.
@@ -108,6 +108,7 @@ Three kinds of flags, in-line:
 Filing a document with a court or agency is a consequential action. The gate is the supervision workflow in `## Supervision style` in `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md`, reinforced by the Part 0 role check that confirms a licensed supervising attorney owns the clinic setup. Court filings always route through supervision before filing, regardless of the supervision-style choice.
 
 Per `~/.claude/plugins/config/claude-for-legal/legal-clinic/CLAUDE.md` supervision style:
+
 - **Formal queue:** draft goes to queue, student sees "queued for [Professor]"
 - **Configurable flags:** if this document type is a flag trigger (court filings usually are), output includes "CHECK WITH [PROFESSOR] BEFORE FILING"
 - **Lighter-touch:** standard safeguard label, no additional gate — but court filings still go to the professor before filing per the clinic's existing supervision structure

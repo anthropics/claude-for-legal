@@ -92,7 +92,7 @@ Do not proceed on an unintaken matter. Intake is what runs conflicts, sets up `m
 ### Step 1: Which section?
 
 | Section | What it does | Inputs needed |
-|---|---|---|
+| --- | --- | --- |
 | Statement of facts | Tells the story, in our frame, cited to record | Chronology, key docs, depo cites |
 | Standard of review | Sets the bar the court applies | Procedural posture |
 | Argument | Makes the legal case | Issue, authorities, facts |
@@ -124,6 +124,7 @@ Every fact → record cite (Bates, depo page:line, exhibit).
 Every legal proposition → case cite with pincite.
 
 **Marker discipline — use liberally:**
+
 - `[VERIFY: specific factual assertion]` — anything not confirmed against the record
 - `[UNCERTAIN: specific legal proposition]` — anything not confirmed against current authority
 - `[CITE NEEDED: specific cite — fact/rule believed but cite not yet pinned]`

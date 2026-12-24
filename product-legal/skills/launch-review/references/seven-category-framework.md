@@ -23,6 +23,7 @@ documentation.
 invisible to users.
 
 **Common findings:**
+
 - New feature contradicts a ToS restriction
 - SLA implications of a new dependency
 - Feature marketed as "included" moving to a paid tier
@@ -65,6 +66,7 @@ uploads displayed publicly).
 **Auto-skip if:** No new dependencies, no content generation, no user uploads.
 
 **Common findings:**
+
 - Copyleft license in a new dependency
 - Training data provenance unclear
 - User-generated content without a notice-and-takedown process — research the
@@ -80,6 +82,7 @@ flows, is the third party's failure our problem (uptime, security).
 **Auto-skip if:** No new external parties.
 
 **Common findings:**
+
 - New vendor without a DPA
 - Integration partner with different data practices
 - API dependency without SLA
@@ -100,6 +103,7 @@ jurisdictions change frequently.
 product — nothing new in regulatory scope.
 
 **Common findings:**
+
 - Expansion into a regulated sector without the supporting infrastructure
   (contracts, controls, disclosures) the regime requires
 - Feature that could be used by a regulated audience (e.g., children) without
@@ -129,6 +133,7 @@ rules are evolving and vary substantially by region and sector.
 **Auto-skip if:** No AI component detected.
 
 **Common findings:**
+
 - Use case not in the AI registry
 - Vendor AI terms permit training on inputs
 - Automated decision-making without a human-in-the-loop design where one may

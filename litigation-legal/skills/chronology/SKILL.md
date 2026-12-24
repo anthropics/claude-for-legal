@@ -59,15 +59,18 @@ Note the applied framing at the top of the output: `Significance tags applied fr
 ## Load context
 
 Common:
+
 - Plugin configuration CLAUDE.md → case theory context (in-house: `## Landscape` for document sources; firm associate: `## Case theory` and `## Document review` for platform + custodians), `## Outputs` for the work-product header, `## Decision posture` for the privilege-flagging rule.
 - Prior `chronology.md` for this matter, if it exists.
 - Any files the user uploads or paths they provide in-session.
 
 `--matter` mode also reads:
+
 - `~/.claude/plugins/config/claude-for-legal/litigation-legal/matters/[slug]/matter.md` → case theory, key facts, pivot fact (for significance tagging), key dates.
 - Default matter folder pattern from CLAUDE.md → where docs for this slug live.
 
 `--documents` mode also reads:
+
 - eDiscovery platform metadata if a connector is available (Everlaw, Relativity, DISCO, Aurora) — by custodian + date range.
 - Bates-range manifest or production index if the user points at one.
 
@@ -198,7 +201,7 @@ Location: `~/.claude/plugins/config/claude-for-legal/litigation-legal/matters/[s
 ## Timeline
 
 | Date | Event | Tag | 🔒 | Sources |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | [YYYY-MM-DD] | [what happened, one sentence] | 🔴/🟡/⚪ | [blank / 🔒-flag / 🔒-review] | [file paths or Bates] |
 
 ---

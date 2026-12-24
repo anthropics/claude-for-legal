@@ -226,6 +226,7 @@ Keep a running tally: which subjects, which sub-topics, which wrong-answer traps
 ### Generate a prompt
 
 Bar essay format for the student's exam and jurisdiction.
+
 - **Traditional UBE states:** MEE format.
 - **NextGen jurisdictions:** NextGen integrated performance task / short-answer format (per current NCBE released samples).
 - **State-specific exams:** that state's essay format (California, Louisiana, etc.).

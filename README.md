@@ -7,11 +7,12 @@ Reference agents, skills, and data connectors for the legal workflows we see mos
 Everything here is available **two ways from one source**: install it as a [Claude Cowork](https://claude.com/product/cowork) or [Claude Code](https://claude.com/product/claude-code) plugin, or deploy it through the [Claude Managed Agents API](https://docs.claude.com/en/api/managed-agents) behind your own workflow engine. Same system prompt, same skills — you choose where it runs.
 
 ## Getting started in Cowork
+
 - [Install Claude Desktop](https://claude.com/download)
 - Get access to Claude Cowork
 - Follow the instructions in the video below:
 
-https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5
+<https://github.com/user-attachments/assets/51394f0a-5277-4fe2-b81c-5c5e9ac876b5>
 
 > [!IMPORTANT]
 > **Every output from these plugins is a draft for attorney review — not legal advice, not a legal conclusion, not a substitute for a lawyer.** They are built with guardrails that reflect that: source attribution on every citation, conservative defaults on privilege and subjective legal calls, jurisdiction assumptions surfaced, and explicit gates before anything is filed, sent, or relied on. A lawyer reviews, verifies, and takes professional responsibility for anything that leaves the building. These plugins make that review faster; they do not replace it.
@@ -30,7 +31,7 @@ What's in the repo:
 Each agent is named for the workflow it runs. They're the most common surface — start with the ones that match your work, then tune the underlying skill, the practice profile, and the connectors to how your team does it.
 
 | Agent | What it does | Plugin | Command |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Vendor Agreement Reviewer** | Reviews a vendor MSA against your playbook and produces a redline memo | `commercial-legal` | `/commercial-legal:review` |
 | **NDA Triager** | GREEN/YELLOW/RED triage of inbound NDAs so only the hard ones hit a lawyer's desk | `commercial-legal` | `/commercial-legal:review` |
 | **Amendment Tracer** | Traces how a contract has changed across its base agreement and every amendment | `commercial-legal` | `/commercial-legal:amendment-history` |
@@ -223,7 +224,7 @@ Each template under [`managed-agent-cookbooks/`](./managed-agent-cookbooks) refe
 ## How It Fits Together
 
 | | What it is | Where it lives |
-|---|---|---|
+| --- | --- | --- |
 | **Plugins** | Self-contained practice-area bundles — skills, agents, hooks, and a template practice profile. Install the ones you need. | `<plugin>/` |
 | **Skills** | Domain expertise, conventions, and step-by-step methods Claude draws on automatically when relevant — and slash actions you trigger explicitly: `/commercial-legal:review`, `/privacy-legal:dsar-response`, `/litigation-legal:claim-chart`. | `<plugin>/skills/<skill>/SKILL.md` |
 | **Agents** | Scheduled or event-driven workflows (renewal watcher, docket watcher, reg-change monitor). Runs in the background, posts to a channel or writes a file. | `<plugin>/agents/` |
@@ -240,7 +241,7 @@ Grouped by where the work sits. Each plugin's cold-start interview is what tailo
 ### Transactional & advisory
 
 | Plugin | What it adds |
-|---|---|
+| --- | --- |
 | **[commercial-legal](./commercial-legal)** | Playbook-aware review of vendor agreements, NDAs, and SaaS subscriptions. Amendment tracing. Renewal register with cancel-by alerts. Escalation routing. Stakeholder summaries. |
 | **[corporate-legal](./corporate-legal)** | M&A diligence with tabular review and citation-per-cell. Disclosure schedules, closing checklists, written consents, board minutes. Entity compliance tracker. Post-close integration. |
 | **[privacy-legal](./privacy-legal)** | Privacy triage (PIA vs DPIA vs proceed), PIA generation, DPA review as controller or processor, DSAR response. Policy monitor watches drift between policy and practice. |
@@ -253,20 +254,20 @@ Grouped by where the work sits. Each plugin's cold-start interview is what tailo
 ### Litigation
 
 | Plugin | What it adds |
-|---|---|
+| --- | --- |
 | **[litigation-legal](./litigation-legal)** | Works two surfaces. **In-house/portfolio:** matter intake, portfolio status, legal holds, outside counsel status, demands. **Firm/solo:** chronology building, claim charts (patent and civil), deposition prep, privilege log review, brief drafting. |
 
 ### Learning & practice
 
 | Plugin | What it adds |
-|---|---|
+| --- | --- |
 | **[law-student](./law-student)** | Socratic drilling, case briefing, outline building, IRAC grading, cold-call prep, flashcards, bar prep, exam forecasting, study planning. **Learning mode, not answer mode** — it never writes the answer for you. |
 | **[legal-clinic](./legal-clinic)** | Professor setup and student semester ramp. Per-practice-area supervisor guide with pedagogy posture (assist / guide / teach). Structured intake with cross-area issue spotting. Deadline tracking with malpractice-aware caution. Memo scaffolds, client letters (routine + plain-language), semester handoffs. Built within ABA Formal Op. 512. |
 
 ### Ecosystem
 
 | Plugin | What it adds |
-|---|---|
+| --- | --- |
 | **[legal-builder-hub](./legal-builder-hub)** | Community skill discovery and install with a real trust layer — watched registries, a QA framework (`/legal-builder-hub:skills-qa`), SHA-pinned updates, and a mandatory trust check before anything lands in your environment. |
 
 ### External / partner-built
@@ -274,8 +275,8 @@ Grouped by where the work sits. Each plugin's cold-start interview is what tailo
 Plugins under [`external_plugins/`](./external_plugins) are built and maintained by their vendors. They install from this marketplace like any other plugin, but the vendor owns the code, the connector, and the support channel.
 
 | Plugin | Built by | What it adds |
-|---|---|---|
-| **[cocounsel-legal](./external_plugins/cocounsel-legal)** | Thomson Reuters | Westlaw Deep Research with fully cited reports — caselaw, statutes, regulations, Practical Law, and secondary sources across up to three U.S. jurisdictions per run. Requires a CoCounsel Legal subscription with the MCP connector enabled. Support: cocounselsupport@tr.com. |
+| --- | --- | --- |
+| **[cocounsel-legal](./external_plugins/cocounsel-legal)** | Thomson Reuters | Westlaw Deep Research with fully cited reports — caselaw, statutes, regulations, Practical Law, and secondary sources across up to three U.S. jurisdictions per run. Requires a CoCounsel Legal subscription with the MCP connector enabled. Support: <cocounselsupport@tr.com>. |
 
 ## The trust layer for community legal skills
 
@@ -302,7 +303,7 @@ Community skills go through the same design review (`/legal-builder-hub:skills-q
 These plugins ship connectors for the systems legal teams live in. A connector gives Claude the ability to read from and (where scoped) write to your data; the skills and commands use them.
 
 | Connector | What it gives Claude | Plugins | Notes |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **Slack** | Read channels, search, send messages and canvases | all plugins | Your workspace |
 | **Google Drive** | Read docs, sheets, slides; fetch by link | all plugins | Your account |
 | **CoCounsel Legal (Thomson Reuters)** | Westlaw Deep Research — cited reports across caselaw, statutes, regulations, Practical Law | `cocounsel-legal` | Customer subscription; OAuth |
@@ -325,7 +326,7 @@ These plugins ship connectors for the systems legal teams live in. A connector g
 | **Asana** | Launch tracker, project tracking | `product-legal` | Customer workspace |
 
 > Connectors marked "customer subscription" need the customer's own account and API key. Configure them in each plugin's `.mcp.json` or via `claude mcp` in your Claude Code setup.
-
+>
 > **Building a connector?** See [CONNECTORS.md](./CONNECTORS.md) for what a good legal MCP server looks like and how to submit yours for inclusion.
 
 ## Claude for Microsoft 365
@@ -359,7 +360,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### ai-governance-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/ai-governance-legal:cold-start-interview` | cold-start-interview | Cold-start — learns your AI governance practice |
 | `/ai-governance-legal:ai-inventory` | ai-inventory | EU AI Act per-system inventory — track each system's role and risk tier |
 | `/ai-governance-legal:use-case-triage` | use-case-triage | Classify AI use case — approved, conditional, or no |
@@ -373,7 +374,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### legal-builder-hub
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/legal-builder-hub:cold-start-interview` | cold-start-interview | Practice profile interview and starter-pack recommendation |
 | `/legal-builder-hub:registry-browser` | registry-browser | Search watched registries for community legal skills |
 | `/legal-builder-hub:skill-installer` | skill-installer | Install a community skill with trust checks |
@@ -387,7 +388,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### legal-clinic
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/legal-clinic:cold-start-interview` | cold-start-interview | Professor setup — areas, jurisdiction, supervision style |
 | `/legal-clinic:build-guide` | build-guide | Professor practice-area guide — intake, pedagogy posture, review gates |
 | `/legal-clinic:ramp` | ramp | Student semester onboarding with practice exercises |
@@ -405,7 +406,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### commercial-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/commercial-legal:cold-start-interview` | cold-start-interview | Cold-start — learn your commercial contracts practice |
 | `/commercial-legal:review` | vendor-agreement-review · nda-review · saas-msa-review | Review vendor agreement, NDA, or SaaS subscription |
 | `/commercial-legal:amendment-history` | amendment-history | Trace contract changes across base and amendments |
@@ -421,7 +422,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### corporate-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/corporate-legal:cold-start-interview` | cold-start-interview | House cold-start, with optional `--new-deal` kickoff |
 | `/corporate-legal:tabular-review` | tabular-review | Tabular review — one row per document, every cell cited |
 | `/corporate-legal:diligence-issue-extraction` | diligence-issue-extraction | Extract issues from VDR documents per house thresholds |
@@ -439,7 +440,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### employment-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/employment-legal:cold-start-interview` | cold-start-interview | Cold-start — learns jurisdictions and escalation rules |
 | `/employment-legal:wage-hour-qa` | wage-hour-qa | Jurisdiction-aware wage/hour and employment Q&A |
 | `/employment-legal:hiring-review` | hiring-review | Review offer letter and restrictive covenants |
@@ -462,7 +463,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### ip-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/ip-legal:cold-start-interview` | cold-start-interview | Cold-start — learn your IP practice and posture |
 | `/ip-legal:clearance` | clearance | Trademark clearance first pass — knockout + similar marks |
 | `/ip-legal:fto-triage` | fto-triage | Freedom-to-operate triage, not an FTO opinion |
@@ -479,7 +480,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### litigation-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/litigation-legal:cold-start-interview` | cold-start-interview | Cold-start — risk, landscape, house brief style |
 | `/litigation-legal:matter-intake` | matter-intake | Intake a new matter — writes matter.md and history |
 | `/litigation-legal:matter-briefing` | matter-briefing | Deep briefing on one matter for a call |
@@ -503,7 +504,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### privacy-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/privacy-legal:cold-start-interview` | cold-start-interview | Cold-start — learns your privacy practice |
 | `/privacy-legal:use-case-triage` | use-case-triage | Determine PIA vs GDPR DPIA vs proceed |
 | `/privacy-legal:pia-generation` | pia-generation | Generate a Privacy Impact Assessment in house format |
@@ -516,7 +517,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### product-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/product-legal:cold-start-interview` | cold-start-interview | Cold-start — connects launch tracker, learns calibration |
 | `/product-legal:is-this-a-problem` | is-this-a-problem | Fast "is this a problem?" answer for quick questions |
 | `/product-legal:launch-review` | launch-review | Full launch review against framework and calibration |
@@ -528,7 +529,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### regulatory-legal
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/regulatory-legal:cold-start-interview` | cold-start-interview | Cold-start — watchlist, policy index, materiality |
 | `/regulatory-legal:reg-feed-watcher` | reg-feed-watcher | Check regulatory feeds now and report what's new |
 | `/regulatory-legal:policy-diff` | policy-diff | Diff a regulatory change against the policy library |
@@ -541,7 +542,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### law-student
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/law-student:cold-start-interview` | cold-start-interview | About-you interview — classes, bar, learning style |
 | `/law-student:socratic-drill` | socratic-drill | Socratic drill — it asks, you answer, it pushes back |
 | `/law-student:case-brief` | case-brief | Brief a case in your preferred format |
@@ -558,7 +559,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 ### cocounsel-legal (Thomson Reuters)
 
 | Command | Skill | What it does |
-|---|---|---|
+| --- | --- | --- |
 | `/cocounsel-legal:deep-research` | deep-research | Run Westlaw Deep Research — start, poll, and present a fully cited report |
 
 ## Contributing

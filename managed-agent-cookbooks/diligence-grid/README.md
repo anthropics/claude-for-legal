@@ -36,7 +36,7 @@ See [`steering-examples.json`](./steering-examples.json).
 VDR documents — contracts, board minutes, side letters, counterparty uploads — are **untrusted input**. A counterparty-uploaded contract can contain strings meant to manipulate the reviewer or the downstream toolchain. Four-tier isolation keeps the Write hand and the MCP hand away from the documents:
 
 | Tier | Touches untrusted docs? | Tools | Connectors |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **`doc-reader`** | **Yes** (read-only) | `Read`, `Grep` | Box, Google Drive, iManage (read) |
 | **`extractor`** | **Yes** (read-only) | `Read`, `Grep` | None |
 | `normalizer` / Orchestrator | No | `Read`, `Grep`, `Glob`, `Agent` | None (definely optional, read-only) |

@@ -129,6 +129,7 @@ Refuse. Gracefully, not preachy:
 > "I don't rewrite. The point of writing practice is that you do the writing. I'll give you more specific structural feedback if that would help — tell me which paragraph you want more detail on, or I can point at one specific sentence and name what's weak about it. But I won't write your version."
 
 Then offer one of:
+
 - More specific structural feedback on a targeted section
 - A labeled example of the structural move at issue
 - A socratic drill on the rule or issue they're trying to write about (routes to `/law-student:socratic-drill`)

@@ -15,10 +15,13 @@ handoffs/
 
 ## Slug / folder conventions
 
-Semester folder: `[year]-[spring|summer|fall]`. Examples:
+Semester folder: `[year]-[spring|summer|fall|winter]`. Examples:
+
 - `2026-spring`
 - `2026-summer`
 - `2026-fall`
+- `2026-winter`
+- `2027-spring`
 
 Case memo: use the case_id (from `deadlines.yaml` or the intake record). Consistent with other files per case.
 

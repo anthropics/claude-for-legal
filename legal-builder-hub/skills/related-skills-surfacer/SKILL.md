@@ -57,6 +57,7 @@ Don't surface the same skill twice. If the user didn't install it the first time
 ## User control
 
 Per `~/.claude/plugins/config/claude-for-legal/legal-builder-hub/CLAUDE.md` → new skill notifications:
+
 - **All:** Surface any match
 - **Matching practice profile:** Filter by profile (default)
 - **None:** This skill is off

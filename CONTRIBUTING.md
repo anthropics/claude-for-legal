@@ -11,8 +11,7 @@ comment with a link to the [CLA](CLA.md) and ask you to confirm. Reply with
 `I have read the CLA Document and I hereby sign the CLA` and the check will pass.
 You only need to do this once.
 
-## Design principle: SKILL.md encodes the right behavior; CLAUDE.md guardrails
-are the net
+## Design principle: SKILL.md encodes the right behavior; CLAUDE.md guardrails are the net
 
 Every plugin in this repo ships with two layers of instruction:
 

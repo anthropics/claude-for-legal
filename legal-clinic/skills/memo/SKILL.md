@@ -82,6 +82,7 @@ If the skill has high confidence in the general rule framework (e.g., "most stat
 **Application:** This is where the student's analysis goes. Scaffold the structure, don't fill it:
 
 > `[STUDENT ANALYSIS: Apply the rule to the facts. Key facts to address:
+>
 > - Heater broken since November — how long is "unreasonable"?
 > - Client notified landlord [when? how? documented?]
 > - Landlord's response or lack thereof
@@ -100,13 +101,16 @@ List the facts that matter. Let the student do the applying.
 Separate section, after the IRAC blocks:
 
 **Strengths (apparent from facts — student should test these):**
+
 - [Fact that seems helpful and why]
 
 **Weaknesses (apparent from facts — student should assess how serious):**
+
 - [Fact that seems harmful and why]
 - `[UNCERTAIN: whether [X] is actually a weakness — depends on [State] rule on [Y]]`
 
 **Open questions (things the memo can't answer without more info):**
+
 - Factual: [what we don't know from the client]
 - Legal: [what needs research]
 - Strategic: [judgment calls for the student/professor]
@@ -207,4 +211,3 @@ blocks are still empty is a memo that hasn't been written yet.
 ## Close with the next-steps decision tree
 
 End with the next-steps decision tree per CLAUDE.md `## Outputs`. Customize the options to what this skill just produced — the five default branches (draft the X, escalate, get more facts, watch and wait, something else) are a starting point, not a lock-in. The tree is the output; the lawyer picks.
-

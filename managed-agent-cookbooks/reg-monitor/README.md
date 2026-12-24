@@ -28,7 +28,7 @@ See [`steering-examples.json`](./steering-examples.json). The default weekly swe
 Regulatory feed content (Federal Register entries, agency RSS posts, paid feed alerts) is **untrusted input.** Three-tier isolation:
 
 | Tier | Touches untrusted docs? | Tools | Connectors |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **`feed-reader`** | **Yes** | `Read`, `Grep`, `WebFetch` only | None |
 | `materiality-filter` / Orchestrator | No | `Read`, `Grep`, `Glob`, `Agent` | gdrive (orchestrator only) |
 | **`digest-writer`** (Write-holder) | No | `Read`, `Write`, `Edit` | None |
