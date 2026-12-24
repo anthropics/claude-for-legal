@@ -11,13 +11,13 @@ AI law moves faster than model training data. Before relying on an effective dat
 | State | Law | Status as of May 2026 | Verify |
 |---|---|---|---|
 | Colorado | SB 24-205 (Colorado AI Act) | Effective date postponed to **June 30, 2026** (SB 25B-004). Pending ADMT Framework rewrite would push to Jan 2027. | [Colorado AG](https://coag.gov) |
-| Texas | TRAIGA | **In force Jan 1, 2026.** Texas AG exclusive enforcement, $10K–$200K/violation, 60-day cure. | [Texas AG](https://www.texasattorneygeneral.gov) |
-| Nebraska | LB 525 (Conversational AI Safety Act) | Signed April 14, 2026. Disclosure to minors + chatbot-is-not-human disclosure. | NE Legislature |
-| Maine | LD 2082 | Signed April 13, 2026. Prohibits AI-delivered therapy without licensed professional. | ME Legislature |
-| Tennessee | SB 837 | "Person" in TN Code does not include AI. | TN Legislature |
-| NYC | Local Law 144 | In force. Annual bias audit for AEDT in hiring/promotion. | NYC DCWP |
 | Illinois | AIPA (820 ILCS 42) | Video interview consent — in force since 2020. | IL General Assembly |
 | Illinois | HB 3773 (Human Rights Act AI amendment) | In force Jan 1, 2026. Employers may not use AI to discriminate in hiring, promotion, discipline, discharge. Notice required. Distinct from AIPA. | IL Dept of Human Rights |
+| Maine | LD 2082 | Signed April 13, 2026. Prohibits AI-delivered therapy without licensed professional. | ME Legislature |
+| Nebraska | LB 525 (Conversational AI Safety Act) | Signed April 14, 2026. Disclosure to minors + chatbot-is-not-human disclosure. | NE Legislature |
+| NYC | Local Law 144 | In force. Annual bias audit for AEDT in hiring/promotion. | NYC DCWP |
+| Tennessee | SB 837 | "Person" in TN Code does not include AI. | TN Legislature |
+| Texas | TRAIGA | **In force Jan 1, 2026.** Texas AG exclusive enforcement, $10K–$200K/violation, 60-day cure. | [Texas AG](https://www.texasattorneygeneral.gov) |
 
 ## EU AI Act implementation
 
