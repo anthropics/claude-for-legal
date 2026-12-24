@@ -22,7 +22,7 @@ The plugins are at their best when connected to authoritative sources. If you bu
 Connectors shipped in the default `.mcp.json` of each plugin:
 
 | Connector | Plugins |
-|---|---|
+| --- | --- |
 | **Asana** | product-legal |
 | **Atlassian (Jira)** | product-legal |
 | **Aurora** | litigation-legal |
