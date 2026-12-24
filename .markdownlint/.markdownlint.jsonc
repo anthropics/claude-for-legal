@@ -1,23 +1,9 @@
 {
-    // Enable every rule unless it is overridden below
-    "default": true,
-
-    // MD013 line-length: off. Skill and template prose uses long single-line paragraphs
-    "MD013": false,
-
-    // MD024 no-duplicate-heading: flag only duplicates under the same parent heading,
-    // because templates repeat subheadings across sections
-    "MD024": { "siblings_only": true },
-
-    // MD033 no-inline-html: off. Templates use HTML comments and inline tags
-    "MD033": false,
-
-    // MD038 no-space-in-code: off. Allows spaces just inside `inline code` spans
-    "MD038": false,
-
-    // MD040 fenced-code-language: off. Fenced code blocks don't need a language tag
-    "MD040": false,
-
-    // MD041 first-line-heading: off. Plugin CLAUDE.md templates start with an HTML comment block
-    "MD041": false
+    "default": true, // Enable every rule unless it is overridden below
+    "MD013": false, // MD013 line-length: off. Skill and template prose uses long single-line paragraphs
+    "MD024": { "siblings_only": true }, // MD024 no-duplicate-heading: only flag duplicates under the same parent heading
+    "MD033": false, // MD033 no-inline-html: off. Templates use HTML comments and inline tags
+    "MD038": false, // MD038 no-space-in-code: off. Allows spaces just inside `inline code` spans
+    "MD040": false, // MD040 fenced-code-language: off. Fenced code blocks don't need a language tag
+    "MD041": false // MD041 first-line-heading: off. Plugin CLAUDE.md templates start with an HTML comment block
 }
