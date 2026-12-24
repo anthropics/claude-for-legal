@@ -11,9 +11,9 @@ Privacy law moves. Before relying on an effective date, threshold, or obligation
 - **2025 Amendments — compliance deadline April 22, 2026.** Major changes: biometric identifiers and government IDs are now "personal information"; separate verifiable parental consent required for third-party disclosure tied to targeted advertising; written information security program mandatory; indefinite retention prohibited.
 - A plugin that knows pre-2025 COPPA looks competent while being stale. Verify at [FTC COPPA page](https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa).
 
-## State privacy laws (comprehensive)
+## US State privacy laws (comprehensive)
 
-The map grows every year. As of May 2026, comprehensive privacy laws in force or imminent: CA (CCPA/CPRA), VA, CO, CT, UT, IA, IN, TN, MT, OR, TX, FL, DE, NH, NJ, KY, MD, MN, NE, RI. Check the IAPP state law tracker for current effective dates and the most recent additions.
+The map grows every year. As of December 2026, comprehensive privacy laws in force or imminent: CA (CCPA/CPRA), CO, CT, DE, FL, IA, IN, KY, MD, MN, MT, NE, NH, NJ, OR, RI, TN, TX, UT, VA. Check the IAPP state law tracker, <https://iapp.org/resources/article/us-state-privacy-legislation-tracker>, for current effective dates and the most recent additions.
 
 ## Cross-border transfers
 
