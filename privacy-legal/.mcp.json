@@ -11,6 +11,12 @@
       "url": "https://drivemcp.googleapis.com/mcp/v1",
       "title": "Google Drive",
       "description": "Search, read, and fetch documents from Google Drive."
+    },
+    "Canadian Law": {
+      "type": "http",
+      "url": "https://canadian-law-mcp.vercel.app/mcp",
+      "title": "Canadian Law",
+      "description": "Search and fetch legal information from Canadian law sources."
     }
   },
   "recommendedCategories": [

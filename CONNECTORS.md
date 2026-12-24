@@ -23,25 +23,26 @@ Connectors shipped in the default `.mcp.json` of each plugin:
 
 | Connector | Plugins |
 |---|---|
-| **Slack** | all 12 |
-| **Google Drive** (`gdrive`) | all 12 |
-| **CourtListener** | legal-clinic, ip-legal, litigation-legal, law-student |
-| **Descrybe** | legal-clinic, ip-legal, law-student |
-| **Definely** | commercial-legal, corporate-legal |
-| **iManage** | commercial-legal, corporate-legal |
-| **Solve Intelligence** | corporate-legal, ip-legal |
-| **TopCounsel** | commercial-legal, corporate-legal, litigation-legal |
+| **Asana** | product-legal |
+| **Atlassian (Jira)** | product-legal |
+| **Aurora** | litigation-legal |
 | **Box** | corporate-legal |
-| **Ironclad** | commercial-legal |
+| **Canadian Law** | ai-governance-legal, privacy-legal |
+| **CourtListener** | legal-clinic, ip-legal, litigation-legal, law-student |
+| **Courtroom5** | legal-clinic |
+| **Definely** | commercial-legal, corporate-legal |
+| **Descrybe** | legal-clinic, ip-legal, law-student |
 | **DocuSign / DocuSign CLM** | commercial-legal |
 | **Everlaw** | litigation-legal |
-| **Trellis** | litigation-legal |
-| **Aurora** | litigation-legal |
-| **Courtroom5** | legal-clinic |
+| **Google Drive** (`gdrive`) | all 12 |
+| **iManage** | commercial-legal, corporate-legal |
+| **Ironclad** | commercial-legal |
 | **Lawve AI** | legal-builder-hub |
 | **Linear** | product-legal |
-| **Atlassian (Jira)** | product-legal |
-| **Asana** | product-legal |
+| **Slack** | all 12 |
+| **Solve Intelligence** | corporate-legal, ip-legal |
+| **TopCounsel** | commercial-legal, corporate-legal, litigation-legal |
+| **Trellis** | litigation-legal |
 
 See the `.mcp.json` in each plugin directory for the authoritative list.
 
