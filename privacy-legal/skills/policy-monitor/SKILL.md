@@ -63,6 +63,7 @@ Read `~/.claude/plugins/config/claude-for-legal/privacy-legal/CLAUDE.md`:
 - `## Outputs` — outputs folder path, policy document location, last sweep date
 
 If `## Outputs` contains `[PLACEHOLDER]`:
+>
 > "Outputs aren't configured yet. I can still run a direct-query check — describe
 > what you're planning to do and I'll diff it against your current policy. To enable
 > the crawl sweep, run `/privacy-legal:cold-start-interview` and provide the outputs
