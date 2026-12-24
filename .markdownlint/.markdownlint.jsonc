@@ -2,6 +2,7 @@
     "default": true, // Enable every rule unless it is overridden below
     "MD013": false, // MD013 line-length: off. Skill and template prose uses long single-line paragraphs
     "MD024": { "siblings_only": true }, // MD024 no-duplicate-heading: only flag duplicates under the same parent heading
+    "MD025": false, // MD025 single-h1: off. Allows more than one top-level (#) heading per file
     "MD033": false, // MD033 no-inline-html: off. Templates use HTML comments and inline tags
     "MD038": false, // MD038 no-space-in-code: off. Allows spaces just inside `inline code` spans
     "MD040": false, // MD040 fenced-code-language: off. Fenced code blocks don't need a language tag
