@@ -29,7 +29,7 @@ discontinued — verify before configuring.
 | DOJ Main | `https://www.justice.gov/news/rss` | RSS | All DOJ press releases across divisions | None | Filter client-side by topic. Civil Division, ATR, Civil Rights Division all feed in. |
 | FCC Daily Digest | Subscribe via `fcc.gov/news-events/rss-feeds-and-email-updates-fcc` | RSS + email | Orders, notices, public notices | None | Also has ECFS docket-specific feeds — pick docket from "Hot Dockets," right-click RSS icon. |
 | HHS OCR | `https://www.hhs.gov/ocr/newsroom/index.html` | HTML | HIPAA enforcement, settlements, guidance | None | No direct RSS located; HHS-wide press-release feed at `hhs.gov/rss` covers OCR. Follow `@HHSOCR` on X for push alerts. |
-| OFAC Recent Actions | `https://ofac.treasury.gov/recent-actions` | HTML + email | Sanctions designations, general licenses, FAQs | None | ⚠️ RSS retired January 31, 2025. Email is the supported push channel — subscribe at service.govdelivery.com/service/multi_subscribe.html?code=USTREAS. Page has a browsable list. |
+| OFAC Recent Actions | `https://ofac.treasury.gov/recent-actions` | RSS + email + HTML | Sanctions designations, general licenses, FAQs | `https://public.govdelivery.com/topics/USTREAS_61/feed.rss` | GovDelivery topic feed for OFAC Recent Actions; items are email bulletins with a 25-item window. OFAC's former RSS was retired January 31, 2025; this vendor-hosted feed is not advertised on OFAC's page. Email signup: `https://service.govdelivery.com/service/multi_subscribe.html?code=USTREAS`. |
 | BIS (Commerce) | `https://www.bis.gov/news-updates` | HTML | Export control updates, Entity List, final rules | None | Federal Register notices index at `bis.gov/regulations/federal-register-notices` is the cleanest list. No public RSS located. |
 | DOL News Releases | `https://www.dol.gov/rss/releases.xml` | RSS | Wage/hour, OSHA, OFCCP, EBSA press releases | None | Other feeds indexed at `dol.gov/rss`. |
 | NIST Cybersecurity | `https://www.nist.gov/news-events/cybersecurity/rss.xml` | RSS | Cybersecurity news by topic | None | AI/blog feed: `nist.gov/blogs/cybersecurity-insights/rss.xml`. |
@@ -117,7 +117,6 @@ Monitoring them requires either:
 
 | Source | URL | Notes |
 |---|---|---|
-| OFAC Recent Actions | `https://ofac.treasury.gov/recent-actions` | RSS retired Jan 2025; email is supported channel |
 | ENISA | `https://www.enisa.europa.eu/news` | RSS discontinued; new subscription mechanism pending |
 | DPC Ireland | `https://www.dataprotection.ie/en/news-media/latest-news` | No RSS; critical for GDPR enforcement |
 | CPPA | `https://cppa.ca.gov/announcements/` | Email list only; no RSS located |
