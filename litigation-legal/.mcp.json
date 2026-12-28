@@ -41,6 +41,12 @@
       "url": "https://mcp.trellis.law/anthropic",
       "title": "Trellis",
       "description": "The largest state trial court dataset in the U.S. — dockets, rulings, verdicts, filings, judge and opposing counsel analytics, expert witness vetting."
+    },
+    "Verbit": {
+      "type": "http",
+      "url": "https://mcp.verbit.co/mcp",
+      "title": "Verbit",
+      "description": "Verbit legal transcription — your cases, speaker-attributed deposition and hearing transcripts, AI-flagged testimony inconsistencies with citations, case summaries, and live real-time event booking."
     }
   },
   "recommendedCategories": [
