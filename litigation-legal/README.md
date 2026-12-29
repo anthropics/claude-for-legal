@@ -47,6 +47,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/litig
 | `/litigation-legal:matter-intake` | Uniform intake → writes `matters/[slug]/` + appends to `_log.yaml` |
 | `/litigation-legal:portfolio-status` | Portfolio rollup — risk distribution, upcoming deadlines, stale matters |
 | `/litigation-legal:matter-briefing [slug]` | Deep briefing on one matter — read-ready before a GC or outside counsel call |
+| `/litigation-legal:adversarial-filing-review [draft]` | Stress-test a finished draft before filing. Includes a Brazil checklist |
 | `/litigation-legal:matter-update [slug]` | Append a dated event to a matter's history; refresh the log's `last_updated` |
 | `/litigation-legal:matter-close [slug]` | Archive a matter out of the active portfolio (retained, not deleted) |
 | `/litigation-legal:demand-intake [title]` | Pre-drafting context gathering for a demand letter (payment / breach / C&D / employment separation / preservation) |
@@ -66,6 +67,7 @@ Your configuration is stored at `~/.claude/plugins/config/claude-for-legal/litig
 | **matter-intake** | Uniform intake questions; writes matter file + log row |
 | **portfolio-status** | Rollup across the log — risk, deadlines, staleness |
 | **matter-briefing** | Deep read of one matter from its file + history |
+| **adversarial-filing-review** | Two independent readers and an arbiter test a draft filing; the lawyer decides |
 | **matter-update** | Structured event append; updates `last_updated` in log |
 | **matter-close** | Archive semantics; captures outcome |
 | **demand-intake** | Adaptive context gathering for a demand letter — parties, facts, leverage, privilege filters |

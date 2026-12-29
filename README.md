@@ -93,6 +93,7 @@ Each agent is named for the workflow it runs. They're the most common surface �
 | **Chronology Builder** | Builds or updates a chronology from declared sources and uploads | `litigation-legal` | `/litigation-legal:chronology` |
 | **Deposition Prep** | Builds a deposition outline tied to case theory with docs and impeachment | `litigation-legal` | `/litigation-legal:deposition-prep` |
 | **Brief Section Drafter** | Drafts a brief section in house style, consistent with case theory | `litigation-legal` | `/litigation-legal:brief-section-drafter` |
+| **Adversarial Filing Review** | Attacks a finished draft before filing, with a Brazil checklist | `litigation-legal` | `/litigation-legal:adversarial-filing-review` |
 | **Privilege Log Reviewer** | First-pass privilege log review — obvious calls + flags for attorney review | `litigation-legal` | `/litigation-legal:privilege-log-review` |
 | **Legal Hold** | Issue, refresh, release, or report on legal holds | `litigation-legal` | `/litigation-legal:legal-hold` |
 | **Matter Intake** | Uniform intake for a new matter — writes matter.md, history.md, appends to log | `litigation-legal` | `/litigation-legal:matter-intake` |
@@ -498,6 +499,7 @@ The full map across all plugins. The cold-start interview is the first thing to 
 | `/litigation-legal:deposition-prep` | deposition-prep | Deposition outline tied to case theory |
 | `/litigation-legal:privilege-log-review` | privilege-log-review | First-pass privilege log review with flags |
 | `/litigation-legal:brief-section-drafter` | brief-section-drafter | Draft a brief section in house style |
+| `/litigation-legal:adversarial-filing-review` | adversarial-filing-review | Stress-test a finished draft before filing |
 | scheduled | docket-watcher (agent) | Monitors court dockets for filings and deadlines |
 
 ### privacy-legal
