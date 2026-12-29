@@ -607,6 +607,14 @@
       "created_at": "2026-12-28T21:44:24Z",
       "repoId": 1217153065,
       "pullRequestNo": 176
+    },
+    {
+      "name": "higashiyama-maker",
+      "id": 333392280,
+      "comment_id": 8202041936,
+      "created_at": "2026-12-29T22:32:13Z",
+      "repoId": 1217153065,
+      "pullRequestNo": 178
     }
   ]
 }
