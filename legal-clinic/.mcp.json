@@ -34,7 +34,7 @@
       "type": "http",
       "url": "https://uscodex.org/mcp",
       "title": "US Codex",
-      "description": "Authoritative United States Code search, section retrieval, citation resolution, citator (inbound backlinks), and legislative diffs from the Office of the Law Revision Counsel."
+      "description": "Federal law from official sources: U.S. Code, CFR, public laws, bills, and executive orders. Full-text search, retrieval by citation, what cites a provision (including implementing regulations), legislative history, and release-to-release diffs."
     }
   },
   "recommendedCategories": [
