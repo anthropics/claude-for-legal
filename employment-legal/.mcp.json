@@ -11,6 +11,12 @@
       "url": "https://drivemcp.googleapis.com/mcp/v1",
       "title": "Google Drive",
       "description": "Search, read, and fetch documents from Google Drive."
+    },
+    "US Codex": {
+      "type": "http",
+      "url": "https://uscodex.org/mcp",
+      "title": "US Codex",
+      "description": "Federal law from official sources: U.S. Code, CFR, public laws, bills, and executive orders. Full-text search, retrieval by citation, what cites a provision (including implementing regulations), legislative history, and release-to-release diffs."
     }
   },
   "recommendedCategories": [

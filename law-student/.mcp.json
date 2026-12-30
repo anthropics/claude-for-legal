@@ -23,6 +23,12 @@
       "url": "https://mcp.descrybe.com/mcp",
       "title": "Descrybe",
       "description": "Primary law research — search cases by concept or wording, find cases from citations, extract authorities, check treatment, verify quoted language."
+    },
+    "US Codex": {
+      "type": "http",
+      "url": "https://uscodex.org/mcp",
+      "title": "US Codex",
+      "description": "Federal law from official sources: U.S. Code, CFR, public laws, bills, and executive orders. Full-text search, retrieval by citation, what cites a provision (including implementing regulations), legislative history, and release-to-release diffs."
     }
   },
   "recommendedCategories": [

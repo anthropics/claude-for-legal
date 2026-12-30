@@ -41,6 +41,12 @@
       "url": "https://mcp.trellis.law/anthropic",
       "title": "Trellis",
       "description": "The largest state trial court dataset in the U.S. — dockets, rulings, verdicts, filings, judge and opposing counsel analytics, expert witness vetting."
+    },
+    "US Codex": {
+      "type": "http",
+      "url": "https://uscodex.org/mcp",
+      "title": "US Codex",
+      "description": "Federal law from official sources: U.S. Code, CFR, public laws, bills, and executive orders. Full-text search, retrieval by citation, what cites a provision (including implementing regulations), legislative history, and release-to-release diffs."
     }
   },
   "recommendedCategories": [
